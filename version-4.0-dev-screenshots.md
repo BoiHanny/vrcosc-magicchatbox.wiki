@@ -24,5 +24,7 @@ UTF-8 is now supported, I changed Sharp OSC to a modified version of CoreOSC (th
 * With the option of overloading the 144 characters the VRCMagicChatBox will disable integrations ->
 * it will be in this order: Personal status will always be available, windows activity, current time, Spotify;
 * Spotify integration has been improved, and will now always show in this order `{song} ᵇʸ {artist}`, if it fails to create the title it will show it based on the old codel;
-
-![image](https://user-images.githubusercontent.com/114599052/213940721-13fbb0f1-48f2-4743-8a52-c3453be2fead.png)
+* build in version checker to github, it will show 'New version available', 'You are up-to-date' or 'You running a preview, fun!'
+![image](https://user-images.githubusercontent.com/114599052/214566873-f96dd980-8cb5-41ab-9beb-012c8ee14933.png)
+![image](https://user-images.githubusercontent.com/114599052/214566789-cf1a3a5e-9156-4391-b7ab-b800385278b4.png)
+![image](https://user-images.githubusercontent.com/114599052/214566656-55aee33c-081e-4452-9e99-0ca4a10d691d.png)
