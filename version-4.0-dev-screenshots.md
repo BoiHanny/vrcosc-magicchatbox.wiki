@@ -25,9 +25,7 @@ UTF-8 is now supported, I changed Sharp OSC to a modified version of CoreOSC (th
 * it will be in this order: Personal status will always be available, windows activity, current time, Spotify;
 * Spotify integration has been improved, and will now always show in this order `{song} ᵇʸ {artist}`, if it fails to create the title it will show it based on the old codel;
 * build in version checker to github, it will show 'New version available', 'You are up-to-date' or 'You running a preview, fun!'
-![image](https://user-images.githubusercontent.com/114599052/217059835-c8dc0a44-d43b-4a62-b1ce-3c96a1f9a8ba.png)
 
-![image](https://user-images.githubusercontent.com/114599052/217059740-047a9067-52ea-4d95-92bc-4fca1a6d4b8f.png)
 ![image](https://user-images.githubusercontent.com/114599052/217059794-6899e1a1-1582-4245-b4aa-b34bfc40d7c7.png)
 
 ![image](https://user-images.githubusercontent.com/114599052/214566873-f96dd980-8cb5-41ab-9beb-012c8ee14933.png)
