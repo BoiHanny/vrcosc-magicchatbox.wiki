@@ -1,6 +1,6 @@
 ### ⚠️ **Important Note**: If you are using the Microsoft Store version of Spotify, you will face a limitation with the Spotify integration in MagicChatbox. To resolve this issue, please follow the instructions below to check if you have the Microsoft Store version installed and switch to the application version of Spotify if necessary. ⚠️
 
-![image](https://user-images.githubusercontent.com/114599052/230689295-85cd661c-bf99-4fba-8618-cb36174ec45c.png)
+![image](https://user-images.githubusercontent.com/114599052/230698875-ba6048f5-5a04-488f-9734-767f35dffdd0.png)
 
 ## 🔍 Check If You Have the Microsoft Store Version Installed
 * Press Win + X and click on "Apps and Features".
