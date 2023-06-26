@@ -3,6 +3,6 @@
 ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup))
 * [How to Use the Spotify Integration 🎵
 ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Use-the-Spotify-Integration-%F0%9F%8E%B5)
-* [How to Set Up MagicChatbox with Pulsoid and VRChat 💜](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Set-Up-MagicChatbox-with-Pulsoid-and-VRChat)
+* [How to Set Up MagicChatbox with Pulsoid and VRChat 💜](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Set-Up-MagicChatbox-with-Pulsoid-and-VRChat-%F0%9F%92%9C)
 
 
