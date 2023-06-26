@@ -6,7 +6,7 @@
 * MagicChatbox application
 * Mobile device iOS or Android with Bluetooth 
 * Pulsoid account with a 'BRO plan' subscription
-* Supported heart rate monitor
+* [Supported heart rate monitor](https://www.blog.pulsoid.net/monitors?from=faq)
 * VRChat
 
 🔧 **Installation and Configuration Steps:**
