@@ -24,6 +24,7 @@
 
 7. **Connect your Pulsoid Supported device:** Sign in with your recently created account, and connect your Pulsoid Supported device. Once connected, click on the device and it will automatically start sending real-life data to the Pulsoid servers. This way, MagicChatbox can use the Pulsoid API to show it in real time in the chatbox.
 
-### Note: Pulsoid requires a 'BRO plan' subscription to create an API key and to display your heart rate in real-time using Pulsoid-supported devices in MagicChatbox. Make sure to use a supported heart rate monitor with BLE support, such as Polar H10 or CooSpo, to use as a heartbeat data source for the Pulsoid app.
+
+📢**Note: Pulsoid requires a 'BRO plan' subscription** to create an API key and to display your heart rate in real-time using Pulsoid-supported devices in MagicChatbox.Make sure to use a **supported heart rate monitor with BLE support**, such as Polar H10 or CooSpo, to use as a heartbeat data source for the Pulsoid app.📢
 
 For more information, visit the [Pulsoid FAQ](https://pulsoid.net/faq).
