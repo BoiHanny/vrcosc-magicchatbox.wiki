@@ -1,5 +1,7 @@
 ### 📦 Setup Guide: Play TTS Output of MagicChatbox to Main Audio Device and Microphone in VRChat Using VB-Audio Cable (Simple Setup)
-![image](https://user-images.githubusercontent.com/114599052/230689295-85cd661c-bf99-4fba-8618-cb36174ec45c.png)
+
+![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/67c2e6b2-91cc-483c-b691-b76b169d2831)
+
 
 💻 **Requirements:**
 
@@ -31,6 +33,9 @@
 
 🚨 Note: This is a simple setup, which means that you can only use TTS in VRChat when you have "CABLE Output (VB-Audio Virtual Cable)" selected as the microphone input. You won't be able to use your main microphone in VRChat with this setup.
 
-🔍 Advanced Setup (learn urself <3):
 
-- If you want to merge the "CABLE Output (VB-Audio Virtual Cable)" and your main microphone together as one microphone output, you can use VoiceMeeter for this purpose. This advanced setup will allow you to use both TTS and your main microphone in VRChat simultaneously. To learn how to set up VoiceMeeter, you can watch this video tutorial: https://youtu.be/GC1aLL7cPY4
+🔍 **Advanced Setup (Level Up 🚀):**
+
+If you wish to elevate your audio routing setup to enable the use of both TTS and your main microphone in VRChat simultaneously, consider transitioning to an advanced setup using VoiceMeeter Potato. This setup not only allows you to merge "CABLE Output (VB-Audio Virtual Cable)" and your main microphone as one microphone output, but also provides a plethora of routing options for other audio sources such as Spotify and VoiceMod.
+
+Dive into the advanced setup guide to learn how to utilize VoiceMeeter Potato to its fullest and achieve a comprehensive audio management experience in VRChat: [Advanced Setup with VoiceMeeter Potato in VRChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat)
