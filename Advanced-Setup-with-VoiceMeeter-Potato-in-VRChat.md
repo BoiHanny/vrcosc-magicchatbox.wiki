@@ -1,6 +1,6 @@
 ### 🎶 Advanced Setup with VoiceMeeter Potato in VRChat 🎶
 
-![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/fb7690f8-1e3d-4bda-a4df-8f5d5b919515)
+![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/e9c1bf18-f1f7-4201-a793-d33f234ad4ae)
 
 Optimize your audio routing experience in VRChat using VoiceMeeter Potato, alongside MagicChatbox TTS, Spotify, and VoiceMod. This setup facilitates a seamless audio management, enabling you to control different audio sources effortlessly.
 
