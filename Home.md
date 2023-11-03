@@ -4,5 +4,7 @@
 * [How to Use the Spotify Integration 🎵
 ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Use-the-Spotify-Integration-%F0%9F%8E%B5)
 * [How to Set Up MagicChatbox with Pulsoid for VRChat 💜](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Set-Up-MagicChatbox-with-Pulsoid-for-VRChat-%F0%9F%92%9C)
+* [Advanced Setup with VoiceMeeter Potato in VRChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat)
+
 
 
