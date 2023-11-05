@@ -12,6 +12,8 @@ Optimize your audio routing experience in VRChat using VoiceMeeter Potato, along
 *   (Optional) VoiceMod and Spotify applications
 *   (Optional) Virtual Desktop
 
+# **Is this boring?** try the [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-%22Get-Your-VRChat-Party-Started%22-Audio-Wizardry-Guide)
+
 #### 🔧 **Installation and Configuration Steps**:
 
 1.  **🔊 Setting Default Audio Devices**:
