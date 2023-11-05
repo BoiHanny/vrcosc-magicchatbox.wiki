@@ -1,5 +1,3 @@
-# The "Get Your VRChat Party Started" Audio Wizardry Guide
-
 Hello, virtual stars! Ready to make your VRChat experience sound like magic? We've got a super-simple guide to get your audio just right, whether you're jamming to tunes or chatting with friends. No tech wizardry needed – just follow these steps, click some buttons, and you'll be the life of the virtual party! 🎈🔊
 
 ![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/1b82c686-a458-43da-9127-28a22c85155a)
