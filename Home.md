@@ -6,5 +6,5 @@
 * [How to Set Up MagicChatbox with Pulsoid for VRChat 💜](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Set-Up-MagicChatbox-with-Pulsoid-for-VRChat-%F0%9F%92%9C)
 * [Advanced Setup with VoiceMeeter Potato in VRChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat)
 
-
+* [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-%22Get-Your-VRChat-Party-Started%22-Audio-Wizardry-Guide)
 
