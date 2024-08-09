@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/42267e12-0832-4be7-a62c-47dd2505b511)
 
+<hr>
+
 * [Play TTS Output of MagicChatbox to Main Audio Device and Microphone in VRChat Using VB Audio Cable (Simple Setup)
 ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup))
 * [How to Use the Spotify Integration 🎵
