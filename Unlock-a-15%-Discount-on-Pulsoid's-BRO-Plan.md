@@ -1,5 +1,3 @@
-# Unlock a 15% Discount on Pulsoid's BRO Plan
-
 **Exciting News!** As part of our partnership with Pulsoid, MagicChatbox users can now enjoy a 15% discount on the BRO Plan. Enhance your VRChat experience with premium features and seamless integrations.
 
 ![image](https://github.com/user-attachments/assets/f4858f5c-31c7-4229-84c7-5b69c5a71dec)
