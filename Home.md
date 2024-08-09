@@ -1,4 +1,4 @@
-![Unbenannt](https://github.com/user-attachments/assets/661975f8-601d-49e2-850c-6bc239fbe1a5)
+![image](https://github.com/user-attachments/assets/42267e12-0832-4be7-a62c-47dd2505b511)
 
 # ❔ WIKI for MAGICCHATBOX
 * [Play TTS Output of MagicChatbox to Main Audio Device and Microphone in VRChat Using VB Audio Cable (Simple Setup)
