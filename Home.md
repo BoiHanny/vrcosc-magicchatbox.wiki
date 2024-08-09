@@ -4,6 +4,10 @@
 
 > Do you need assistance setting up an option?
 
+<hr>
+
+###Tutorials
+
 * [Play TTS Output of MagicChatbox to Main Audio Device and Microphone in VRChat Using VB Audio Cable (Simple Setup)
 ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup))
 * [How to Use the Spotify Integration 🎵
