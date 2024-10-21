@@ -1,0 +1,67 @@
+In MagicChatbox, users can unlock a variety of badges that reflect their roles, contributions, and activities. These badges serve as recognition for various roles, achievements, and special events.
+
+## 🎖️ Rank Badges
+
+> ### ✴️ Administrator Badge
+> * _The Heads of VRC MagicChatbox_
+>   *  This badge is reserved for administrators who oversee and manage the entire platform.
+
+> ### 💻 Developer Badge
+> * _Programming Assistants of MCB_
+>   *  Developers responsible for maintaining and improving the functionality of the chatbox.
+
+> ### 👥 Staff Badge
+> * _Moderators, Supporters, and Content Creators of MCB_
+>   *  This badge is awarded to the team responsible for moderating the chatbox, offering support, and handling other important tasks.
+
+> ### 🌍 Translator Badge
+> * _Translators of MCB_
+>   *  Given to those who have contributed by translating MagicChatbox into a specific language.
+
+> ### 🎨 Visual Badge
+> * _Designers and VRC Contributors_
+>   * For designers and contributors who provided special designs, artwork, or commissions for MCB.
+
+> ### 🚀 Booster Badge
+> * _Discord Server Booster_
+>   *  This badge is awarded to anyone who boosts the official Discord server.
+
+> ### 💎 Early Supporter Badge
+> * _Supporters or Donors of MCB in its Early Days_
+>   *  For users who supported or donated to the MagicChatbox project in its early stages.
+
+> ### 💙 Pulsoid Staff Badge
+> * _Lead Member of Our Pulsoid Partner_
+>   *  This badge is awarded to the lead members of our partner, Pulsoid.
+
+## 🎉 Event Badges
+These badges upgrade with each official event you attend within VRChat.
+
+> ### 1️⃣ Prestige Badge
+> * Unlocked when you join your first official event of MagicChatbox. With each additional event, the badge is upgraded (e.g., 2️⃣, 3️⃣, etc.).
+
+## 🔥 Daystreak Badge
+This is an upgradable badge that improves with each consecutive day you're active. The badge displays a flame with the number of consecutive active days.
+
+> Example: 🔥¹ for the first day, 🔥² for the second day, and so on.
+
+## 🎁 Miscellaneous Badges
+These badges are for special achievements or secret discoveries.
+
+> ### 🙌 Badge "If God is for us. Who is against us?"
+> * _Secret Badge_
+>   * This badge is awarded only to those who unlock the secret achievement.
+
+> ### 🅰️ Badge "BoiHanny"
+> * _Secret Badge_
+>   * Found by uncovering the hidden secret.
+
+> ### 🅱️ Badge "IzuruBae"
+> * _Secret Badge_
+>   * Discovered by finding another hidden secret.
+
+> ### 🏀 Badge "Burning Fitness"
+> * _Exclusive for Pulsoid BRO Members_
+>   * This badge is only obtainable by those who are members of the Pulsoid BRO plan.
+
+> ### More coming soon...
