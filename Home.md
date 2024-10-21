@@ -11,6 +11,7 @@
 | ◥◣  [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | Comprehensive guide to advanced audio setups and configurations. |
 | ◥◣  [15% Pulsoid discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | Instructions to unlock a 15% discount on Pulsoid's BRO plan. |
 | ◥◣  [Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📐-Personal-Status-Feature) | Instructions to use the Status Module. |
+| ◥◣  [Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🪟-Window-Activity) | Instructions to use the Window Module. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
 
 ## 📦 Forks
