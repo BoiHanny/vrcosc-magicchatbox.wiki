@@ -66,7 +66,7 @@ These badges are for special achievements or secret discoveries.
 >   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
 
 > ### 🌠 Badge "How did we get here mr. lyrik?"
-> * Legendary Badge_
+> * _Legendary Badge_
 >   * Meet Ethan in VRChat.
 
 > ### More coming soon...
