@@ -23,3 +23,9 @@ If you’re having trouble finding a solution, please create a ticket on our [Di
 > **Nevertheless, here are some interesting forks that you might find useful:**
 
 > 📄 [mcb-unrated](https://github.com/vrchatp/mcb-unrated) by vrchatp
+
+## 🛠 Troubleshooting
+> [!TIP]
+> - Check our [FAQ](#) for common issues and solutions.
+> -  Visit our [Issues](https://github.com/BoiHanny/vrcosc-magicchatbox/issues) for detailed problem reporting.
+> - For further assistance, reach out to us at our [Discord Server](https://discord.gg/ZaSFwBfhvG)
