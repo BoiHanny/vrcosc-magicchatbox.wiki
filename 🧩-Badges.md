@@ -59,7 +59,7 @@ These badges are for special achievements or secret discoveries.
 > * _Legendary Badge_
 >   * Discovered by finding another hidden secret.
 >
-> ### 🚘 Badge "ItsByMe"
+> ### 🚘 Badge "ItsByMe is it by me?"
 > * _Legendary Badge_
 >   * Discovered by finding another hidden secret.
 >
