@@ -16,7 +16,7 @@ If you’re having trouble finding a solution, please create a ticket on our [Di
 ## Contributing
 Contributions are very welcome! Please read the [contribution guideline](contributing.md) (might be unavailable for now) first.
 
-## Forks
+## 📦 Forks
 
 > [!WARNING]
 > Please be aware that forked versions of MagicChatbox are not supervised or endorsed by MagicChatbox. These forks are custom creations by external users, and as such, we cannot guarantee their functionality or security.
@@ -25,4 +25,4 @@ Contributions are very welcome! Please read the [contribution guideline](contrib
 > 
 > **Nevertheless, here are some interesting forks that you might find useful:**
 
-> 📦 [mcb-unrated](https://github.com/vrchatp/mcb-unrated)
+> 📄 [mcb-unrated](https://github.com/vrchatp/mcb-unrated) 
