@@ -53,11 +53,11 @@ These badges are for special achievements or secret discoveries.
 > * _Secret Badge_
 >   * This badge is awarded only to those who unlock the secret achievement.
 
-> ### 🅰️ Badge "BoiHanny"
+> ### 🪩 Badge "BoiHanny"
 > * _Legendary Badge_
 >   * Found by uncovering the hidden secret.
 
-> ### 🅱️ Badge "IzuruBae"
+> ### 🥚 Badge "IzuruBae"
 > * _Legendary Badge_
 >   * Discovered by finding another hidden secret.
 
