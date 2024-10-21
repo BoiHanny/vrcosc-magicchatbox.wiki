@@ -26,5 +26,3 @@ Contributions are very welcome! Please read the [contribution guideline](contrib
 > **Nevertheless, here are some interesting forks that you might find useful:**
 
 > 📦 [mcb-unrated](https://github.com/vrchatp/mcb-unrated)
-
-Want your Fork to be displayed? Verify it on our [Discord](https://discord.com/magicchatbox) by creating a ticket!
