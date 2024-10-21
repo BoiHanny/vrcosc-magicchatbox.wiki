@@ -14,4 +14,4 @@ If you’re having trouble finding a solution, please create a ticket on our [Di
 | _More Coming soon..._ |
 
 ## Contributing
-Contributions are very welcome! Please read the [contribution guideline](contributing.md) (might be unable for now) first.
+Contributions are very welcome! Please read the [contribution guideline](contributing.md) (might be unavailable for now) first.
