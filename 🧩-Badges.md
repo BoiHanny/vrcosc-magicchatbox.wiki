@@ -9,11 +9,11 @@ Those badges can be unlocked by having a certain position in the community.
 
 > ### 💻 Developer Badge
 > * _Programming Assistants of MCB_
->   *  Developers responsible for maintaining and improving the functionality of the chatbox.
+>   *  Developers responsible for maintaining and improving the functionality of the MagicChatbox .
 
 > ### 👥 Staff Badge
 > * _Moderators, Supporters, and Content Creators of MCB_
->   *  This badge is awarded to the team responsible for moderating the chatbox, offering support, and handling other important tasks.
+>   *  This badge is awarded to the team responsible for moderating the MagicChatbox, offering support, and handling other important tasks.
 
 > ### 🌍 Translator Badge
 > * _Translators of MCB_
@@ -21,11 +21,11 @@ Those badges can be unlocked by having a certain position in the community.
 
 > ### 🎨 Visual Badge
 > * _Designers and VRC Contributors_
->   * For designers and contributors who provided special designs, artwork, or commissions for MCB.
+>   * For designers and contributors who provided special designs, artwork, or commissions for MagicChatbox .
 
 > ### 🚀 Booster Badge
 > * _Discord Server Booster_
->   *  This badge is awarded to anyone who boosts the official Discord server.
+>   *  This badge is awarded to anyone who boosts the official MagicChatbox Discord server.
 
 > ### 💎 Early Supporter Badge
 > * _Supporters or Donors of MCB in its Early Days_
@@ -38,7 +38,7 @@ Those badges can be unlocked by having a certain position in the community.
 ## 🎉 Event Badges
 These badges upgrade with each official event you attend within VRChat.
 
-> ### 1️⃣ Prestige Badge
+> ### 1️⃣ Event Badge
 > * Unlocked when you join your first official event of MagicChatbox. With each additional event, the badge is upgraded (e.g., 2️⃣, 3️⃣, etc.).
 
 ## 🔥 Daystreak Badge
