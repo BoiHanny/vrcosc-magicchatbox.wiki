@@ -49,22 +49,28 @@ This is an upgradable badge that improves with each consecutive day you're activ
 ## 🎁 Miscellaneous Badges
 These badges are for special achievements or secret discoveries.
 
+> [!WARNING]
+> ## Legendary Achievement
 > ### 🪩 Badge "BoiHanny"
 > * _Legendary Badge_
 >   * Found by uncovering the hidden secret.
-
+>
 > ### 🥚 Badge "IzuruBae"
 > * _Legendary Badge_
 >   * Discovered by finding another hidden secret.
-
+>
 > ### 🌠 Badge "How did we get here mr. lyrik?"
 > * _Legendary Badge_
 >   * Meet Ethan in VRChat.
 
+> [!IMPORTANT]
+> ## Epic Achievement
 > ### 🏀 Badge "Burning Fitness"
 > * _Exclusive for Pulsoid BRO Members_
 >   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
 
+> [!CAUTION]
+> ## Unknown Achievement
 > ### ✝️ Badge "If God is for us. Who is against us?"
 > * _Secret Badge_
 >   * This badge is awarded only to those who unlock the secret achievement.
