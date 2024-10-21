@@ -1,7 +1,6 @@
 # **📓 Documentation** ![Version](https://badgen.net/badge/Wiki-Version/V1/purple/?icon=terminal) ![Downloads](https://badgen.net/badge/Installations/176k/blue/?icon=github) ![Discord](https://badgen.net/discord/members/magicchatbox/?icon=discord) ![Runtime](https://badgen.net/badge/Runtime/NET-8/black/?icon=windows)
 
-Need help setting up an option?
-If you’re having trouble finding a solution, please create a ticket on our [Discord](https://discord.gg/magicchatbox).
+**Welcome to the MagicChatbox Documentation!** Here you’ll find comprehensive guides and resources to help you get the most out of MagicChatbox. Whether you’re setting up for the first time or looking to explore advanced features, our documentation has you covere
 
 | Developer Documentation | Description |
 | ------------- | ------------- |
