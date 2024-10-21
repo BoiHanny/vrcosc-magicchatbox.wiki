@@ -59,6 +59,10 @@ These badges are for special achievements or secret discoveries.
 > * _Legendary Badge_
 >   * Discovered by finding another hidden secret.
 >
+> ### 🚘 Badge "ItsByMe"
+> * _Legendary Badge_
+>   * Discovered by finding another hidden secret.
+>
 > ### 🌠 Badge "How did we get here mr. lyrik?"
 > * _Legendary Badge_
 >   * Meet Ethan in VRChat.
