@@ -1,5 +1,5 @@
 > [!TIP]
-> ### 📬 Contact
+> # 📬 Contact
 > - For further assistance, reach out to us at our [Discord Server](https://discord.gg/ZaSFwBfhvG)
 >
 >  [![](https://dcbadge.vercel.app/api/server/ZaSFwBfhvG)](https://discord.gg/ZaSFwBfhvG)
