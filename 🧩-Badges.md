@@ -1,6 +1,6 @@
 In MagicChatbox, users can unlock a variety of badges that reflect their roles, contributions, and activities. These badges serve as recognition for various roles, achievements, and special events.
 
-## 🎖️ Rank Badges
+# 🎖️ Rank Badges
 Those badges can be unlocked by having a certain position in the community.
 
 > ### ✴️ Administrator Badge
@@ -35,18 +35,18 @@ Those badges can be unlocked by having a certain position in the community.
 > * _Lead Member of Our Pulsoid Partner_
 >   *  This badge is awarded to the lead members of our partner, Pulsoid.
 
-## 🎉 Event Badges
+# 🎉 Event Badges
 These badges upgrade with each official event you attend within VRChat.
 
 > ### 1️⃣ Event Badge
 > * Unlocked when you join your first official event of MagicChatbox. With each additional event, the badge is upgraded (e.g., 2️⃣, 3️⃣, etc.).
 
-## 🔥 Daystreak Badge
+# 🔥 Daystreak Badge
 This is an upgradable badge that improves with each consecutive day you're active. The badge displays a flame with the number of consecutive active days.
 
 > Example: 🔥¹ for the first day, 🔥² for the second day, and so on.
 
-## 🎁 Miscellaneous Badges
+# 🎁 Miscellaneous Badges
 These badges are for special achievements or secret discoveries.
 
 > [!WARNING]
