@@ -1,6 +1,7 @@
 In MagicChatbox, users can unlock a variety of badges that reflect their roles, contributions, and activities. These badges serve as recognition for various roles, achievements, and special events.
 
 ## 🎖️ Rank Badges
+Those badges can be unlocked by having a certain position in the community.
 
 > ### ✴️ Administrator Badge
 > * _The Heads of VRC MagicChatbox_
