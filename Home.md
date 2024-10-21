@@ -3,7 +3,7 @@
 Need help setting up an option?
 If you’re having trouble finding a solution, please create a ticket on our [Discord](https://discord.gg/magicchatbox).
 
-| Developer Documentation ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ |
+| Developer Documentation |
 | ------------- |
 | [TTS Output](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup))      | 
 | [Spotify/Musik Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Use-the-Spotify-Integration-%F0%9F%8E%B5)      | 
