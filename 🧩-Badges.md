@@ -95,7 +95,7 @@ These badges are for special achievements or secret discoveries.
 > [!WARNING]
 > ## Legendary Achievement
 >
-> ### 🌠 Badge "How did we get here mr. lyrik?"
+> ### 🌠 Badge "How did we get here?"
 > * _Legendary Badge_
 >   * Meet Ethan in VRChat.
 >
