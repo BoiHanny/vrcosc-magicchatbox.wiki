@@ -13,9 +13,6 @@ If you’re having trouble finding a solution, please create a ticket on our [Di
 | ◥◣  [Unlock a 15% Pulsoid discount ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan)      |
 | _More Coming soon..._ |
 
-## Contributing
-Contributions are very welcome! Please read the [contribution guideline](contributing.md) (might be unavailable for now) first.
-
 ## 📦 Forks
 
 > [!WARNING]
