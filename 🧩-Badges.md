@@ -94,21 +94,18 @@ These badges are for special achievements or secret discoveries.
 
 > [!WARNING]
 > ## Legendary Achievement
-> ### 🪩 Badge "BoiHanny"
-> * _Legendary Badge_
->   * Found by uncovering the hidden secret.
->
-> ### 🥚 Badge "IzuruBae"
-> * _Legendary Badge_
->   * Discovered by finding another hidden secret.
->
-> ### 🚘 Badge "ItsByMe is it by me?"
-> * _Legendary Badge_
->   * Discovered by finding another hidden secret.
 >
 > ### 🌠 Badge "How did we get here mr. lyrik?"
 > * _Legendary Badge_
 >   * Meet Ethan in VRChat.
+>
+> ### 🎇 Badge "Not any Boi? The Boi!"
+> * _Legendary Badge_
+>   * Meet Hanny in VRChat.
+>
+> ### 💘 Badge "Clinical Dead."
+> * _Legendary Badge Exclusive for Pulsoid BRO Members_
+>   * Reach a BPM of 40.
 
 > [!IMPORTANT]
 > ## Epic Achievement
@@ -121,5 +118,16 @@ These badges are for special achievements or secret discoveries.
 > ### ✝️ Badge "If God is for us. Who is against us?"
 > * _Secret Badge_
 >   * This badge is awarded only to those who unlock the secret achievement.
+> ### 🪩 Badge "BoiHanny"
+> * _Secret Badge_
+>   * Found by uncovering the hidden secret.
+>
+> ### 🥚 Badge "IzuruBae"
+> * _Secret Badge_
+>   * Discovered by finding another hidden secret.
+>
+> ### 🚘 Badge "ItsByMe is it by me?"
+> * _Secret Badge_
+>   * Discovered by finding another hidden secret.
 
 > ### More coming soon...
