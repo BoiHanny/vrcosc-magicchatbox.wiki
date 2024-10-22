@@ -35,7 +35,7 @@ You can add a prefix symbol to make your music status stand out visually. Thereâ
 * Option: You can adjust the icon to your preference.
 
 > ### 2. Custom Time Bar
-You can edit the Unicodes in your Time Bar which is Displayed. Just enter any possible UTF-8 Unicode inside the given Prefix and Suffix fields to make live changes appear.
+You can edit the unicodes in your time bar which is displayed. Just enter any possible UTF-8 unicode inside the given prefix and suffix fields to make live changes appear.
 
 > ### 3. Track Cycle
 Itâ€™s possible to display multiple tracks and have them cycle automatically in the chat window. You can choose whether only specific, marked tracks should be cycled or if all tracks should rotate.
