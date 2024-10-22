@@ -105,13 +105,32 @@ These badges are for special achievements or secret discoveries.
 >
 > ### 💘 Badge "Clinical Dead."
 > * _Legendary Badge Exclusive for Pulsoid BRO Members_
->   * Reach a BPM of 40.
+>   * Hit a BPM of 40 while being tracked.
+>
+> ### 🐽 Badge "Boop Master"
+> * _Legendary Badge_
+>   * Get booped on the nose 10,000 times in one day.
 
 > [!IMPORTANT]
 > ## Epic Achievement
 > ### 🏀 Badge "Burning Fitness"
 > * _Exclusive for Pulsoid BRO Members_
 >   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
+>
+> ## Epic Achievement
+> ### 🕺 Badge "Diooo?"
+> * _Exclusive FBT Achievement_
+>   * Perform a perfect pose in Full Body Tracking (FBT).
+>
+> ## Epic Achievement
+> ### 🗣️ Badge "???"
+> * _Epic Badge_
+>   * Say the secret phrase inside the magic global chat.
+>
+> ## Epic Achievement
+> ### 🚫 Badge "Minus Trustfactor"
+> * _Epic Badge_
+>   * Encounter a Moderation Troll in your MagicChatbox.
 
 > [!CAUTION]
 > ## Secret Achievement
