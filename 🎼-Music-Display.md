@@ -14,12 +14,15 @@ You can add a prefix symbol to make your music status stand out visually. There�
 
 * Option: You can adjust the icon to your preference.
 
-> ### 2. Track Cycle
+> ### 2. Custom Time Bar
+You can edit the Unicodes in your Time Bar which is Displayed. Just enter any possible UTF-8 Unicode inside the given Prefix and Suffix fields to make live changes appear.
+
+> ### 3. Track Cycle
 It’s possible to display multiple tracks and have them cycle automatically in the chat window. You can choose whether only specific, marked tracks should be cycled or if all tracks should rotate.
 
 * You can adjust the cycle interval in seconds.
 
-> ### 3. No Music Detection
+> ### 4. No Music Detection
 Another useful feature is automatic detection when no music is playing. This feature will show your status as “Paused” when you’ve stopped playing music. This is especially handy if you’re in VR and your inactivity needs to be detected.
 
 * Options like displaying the “No Music” icon and showing the duration of inactivity are available.
