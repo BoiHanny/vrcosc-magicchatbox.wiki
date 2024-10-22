@@ -5,6 +5,26 @@ In the main view, you can configure your music display settings and manage vario
 
 !image1
 
+
+## Supported Media Applications
+
+<img src="https://github.com/user-attachments/assets/f6870361-6f91-44bd-9e88-db6944228c1c" alt="icons8-spotify-48" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/37c13d46-2cf7-49d2-b2a0-6fe0d7351db8" alt="icons8-youtube-48" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/9ac655ee-7d54-4e01-ba5c-040bd0bc8198" alt="icons8-audio-100" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/662942d9-7d3d-4bd8-ac62-a8cf0140f2d3" alt="icons8-audio-64" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/b9740622-6ce0-4ea3-972f-ee9cc08c698f" alt="icons8-apple-music-48" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/53a23d46-db06-4b40-a309-aa35212437c8" alt="icons8-itunes-48" width="48" height="48">
+<img src="https://github.com/user-attachments/assets/ce9a6648-18d2-44c5-9718-852c2eee580c" alt="icons8-soundcloud-48" width="48" height="48">
+
+- Spotify
+- Spotify Web
+- YouTube
+- Web Audio
+- Browser Audio
+- Apple Music Web
+- Itunes 
+- Soundcloud Web
+
 ## Music Display Options
 
 !image2
