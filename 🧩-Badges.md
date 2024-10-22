@@ -117,17 +117,14 @@ These badges are for special achievements or secret discoveries.
 > * _Exclusive for Pulsoid BRO Members_
 >   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
 >
-> ## Epic Achievement
 > ### 🕺 Badge "Diooo?"
 > * _Exclusive FBT Achievement_
 >   * Perform a perfect pose in Full Body Tracking (FBT).
 >
-> ## Epic Achievement
 > ### 🗣️ Badge "???"
 > * _Epic Badge_
 >   * Say the secret phrase inside the magic global chat.
 >
-> ## Epic Achievement
 > ### 🚫 Badge "Minus Trustfactor"
 > * _Epic Badge_
 >   * Encounter a Moderation Troll in your MagicChatbox.
