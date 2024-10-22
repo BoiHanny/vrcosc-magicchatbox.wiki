@@ -158,5 +158,9 @@ These badges are for special achievements or secret discoveries.
 > ### 🚘 Badge "ItsByMe is it by me?"
 > * _Secret Badge_
 >   * Discovered by finding another hidden secret.
+>
+> ### 🪷 Badge "Tupper the goat!"
+> * _Secret Badge_
+>   * Is magicchatbox against TOS?
 
 > ### More coming soon...
