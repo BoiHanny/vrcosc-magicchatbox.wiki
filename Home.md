@@ -9,7 +9,7 @@
 | ◥◣  [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | Comprehensive guide to advanced audio setups and configurations. |
 | ◥◣  [Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📐-Personal-Status-Feature) | Instructions to use the Status Module. |
 | ◥◣  [Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🪟-Window-Activity) | Instructions to use the Window Module. |
-| ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🩵-Heart-Rate) | Instructions to use the Heart Rate Module + Get Permanent Discount. |
+| ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🩵-Heart-Rate) | Instructions to use the Heart Rate Module + Get Permanent 15% Discount. |
 | ◥◣  [Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🎼-Music-Display) | Instructions to use the Music Display. |
 | ◥◣  [Badges](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🧩-Badges) | All unlockable badges of MagicChatbox. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
