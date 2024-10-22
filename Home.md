@@ -5,7 +5,6 @@
 | Developer Documentation | Description |
 | ------------- | ------------- |
 | ◥◣  [TTS Output](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup)) | Guide to play TTS output to main audio device and microphone using VB Audio Cable. |
-| ◥◣  [Musik Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/How-to-Use-the-Spotify-Integration-%F0%9F%8E%B5) | Instructions for integrating Spotify with MagicChatbox. |
 | ◥◣  [Voicemeter Advanced Setup](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat) | Advanced setup instructions for using VoiceMeeter Potato with VRChat. |
 | ◥◣  [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | Comprehensive guide to advanced audio setups and configurations. |
 | ◥◣  [15% Pulsoid discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | Instructions to unlock a 15% discount on Pulsoid's BRO plan. |
