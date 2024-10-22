@@ -141,6 +141,10 @@ These badges are for special achievements or secret discoveries.
 > ### 🧘 Badge "Zen Master"
 > * _Exclusive FBT Achievement_
 >   * Hold a perfect meditation pose in Full Body Tracking (FBT) for 10 minutes without moving.
+>
+> ### 👹 Badge "RAAAAAAAAAAAH"
+> * _Exclusive for Pulsoid BRO Members_
+>   * Reach a BPM of 190.
 
 > [!CAUTION]
 > ## Secret Achievement
