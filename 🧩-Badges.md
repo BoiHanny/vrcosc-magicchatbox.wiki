@@ -110,6 +110,11 @@ These badges are for special achievements or secret discoveries.
 > ### 🐽 Badge "Boop Master"
 > * _Legendary Badge_
 >   * Get booped on the nose 10,000 times in one day.
+>
+> ### 🐞 Badge "I̸s̸ ̴t̸h̷i̶s̵ ̴w̷o̴r̸k̷i̴n̷g̶?̷"
+> * _Legendary Badge_
+>   * Encounter a bug that is purposely there.
+
 
 > [!IMPORTANT]
 > ## Epic Achievement
