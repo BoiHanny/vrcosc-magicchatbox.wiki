@@ -114,6 +114,10 @@ These badges are for special achievements or secret discoveries.
 > ### 🐞 Badge "I̸s̸ ̴t̸h̷i̶s̵ ̴w̷o̴r̸k̷i̴n̷g̶?̷"
 > * _Legendary Badge_
 >   * Encounter a bug that is purposely there.
+>
+> ### 🐉 Badge "Dragon Stance"
+> * _Legendary FBT Achievement_
+>   * Perform and hold a complex martial arts pose, like the Dragon Stance, perfectly in Full Body Tracking for 5 minutes.
 
 
 > [!IMPORTANT]
@@ -133,6 +137,10 @@ These badges are for special achievements or secret discoveries.
 > ### 🚫 Badge "Minus Trustfactor"
 > * _Epic Badge_
 >   * Encounter a Moderation Troll in your MagicChatbox.
+>
+> ### 🧘 Badge "Zen Master"
+> * _Exclusive FBT Achievement_
+>   * Hold a perfect meditation pose in Full Body Tracking (FBT) for 10 minutes without moving.
 
 > [!CAUTION]
 > ## Secret Achievement
