@@ -6,85 +6,38 @@ In MagicChatbox, users can unlock a variety of badges that reflect their roles, 
 
 Those badges can be unlocked by having a certain position in the community.
 
+> [!NOTE]
 > ### ✴️ Administrator Badge
 > * _The Heads of VRC MagicChatbox_
 >   *  This badge is reserved for administrators who oversee and manage the entire platform.
-
+> [!NOTE]
 > ### 💻 Developer Badge
 > * _Programming Assistants of MCB_
 >   *  Developers responsible for maintaining and improving the functionality of the MagicChatbox .
-
+> [!NOTE]
 > ### 👥 Staff Badge
 > * _Moderators, Supporters, and Content Creators of MCB_
 >   *  This badge is awarded to the team responsible for moderating the MagicChatbox, offering support, and handling other important tasks.
-
+> [!NOTE]
 > ### 🌍 Translator Badge
 > * _Translators of MCB_
 >   *  Given to those who have contributed by translating MagicChatbox into a specific language.
-
+> [!NOTE]
 > ### 🎨 Visual Badge
 > * _Designers and VRC Contributors_
 >   * For designers and contributors who provided special designs, artwork, or commissions for MagicChatbox .
-
+> [!NOTE]
 > ### 🚀 Booster Badge
 > * _Discord Server Booster_
 >   *  This badge is awarded to anyone who boosts the official MagicChatbox Discord server.
-
+> [!NOTE]
 > ### 💎 Early Supporter Badge
 > * _Supporters or Donors of MCB in its Early Days_
 >   *  For users who supported or donated to the MagicChatbox project in its early stages.
-
+> [!NOTE]
 > ### 💙 Pulsoid Staff Badge
 > * _Lead Member of Our Pulsoid Partner_
 >   *  This badge is awarded to the lead members of our partner, Pulsoid.
-
-<hr>
-
-![Banner MagicChatbox event badges](https://github.com/user-attachments/assets/ef306b19-8c55-4f9f-bedb-6128860e64df)
-
-Event badges are unlocked by participating in official MagicChatbox events hosted within VRChat. These events can range from community meetups to themed parties, and every time you join an event, your event badge is upgraded.
-
-> ### 🏟️ How to Unlock Event Badges
-> * **First Event Badge: Simply attend your first official MagicChatbox event within VRChat.** 
->   * Whether it's a casual meetup or a large-scale event, you will unlock your very first badge upon participation.
-
-> * **Prestige Upgrades: After your first event, each additional event will upgrade your badge.** 
->   * For example, after attending your second event, your badge will upgrade to 2️⃣. This continues for each event you attend, showing off your level of engagement with the community.
-
-> * **Special Event Recognition: Some events may offer unique versions of the event badge.** 
->   * For instance, if you attend a special anniversary celebration or contribute to an event in a significant way, you might receive a different variation of the badge.
-
-> ### 🎫 Why Attend Events?
-> * Community Involvement: Joining events is a great way to become an active part of the MagicChatbox community. 
->   * It’s an opportunity to meet fellow users, share experiences, and enjoy fun activities.
-
-> * Exclusive Content: Some events may offer exclusive content, like custom avatars, room designs, or mini-games, 
->   * which are only accessible during these gatherings.
-
-> * Event-Only Rewards: Special event-only badges and other rewards might be up for grabs during certain celebrations, 
->   * so make sure to attend as many events as possible!
-
-<hr>
-
-![Banner MagicChatbox DAYSTREAK](https://github.com/user-attachments/assets/037e6381-bece-4451-92c6-25380beee02f)
-
-The Daystreak badge is one that rewards consistent daily activity within MagicChatbox. Each day you remain active, your Daystreak increases, and with it, your badge is upgraded to reflect your ongoing dedication.
-
-> ### 🔥 How the Daystreak Badge Works
-> * First Day: On your first day of activity, you will unlock the 🔥¹ badge. 
->   * This shows that you've started your streak.
-
-> * Building the Streak: For every consecutive day you stay active, the number on your badge increases. 
->   * For example, after two days of consecutive activity, your badge will show 🔥².
-
-> * Maintaining the Streak: Your streak will continue to grow as long as you remain active daily. 
->   * If you miss a day, your streak resets, and you’ll have to start over from 🔥¹.
-
-> ### ❔ Why Earn a Daystreak Badge?
-> * Demonstrates Dedication: This badge shows how dedicated you are to the MagicChatbox community. The longer your streak, the more it highlights your commitment.
-
-> * Possible Rewards: Maintaining a high streak might unlock future rewards, such as exclusive features or recognition within the community.
-Challenge Yourself: See how long you can keep your streak alive! It’s a fun challenge to stay active and connected every day.
 
 <hr>
 
@@ -168,3 +121,51 @@ These badges are for special achievements or secret discoveries.
 >   * Is magicchatbox against TOS?
 
 > ### More coming soon...
+
+<hr>
+
+![Banner MagicChatbox event badges](https://github.com/user-attachments/assets/ef306b19-8c55-4f9f-bedb-6128860e64df)
+
+Event badges are unlocked by participating in official MagicChatbox events hosted within VRChat. These events can range from community meetups to themed parties, and every time you join an event, your event badge is upgraded.
+
+> ### 🏟️ How to Unlock Event Badges
+> * **First Event Badge: Simply attend your first official MagicChatbox event within VRChat.** 
+>   * Whether it's a casual meetup or a large-scale event, you will unlock your very first badge upon participation.
+
+> * **Prestige Upgrades: After your first event, each additional event will upgrade your badge.** 
+>   * For example, after attending your second event, your badge will upgrade to 2️⃣. This continues for each event you attend, showing off your level of engagement with the community.
+
+> * **Special Event Recognition: Some events may offer unique versions of the event badge.** 
+>   * For instance, if you attend a special anniversary celebration or contribute to an event in a significant way, you might receive a different variation of the badge.
+
+> ### 🎫 Why Attend Events?
+> * Community Involvement: Joining events is a great way to become an active part of the MagicChatbox community. 
+>   * It’s an opportunity to meet fellow users, share experiences, and enjoy fun activities.
+
+> * Exclusive Content: Some events may offer exclusive content, like custom avatars, room designs, or mini-games, 
+>   * which are only accessible during these gatherings.
+
+> * Event-Only Rewards: Special event-only badges and other rewards might be up for grabs during certain celebrations, 
+>   * so make sure to attend as many events as possible!
+
+<hr>
+
+![Banner MagicChatbox DAYSTREAK](https://github.com/user-attachments/assets/037e6381-bece-4451-92c6-25380beee02f)
+
+The Daystreak badge is one that rewards consistent daily activity within MagicChatbox. Each day you remain active, your Daystreak increases, and with it, your badge is upgraded to reflect your ongoing dedication.
+
+> ### 🔥 How the Daystreak Badge Works
+> * First Day: On your first day of activity, you will unlock the 🔥¹ badge. 
+>   * This shows that you've started your streak.
+
+> * Building the Streak: For every consecutive day you stay active, the number on your badge increases. 
+>   * For example, after two days of consecutive activity, your badge will show 🔥².
+
+> * Maintaining the Streak: Your streak will continue to grow as long as you remain active daily. 
+>   * If you miss a day, your streak resets, and you’ll have to start over from 🔥¹.
+
+> ### ❔ Why Earn a Daystreak Badge?
+> * Demonstrates Dedication: This badge shows how dedicated you are to the MagicChatbox community. The longer your streak, the more it highlights your commitment.
+
+> * Possible Rewards: Maintaining a high streak might unlock future rewards, such as exclusive features or recognition within the community.
+Challenge Yourself: See how long you can keep your streak alive! It’s a fun challenge to stay active and connected every day.
