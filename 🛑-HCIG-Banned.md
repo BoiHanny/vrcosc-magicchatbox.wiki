@@ -6,7 +6,7 @@
 
 > [!CAUTION]
 > ### How Can I Get Banned?
-> We enforce our [Terms of Service (TOS)](Security.md) to maintain a respectful and safe environment for all users. We reserve the right to suspend or ban any MagicChatbox account if users violate our guidelines or if there are indications that the MagicChatbox image is being tarnished. This includes, but is not limited to, the following actions:
+> We enforce our [Terms of Service (TOS)](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md) to maintain a respectful and safe environment for all users. We reserve the right to suspend or ban any MagicChatbox account if users violate our guidelines or if there are indications that the MagicChatbox image is being tarnished. This includes, but is not limited to, the following actions:
 > * Spreading hate speech
 > * Promoting antisemitism
 > * Engaging in bullying or harassment
