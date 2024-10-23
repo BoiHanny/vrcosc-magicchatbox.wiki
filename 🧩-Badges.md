@@ -101,7 +101,7 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 >
 > ### 🚬 Badge "Bad Habits."
 > * _Epic Badge_
->   * Be AFK every 5 Minutes for 1 Hour.
+>   * Be AFK every 5 Minutes for a period of 30 Minutes.
 >
 > ### ✨ Badge "Hell yeah!"
 > * _Exclusive for Pulsoid BRO Members_
