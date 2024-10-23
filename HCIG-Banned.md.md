@@ -27,4 +27,4 @@
 >
 > 4. **CND Ban:** This ban is included in the source code of MCB. CND bans can uninstall the chatbox via a prompt. This is an emergency measure to protect license guidelines. If you attempt to modify the heart rate feature, the system will detect it on boot up, force uninstall all MagicChatbox data, and block you from using the software again without an “Unlock Token” from an Administrator. CND bans are typically not lifted because they are based on clear breaches of license guidelines.
 >
-> 5. **Fake Ban Message:** Although not a real ban, this can cause confusion. Admins can display a fake ban message to scare you. This is a rare achievement you can unlock, saying “An Admin tried to ban you but god didn’t let that slide.” Check the Badges to see what this unlocks.
+> 5. **Fake Ban Message:** Although not a real ban, this can cause confusion. Admins can display a fake ban message to scare you. This is a rare achievement you can unlock, saying “An Admin tried to ban you but god didn’t let that slide.” Check the [Badges](Badges.md) to see what this unlocks.
