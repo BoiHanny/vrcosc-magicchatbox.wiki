@@ -98,7 +98,7 @@ With trend indicators, MagicChatbox can show you how your heart rate is changing
 
 
 
-## Unlock a permanent 15% Discount on Pulsoid's BRO Plan
+## <img src="https://github.com/user-attachments/assets/61dce195-46b1-4a5a-ba2e-8dae90b4ac25" alt="8689219_discount_voucher_coupon_sales_marketing_icon" width="25" height="25"> Unlock a permanent 15% Discount on Pulsoid's BRO Plan
 
 MagicChatbox users can take advantage of a 15% discount on **Pulsoid’s BRO Plan**. This plan unlocks premium features and gives you access to seamless integrations with VRChat and MagicChatbox.
 
