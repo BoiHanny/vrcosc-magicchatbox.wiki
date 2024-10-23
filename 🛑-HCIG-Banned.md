@@ -32,7 +32,7 @@
 > [!CAUTION]
 > ### How Can I Appeal My Ban?
 > You always have the chance to submit a ban appeal, [except in the case of a CND Ban](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%9B%91-HCIG-Banned), which cannot be lifted. Here are your options:
-> 1. **Official Discord Server:** Create a ticket in the Discord server under the category “Ban Appeal.” Fill out the form that appears and wait for a moderator to respond to your case.
+> 1. **Official Discord Server:** Create a ticket in the [Discord server](https://discord.com/magicchatbox) under the category “Ban Appeal.” Fill out the form that appears and wait for a moderator to respond to your case.
 >
 > 2. **Email Appeal:** Send an email to appeal@magicchatbox.com or appeal@magiclabs.com. Include your VRC-Name, the honest reason you got banned, and if available, the BAN-ID shown in the pop-up window. Also, explain your situation. The BAN-ID is optional, but all other information is required.
 >
