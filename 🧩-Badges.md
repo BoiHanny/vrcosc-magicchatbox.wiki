@@ -119,6 +119,15 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 🪷 Badge "Tupper the goat!"
 > * _Secret Badge_
 >   * Is magicchatbox against TOS?
+>
+> ### 🪄 Badge "OVERLORD"
+> * _Secret Badge_
+>   * Discovered by finding another hidden secret.
+>
+> ### 🎰 Badge "Jackpot!"
+> * _Secret Badge_
+>   * Discovered by finding another hidden secret.
+>
 
 > ### More coming soon...
 
