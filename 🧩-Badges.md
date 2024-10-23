@@ -126,6 +126,10 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 💷 Badge "Unfair!"
 > * _Exclusive Booster Badge_
 >   * Enable your extra features only for boosters!
+>
+> ### 🕯️ Badge "FLASHBANG"
+> * _Epic Badge_
+>   * Get flashed by the software by a rare chance!
 
 > [!CAUTION]
 > ## Secret Achievement
