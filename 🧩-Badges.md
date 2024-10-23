@@ -118,6 +118,10 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 💤 Badge "Am eepyy..."
 > * _Epic Badge_
 >   * Be awake when your local time hits 3AM.
+>
+> ### 🖼️ Badge "Pay to Win"
+> * _Exclusive Booster Badge_
+>   * Change your color scheme of the software for the first time.
 
 > [!CAUTION]
 > ## Secret Achievement
