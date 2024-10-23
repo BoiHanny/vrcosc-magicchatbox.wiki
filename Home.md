@@ -15,7 +15,7 @@
 | ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explained the MagicChatbox Rank Feature. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
 
-_🔒 = Feature is not publicly available._
+_🔒 = Feature is not publicly available yet._
 
 ## 📦 Forks
 
