@@ -71,6 +71,10 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 🐉 Badge "Dragon Stance"
 > * _Legendary FBT Achievement_
 >   * Perform and hold a complex martial arts pose, like the Dragon Stance, perfectly in Full Body Tracking for 5 minutes.
+>
+> ### 🏳️ Badge "Last Stand"
+> * _Legendary Achievement_
+>   * Let someone punch your chest 100 times.
 
 
 > [!IMPORTANT]
