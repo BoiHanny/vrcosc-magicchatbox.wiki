@@ -18,7 +18,7 @@
 
 > [!CAUTION]
 > ### How Do I Know I Got Banned?
-> There are [five ways you might realize you’ve been banned](HCIG-Banned.md). In each case, the MagicChatbox software will display a pop-up window (not for the 4. option) informing you of the punishment, including the reason and duration (which could be permanent). The window will also provide a link to the Discord server for possible appeals.
+> There are [five ways you might realize you’ve been banned](🛑-HCIG-Banned.md). In each case, the MagicChatbox software will display a pop-up window (not for the 4. option) informing you of the punishment, including the reason and duration (which could be permanent). The window will also provide a link to the Discord server for possible appeals.
 > 1. **Chatbox Disappearance:** The most common ban. The chatbox will no longer appear, and the MagicChatbox will stop sending data to the OSC server. A pop-up will inform you that you have been banned and provide contact details for support services.
 >
 > 2. **Integration Display Ban:** Moderators often use this method. Your chatbox will display messages such as “This user has been banned from using MagicChatbox Services,” “This user has been muted by an official MCB-Staff member,” or “This user has a mute ban for 00:00:00 Duration.” This typically occurs if you are mute banned by a moderator or if the system automatically bans you for repeated misbehavior, such as impersonating staff. A pop-up will also appear in these cases.
@@ -31,7 +31,7 @@
 
 > [!CAUTION]
 > ### How Can I Appeal My Ban?
-> You always have the chance to submit a ban appeal, [except in the case of a CND Ban](HCIG-Banned.md), which cannot be lifted. Here are your options:
+> You always have the chance to submit a ban appeal, [except in the case of a CND Ban](🛑-HCIG-Banned.md), which cannot be lifted. Here are your options:
 > 1. **Official Discord Server:** Create a ticket in the Discord server under the category “Ban Appeal.” Fill out the form that appears and wait for a moderator to respond to your case.
 >
 > 2. **Email Appeal:** Send an email to appeal@magicchatbox.com or appeal@magiclabs.com. Include your VRC-Name, the honest reason you got banned, and if available, the BAN-ID shown in the pop-up window. Also, explain your situation. The BAN-ID is optional, but all other information is required.
