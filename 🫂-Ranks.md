@@ -2,11 +2,11 @@ MagicChatbox Ranks are displayed inside the Chatbox for staff and special positi
 
 `Note: When V2 is released, the autoupdater will disable old versions, forcing an upgrade and preventing their use.`
 
-# What Ranks do exist?
+# 🫂 What Ranks do exist?
 
-The following ranks can be displayed for a user with access to this feature:
+**The following ranks can be displayed for a user with access to this feature:**
 
-> [!TIP]
+> [!IMPORTANT]
 > ### ✴️ MCB-ADMINISTRATOR
 > * A Head Member of MagicChatbox, overseeing operations and management.
 >   * [Preview/Picture](Picture.md)
@@ -24,3 +24,4 @@ The following ranks can be displayed for a user with access to this feature:
 >   * [Preview/Picture](Picture.md)
 >
 
+> The various ranks in MagicChatbox serve as identifiers for community members, allowing users to recognize direct points of contact within the game. This structure facilitates effective moderation of the MagicChatbox. For instance, moderators and administrators can swiftly address rule violations, such as banning a user for spreading hate speech against minorities, ensuring a safe and respectful environment for all users.
