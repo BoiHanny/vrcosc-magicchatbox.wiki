@@ -74,7 +74,7 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 >
 > ### 🏳️ Badge "Last Stand"
 > * _Legendary Achievement_
->   * Let someone punch your chest 100 times.
+>   * Let someone punch your chest 1000 times.
 
 
 > [!IMPORTANT]
