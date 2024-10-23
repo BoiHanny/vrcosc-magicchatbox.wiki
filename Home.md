@@ -12,7 +12,7 @@
 | ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🩵-Heart-Rate) | Instructions to use the Heart Rate Module + Get Permanent 15% Discount. |
 | ◥◣  [Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🎼-Music-Display) | Instructions to use the Music Display. |
 | ◥◣  [Badges 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🧩-Badges) | All unlockable badges of MagicChatbox. |
-| ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explained the MagicChatbox Rank Feature. |
+| ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explains the MagicChatbox Rank Feature. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
 
 _🔒 = Feature is not publicly available yet._
