@@ -24,4 +24,6 @@ MagicChatbox Ranks are displayed inside the Chatbox for staff and special positi
 >   * [Preview/Picture](Picture.md)
 >
 
-> The various ranks in MagicChatbox serve as identifiers for community members, allowing users to recognize direct points of contact within the game. This structure facilitates effective moderation of the MagicChatbox. For instance, moderators and administrators can swiftly address rule violations, such as banning a user for spreading hate speech against minorities, ensuring a safe and respectful environment for all users. For detailed information on our banning procedures, please refer to the section titled [How Can I Get Banned?](HCIG-Banned.md)
+> The various ranks in MagicChatbox serve as identifiers for community members, allowing users to recognize direct points of contact within the game. This structure facilitates effective moderation of the MagicChatbox. For instance, moderators and administrators can swiftly address rule violations, such as banning a user for spreading hate speech against minorities, ensuring a safe and respectful environment for all users.
+ 
+> For detailed information on our banning procedures, please refer to the section [How Can I Get Banned?](HCIG-Banned.md)
