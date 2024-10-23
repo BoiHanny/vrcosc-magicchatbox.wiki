@@ -9,7 +9,7 @@
 | ◥◣  [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | Comprehensive guide to advanced audio setups and configurations. |
 | ◥◣  [Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📐-Personal-Status-Feature) | Instructions to use the Status Module. |
 | ◥◣  [Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🪟-Window-Activity) | Instructions to use the Window Module. |
-| ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🩵-Heart-Rate) | Instructions to use the Heart Rate Module + Get Permanent 15% Discount. |
+| ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | Instructions to use the Heart Rate Module + <img src="https://github.com/user-attachments/assets/61dce195-46b1-4a5a-ba2e-8dae90b4ac25" alt="8689219_discount_voucher_coupon_sales_marketing_icon" width="16" height="13"> Get Permanent 15% Discount. |
 | ◥◣  [Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🎼-Music-Display) | Instructions to use the Music Display. |
 | ◥◣  [Badges 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🧩-Badges) | All unlockable badges of MagicChatbox. |
 | ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explains the MagicChatbox Rank Feature. |
