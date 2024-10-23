@@ -163,7 +163,10 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 💦 Badge "H-How lewdd!"
 > * _Secret Badge_
 >   * N-No way you did that!
-
+>
+> ### 🕰️ Badge "I've been there."
+> * _Mythical Badge_
+>   * You are not only a Veteran. You've been there since i can think.
 > ### More coming soon...
 
 <hr>
