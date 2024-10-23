@@ -36,4 +36,4 @@
 >
 > 2. **Email Appeal:** Send an email to appeal@magicchatbox.com or appeal@magiclabs.com. Include your VRC-Name, the honest reason you got banned, and if available, the BAN-ID shown in the pop-up window. Also, explain your situation. The BAN-ID is optional, but all other information is required.
 >
-> 3. **Wait for Time Ban to End:** If you have a time-limited ban, you can wait for the timer to expire. Your access to the chatbox will be automatically restored. If you believe you were falsely muted, you can submit an appeal ticket in the Discord, providing proof that the ban was incorrect.
+> 3. **Wait for Time Ban to End:** If you have a time-limited ban, you can wait for the timer to expire. Your access to the chatbox will be automatically restored. If you believe you were falsely banned, you can submit an appeal ticket in the Discord, providing proof that the ban was incorrect.
