@@ -73,8 +73,12 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 >   * Perform and hold a complex martial arts pose, like the Dragon Stance, perfectly in Full Body Tracking for 5 minutes.
 >
 > ### 🏳️ Badge "Last Stand"
-> * _Legendary Achievement_
+> * _Legendary Badge_
 >   * Let someone punch your chest 1000 times.
+>
+> ### 🪫 Badge "Inconvenient"
+> * _Legendary Badge_
+>   * Wear a avatar with 500 mbits.
 
 
 > [!IMPORTANT]
