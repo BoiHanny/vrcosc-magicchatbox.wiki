@@ -43,7 +43,7 @@ Those badges can be unlocked by having a certain position in the community.
 
 ![Banner MagicChatbox MISCELLANEOUS](https://github.com/user-attachments/assets/6ef441f7-1a16-4a8c-b00f-caad2a0b790e)
 
-These badges are for special achievements or secret discoveries.
+These badges can be unlocked by completing specific tasks or uncovering hidden secrets.
 
 > [!WARNING]
 > ## Legendary Achievement
