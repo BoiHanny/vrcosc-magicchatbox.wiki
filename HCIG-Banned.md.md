@@ -28,3 +28,12 @@
 > 4. **CND Ban:** This ban is included in the source code of MCB. CND bans can uninstall the chatbox via a prompt. This is an emergency measure to protect license guidelines. If you attempt to modify the heart rate feature, the system will detect it on boot up, force uninstall all MagicChatbox data, and block you from using the software again without an “Unlock Token” from an Administrator. CND bans are typically not lifted because they are based on clear breaches of license guidelines.
 >
 > 5. **Fake Ban Message:** Although not a real ban, this can cause confusion. Admins can display a fake ban message to scare you. This is a rare achievement you can unlock, saying “An Admin tried to ban you but god didn’t let that slide.” Check the [Badges](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A7%A9-Badges) to see what this unlocks.
+
+> [!CAUTION]
+> ### How Can I Appeal My Ban?
+> You always have the chance to submit a ban appeal, except in the case of a CND Ban, which cannot be lifted. Here are your options:
+> 1. **Official Discord Server:** Create a ticket in the Discord server under the category “Ban Appeal.” Fill out the form that appears and wait for a moderator to respond to your case.
+>
+> 2. **Email Appeal:** Send an email to appeal@magicchatbox.com or appeal@magiclabs.com. Include your VRC-Name, the honest reason you got banned, and if available, the BAN-ID shown in the pop-up window. Also, explain your situation. The BAN-ID is optional, but all other information is required.
+>
+> 3. **Wait for Time Ban to End:** If you have a time-limited ban, you can wait for the timer to expire. Your access to the chatbox will be automatically restored. If you believe you were falsely muted, you can submit an appeal ticket in the Discord, providing proof that the ban was incorrect.
