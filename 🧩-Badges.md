@@ -122,6 +122,10 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > ### 🖼️ Badge "Pay to Win"
 > * _Exclusive Booster Badge_
 >   * Change your color scheme of the software for the first time.
+>
+> ### 💷 Badge "Unfair!"
+> * _Exclusive Booster Badge_
+>   * Enable your extra features only for boosters!
 
 > [!CAUTION]
 > ## Secret Achievement
