@@ -10,31 +10,31 @@ Those badges can be unlocked by having a certain position in the community.
 > ### ✴️ Administrator Badge
 > * _The Heads of VRC MagicChatbox_
 >   *  This badge is reserved for administrators who oversee and manage the entire platform.
-> [!NOTE]
+> 
 > ### 💻 Developer Badge
 > * _Programming Assistants of MCB_
 >   *  Developers responsible for maintaining and improving the functionality of the MagicChatbox .
-> [!NOTE]
+> 
 > ### 👥 Staff Badge
 > * _Moderators, Supporters, and Content Creators of MCB_
 >   *  This badge is awarded to the team responsible for moderating the MagicChatbox, offering support, and handling other important tasks.
-> [!NOTE]
+> 
 > ### 🌍 Translator Badge
 > * _Translators of MCB_
 >   *  Given to those who have contributed by translating MagicChatbox into a specific language.
-> [!NOTE]
+> 
 > ### 🎨 Visual Badge
 > * _Designers and VRC Contributors_
 >   * For designers and contributors who provided special designs, artwork, or commissions for MagicChatbox .
-> [!NOTE]
+> 
 > ### 🚀 Booster Badge
 > * _Discord Server Booster_
 >   *  This badge is awarded to anyone who boosts the official MagicChatbox Discord server.
-> [!NOTE]
+> 
 > ### 💎 Early Supporter Badge
 > * _Supporters or Donors of MCB in its Early Days_
 >   *  For users who supported or donated to the MagicChatbox project in its early stages.
-> [!NOTE]
+> 
 > ### 💙 Pulsoid Staff Badge
 > * _Lead Member of Our Pulsoid Partner_
 >   *  This badge is awarded to the lead members of our partner, Pulsoid.
