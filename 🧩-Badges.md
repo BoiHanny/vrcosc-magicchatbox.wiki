@@ -122,11 +122,11 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 >
 > ### 🪄 Badge "OVERLORD"
 > * _Secret Badge_
->   * Discovered by finding another hidden secret.
+>   * So many.. There is so many!
 >
 > ### 🎰 Badge "Jackpot!"
 > * _Secret Badge_
->   * Discovered by finding another hidden secret.
+>   * All on red.
 >
 
 > ### More coming soon...
