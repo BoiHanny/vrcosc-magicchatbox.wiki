@@ -107,6 +107,9 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > * _Exclusive for Pulsoid BRO Members_
 >   * Unlock an Pulsoid BRO subscription!
 >
+> ### 💤 Badge "Am eepyy..."
+> * _Epic Badge_
+>   * Be awake when your local time hits 3AM.
 
 > [!CAUTION]
 > ## Secret Achievement
@@ -137,6 +140,9 @@ These badges can be unlocked by completing specific tasks or uncovering hidden s
 > * _Secret Badge_
 >   * All on red.
 >
+> ### 💦 Badge "H-How lewdd!"
+> * _Secret Badge_
+>   * N-No way you did that!
 
 > ### More coming soon...
 
