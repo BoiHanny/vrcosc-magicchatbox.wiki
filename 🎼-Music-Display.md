@@ -27,7 +27,7 @@ In the main view, you can configure your music display settings and manage vario
 
 ## Music Display Options
 
-!image2
+![image](https://github.com/user-attachments/assets/c440441b-49af-468b-afef-49442e073225)
 
 > ### 1. Display Prefix and Custom Icon
 You can add a prefix symbol to make your music status stand out visually. There’s also the option to choose a custom icon for your music display to give it a more personal touch.
@@ -49,7 +49,7 @@ Another useful feature is automatic detection when no music is playing. This fea
 
 ## Music Management
 
-!image3
+![image](https://github.com/user-attachments/assets/69bbc088-107d-4a9e-8a66-f443745dee37)
 
 In this section, you can manage your displayed tracks. You have the option to view your recently played tracks, your saved tracks, or sort them by play date.
 
