@@ -3,7 +3,7 @@
 ## Music Display Overview
 In the main view, you can configure your music display settings and manage various options. This feature is available for both desktop and VR modes. Simply toggle the switch to enable your music display.
 
-!image1
+![image](https://github.com/user-attachments/assets/2bdb7aaa-a1c4-482f-bae1-fdc8ab36d071)
 
 
 ## Supported Media Applications
