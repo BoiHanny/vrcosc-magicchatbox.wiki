@@ -2,7 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>MagicChatbox Pulsoid Heart Rate and OSC Integration Guide</h1>
 <p>The <strong>Pulsoid Heart Rate</strong> feature in MagicChatbox allows you to display your heart rate in real-time, fully integrated with Pulsoid. It’s compatible with a range of smartwatches and fitness trackers, such as <strong>Apple Watch</strong>, <strong>Garmin</strong>, and <strong>Fitbit</strong>, ensuring you have seamless heart rate monitoring while you are in VR or desktop mode.</p>
-<p><img src="https://github.com/user-attachments/assets/974cc624-ab38-4870-95e9-80791acacf59" alt="Pulsoid Heart Rate Overview"></p>
+<p><img src="https://github.com/user-attachments/assets/65036cc5-586f-4b03-905b-2a6563af18a4" alt="Pulsoid Heart Rate Overview"></p>
+
 <h2>Installation and Configuration</h2>
 <h3><strong>Requirements:</strong></h3>
 <ul>
@@ -63,7 +64,9 @@
 <ul>
 <li>Log into your Pulsoid account with an active BRO subscription and click on <strong>"Authorize app"</strong>.</li>
 </ul>
-<p><img src="https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/6b596ca9-9ea4-4204-833c-55738ec5f251" alt="Authorize App"></p>
+
+
+<p><img src="https://github.com/user-attachments/assets/6a57c498-dddd-4e38-a741-969ef84ff526" alt="Authorize App"></p>
 </li>
 <li>
 <p><strong>Confirmation:</strong></p>
