@@ -74,4 +74,4 @@ If you believe your ban was issued in error, you have the following options:
    Submit an appeal by creating a ticket in the appropriate channel. A moderator will review your case, but please note that most bans remain irreversible.
 
 2. **Email Appeal:**  
-   Send an email to [[support@magicchatbox.com](mailto:support@magicchatbox.com)](mailto:support@magicchatbox.com) with your VRC-Name and a detailed, honest explanation of your situation.
+   Send an email to [support@magicchatbox.com](mailto:support@magicchatbox.com) with your VRC-user ID and a detailed, honest explanation of your situation.
