@@ -10,7 +10,7 @@
 We are dedicated to maintaining a respectful and safe environment for all MagicChatbox users. Our [Terms of Service (TOS)](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md) ensure that all interactions remain civil and free of harmful language.
 
 > [!CAUTION]
-> ### **Please note:** Any language or behavior in lobbies that causes friction or disrupts the experience for others will be subject to enforcement.
+> ### **Any language or behavior in lobbies that causes friction or disrupts the experience for others will be subject to enforcement.**
 ### Guidelines for Acceptable Use
 
 - **No Hate Speech:**  
