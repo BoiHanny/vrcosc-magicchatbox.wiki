@@ -1,6 +1,6 @@
 MagicChatbox Ranks are displayed inside the Chatbox for staff and special positions, bypassing the “integrationsmove” feature. Regular users can’t write phrases like “MagicChatbox Admin” in their status, as the system blocks them. Verified ranks have unique animations that regular users can’t replicate, preventing identity theft and impersonation, which are strictly prohibited under our [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md).
 
-`Note: When V2 is released, the autoupdater will disable old versions, forcing an upgrade and preventing their use.`
+`Note: When V2 is released, the autoupdater might add word filters for ranks indicating "MCB-Rank".`
 
 # 🫂 What Ranks do exist?
 
@@ -19,7 +19,7 @@ MagicChatbox Ranks are displayed inside the Chatbox for staff and special positi
 > * Responsible for overseeing user interactions and ensuring community guidelines are followed.
 >   * [Preview/Picture](Picture.md)
 >
-> ### ♾️ MCB-LIGHT
+> ### ♾️ MCB-CONTENT
 > * A versatile role encompassing various staff positions such as Supporter, Content Creator, and Designer.
 >   * [Preview/Picture](Picture.md)
 >
