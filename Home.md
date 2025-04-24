@@ -13,7 +13,7 @@
 | ◥◣  [Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🎼-Music-Display) | Instructions to use the Music Display. |
 | ◥◣  [Achievements 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📦-Achievements) | All unlockable badges of MagicChatbox. |
 | ◥◣  [Daystreak Badge 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🔥-Daystreak-Badge) | Explains the MagicChatbox Rank Feature. |
-| ◥◣  [Event Badge🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🔥-Daystreak-Badges) | Explains the MagicChatbox Rank Feature. |
+| ◥◣  [Event Badge🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🧩-Event-Badges) | Explains the MagicChatbox Rank Feature. |
 | ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explains the MagicChatbox Rank Feature. |
 | ◥◣  [HCIG Banned🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%9B%91-HCIG-Banned) | Understanding MagicChatbox ban procedures. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
