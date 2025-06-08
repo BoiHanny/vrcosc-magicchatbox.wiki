@@ -66,14 +66,15 @@ We are dedicated to maintaining a respectful and safe environment for all MagicC
 > In every instance, if a ban is applied, you will receive a notification detailing the type of ban, the reason for the action, and (when applicable) the duration.
 ---
 
-## How Can I Appeal My Ban?
-
-In most cases, bans are not reversible. We maintain a robust management system—including screenshots and video recordings—to support our enforcement actions. Each ban is carefully reviewed by multiple staff members to ensure fairness and prevent personal biases from influencing decisions.
-
-If you believe your ban was issued in error, you have the following options:
-
-1. **Join Our Discord Server:**  
-   Submit an appeal by creating a ticket in the appropriate channel. A moderator will review your case, but please note that most bans remain irreversible.
-
-2. **Email Appeal:**  
-   Send an email to [support@magicchatbox.com](mailto:support@magicchatbox.com) with your VRC-user ID and a detailed, honest explanation of your situation.
+> [!TIP]
+> ## How Can I Appeal My Ban?
+>
+> In most cases, bans are not reversible. We maintain a robust management system—including screenshots and video recordings—to support our enforcement actions. Each ban is carefully reviewed by multiple staff members to ensure fairness and prevent personal biases from influencing decisions.
+> 
+> If you believe your ban was issued in error, you have the following options:
+> 
+> 1. **Join Our Discord Server:**  
+>    Submit an appeal by creating a ticket in the appropriate channel. A moderator will review your case, but please note that most bans remain > irreversible.
+> 
+> 2. **Email Appeal:**  
+>    Send an email to [support@magicchatbox.com](mailto:support@magicchatbox.com) with your VRC-user ID and a detailed, honest explanation of your situation.
