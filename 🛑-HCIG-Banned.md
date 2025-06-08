@@ -67,7 +67,7 @@ We are dedicated to maintaining a respectful and safe environment for all MagicC
 ---
 
 > [!TIP]
-> ## How Can I Appeal My Ban?
+> ## 🔐 How Can I Appeal My Ban?
 >
 > In most cases, bans are not reversible. We maintain a robust management system—including screenshots and video recordings—to support our enforcement actions. Each ban is carefully reviewed by multiple staff members to ensure fairness and prevent personal biases from influencing decisions.
 > 
