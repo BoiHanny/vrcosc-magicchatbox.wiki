@@ -7,20 +7,20 @@ MagicChatbox Ranks are displayed inside the Chatbox for staff and special positi
 **The following ranks can be displayed for a user with access to this feature:**
 
 > [!IMPORTANT]
-> ### ✴️ MCB-ADMINISTRATOR
+> ### ✴️ ADMINISTRATOR
 > * A Head Member of MagicChatbox, overseeing operations and management.
 >   * [Preview/Picture](Picture.md)
 >
-> ### 🛜 MCB-DEVELOPER
+> ### 🛜 DEVELOPER
 > * A key contributor to the development and maintenance of MagicChatbox.
 >   * [Preview/Picture](Picture.md)
 >
-> ### 🛡️ MCB-MODERATOR
+> ### 🛡️ MODERATOR
 > * Responsible for overseeing user interactions and ensuring community guidelines are followed.
 >   * [Preview/Picture](Picture.md)
 >
-> ### ♾️ MCB-CONTENT
-> * A versatile role encompassing various staff positions such as Supporter, Content Creator, and Designer.
+> ### ♾️ INNOVATION
+> * A versatile role encompassing various staff positions such as Innovations management, Content Creator, and Designer.
 >   * [Preview/Picture](Picture.md)
 >
 
