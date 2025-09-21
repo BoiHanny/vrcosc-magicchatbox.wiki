@@ -1,3 +1,7 @@
+<img width="1200" height="200" alt="Hyrachia" src="https://github.com/user-attachments/assets/a5dfb77e-aa32-473c-acdf-661484634ae3" />
+
+---
+
 MagicChatbox Ranks are displayed inside the Chatbox for staff and special positions, bypassing the “integrationsmove” feature. Regular users can’t write phrases like “MagicChatbox Admin” in their status, as the system blocks them. Verified ranks have unique animations that regular users can’t replicate, preventing identity theft and impersonation, which are strictly prohibited under our [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md).
 
 `Note: When V2 is released, the autoupdater might add word filters for ranks indicating "MCB-Rank".`
