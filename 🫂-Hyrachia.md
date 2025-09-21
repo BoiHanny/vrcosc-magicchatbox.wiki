@@ -11,19 +11,19 @@ MagicChatbox Ranks are displayed inside the Chatbox for staff and special positi
 **The following ranks can be displayed for a user with access to staff permissions:**
 
 > [!NOTE]
-> ### <img width="38" height="36" alt="TestIcon" src="https://github.com/user-attachments/assets/d7f62feb-ec7e-422d-ab8b-785d7a097059" />── ADMINISTRATOR
+> ### <img width="38" height="36" alt="TestIcon" src="https://github.com/user-attachments/assets/d7f62feb-ec7e-422d-ab8b-785d7a097059" />── ADMINISTRATION DEPARTMENT
 > * A Head Member of MagicChatbox, overseeing operations and management.
 >   * [Preview/Picture](Picture.md)
 >
-> ### <img width="34" height="38" alt="Developer" src="https://github.com/user-attachments/assets/ae209788-bdc3-4e2d-952a-8c89c74517b4" />── DEVELOPER
+> ### <img width="34" height="38" alt="Developer" src="https://github.com/user-attachments/assets/ae209788-bdc3-4e2d-952a-8c89c74517b4" />── DEVELOPMENT DEPARTMENT
 > * A key contributor to the development and maintenance of MagicChatbox.
 >   * [Preview/Picture](Picture.md)
 >
-> ### <img width="38" height="39" alt="Moderator" src="https://github.com/user-attachments/assets/747771e6-c870-414c-814b-d3589c426fbd" />── MODERATOR
+> ### <img width="38" height="39" alt="Moderator" src="https://github.com/user-attachments/assets/747771e6-c870-414c-814b-d3589c426fbd" />── MODERATION DEPARTMENT
 > * Responsible for overseeing user interactions and ensuring community guidelines are followed.
 >   * [Preview/Picture](Picture.md)
 >
-> ### <img width="38" height="39" alt="Innovation" src="https://github.com/user-attachments/assets/e6cc6394-c74d-4436-b91d-88710d1d6de2" />── INNOVATION
+> ### <img width="38" height="39" alt="Innovation" src="https://github.com/user-attachments/assets/e6cc6394-c74d-4436-b91d-88710d1d6de2" />── INNOVATION DEPARTMENT
 > * A versatile role encompassing various staff positions such as Innovations management, Content Creator, and Designer.
 >   * [Preview/Picture](Picture.md)
 >
