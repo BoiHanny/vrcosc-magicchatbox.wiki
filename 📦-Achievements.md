@@ -1,45 +1,21 @@
-![ACHIEVEMENTS](https://github.com/user-attachments/assets/207b7e74-40f8-4a41-a332-dccabb763c9f)
+<img width="1200" height="200" alt="Achievements" src="https://github.com/user-attachments/assets/5e98ab76-8d23-4611-9553-f01401c84f1c" />
+
+---
 
 **These badges can be unlocked by completing specific tasks or uncovering hidden secrets.**
 
-> [!WARNING]
-> ## Legendary Achievement
+> [!NOTE]
+> ## <img width="1000" height="100" alt="Common" src="https://github.com/user-attachments/assets/2524ea0d-719f-497f-9254-a9cbdad667cb" />
 >
-> ### 🌠 Badge "How did we get here?"
-> * _Legendary Badge_
->   * Meet Ethan in VRChat.
->
-> ### 🎇 Badge "Not any Boi? The Boi!"
-> * _Legendary Badge_
->   * Meet Hanny in VRChat.
->
-> ### 💘 Badge "Clinical Dead."
-> * _Legendary Badge Exclusive for Pulsoid BRO Members_
->   * Hit a BPM of 40 while being tracked.
->
-> ### 🐽 Badge "Boop Master"
-> * _Legendary Badge_
->   * Get booped on the nose 10,000 times in one day.
->
-> ### 🐞 Badge "I̸s̸ ̴t̸h̷i̶s̵ ̴w̷o̴r̸k̷i̴n̷g̶?̷"
-> * _Legendary Badge_
->   * Encounter a bug that is purposely there.
->
-> ### 🐉 Badge "Dragon Stance"
-> * _Legendary FBT Achievement_
->   * Perform and hold a complex martial arts pose, like the Dragon Stance, perfectly in Full Body Tracking for 5 minutes.
->
-> ### 🏳️ Badge "Last Stand"
-> * _Legendary Badge_
->   * Let someone punch your chest 1000 times.
->
-> ### 🪫 Badge "Inconvenient"
-> * _Legendary Badge_
->   * Wear a avatar with 500 mbits.
+> ### 🎉 Badge "First Time!"
+> * _Common Achievement_
+>   * This badge is only obtainable by having a MagicChatbox Account and using the MagicChatbox.
 
+---
 
 > [!IMPORTANT]
-> ## Epic Achievement
+> ## <img width="1000" height="100" alt="Epic" src="https://github.com/user-attachments/assets/8918db21-39a9-4994-a1d4-b92fdf8134f7" />
+>
 > ### 🏀 Badge "Burning Fitness"
 > * _Exclusive for Pulsoid BRO Members_
 >   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
@@ -88,8 +64,48 @@
 > * _Epic Badge_
 >   * Get flashed by the software by a rare chance!
 
+---
+
+> [!WARNING]
+> ## <img width="1000" height="100" alt="Legendary" src="https://github.com/user-attachments/assets/b4f028ef-ef1b-41a4-ba5d-3393640ee154" />
+>
+> ### 🌠 Badge "How did we get here?"
+> * _Legendary Badge_
+>   * Meet Ethan in VRChat.
+>
+> ### 🎇 Badge "Not any Boi? The Boi!"
+> * _Legendary Badge_
+>   * Meet Hanny in VRChat.
+>
+> ### 💘 Badge "Clinical Dead."
+> * _Legendary Badge Exclusive for Pulsoid BRO Members_
+>   * Hit a BPM of 40 while being tracked.
+>
+> ### 🐽 Badge "Boop Master"
+> * _Legendary Badge_
+>   * Get booped on the nose 10,000 times in one day.
+>
+> ### 🐞 Badge "I̸s̸ ̴t̸h̷i̶s̵ ̴w̷o̴r̸k̷i̴n̷g̶?̷"
+> * _Legendary Badge_
+>   * Encounter a bug that is purposely there.
+>
+> ### 🐉 Badge "Dragon Stance"
+> * _Legendary FBT Achievement_
+>   * Perform and hold a complex martial arts pose, like the Dragon Stance, perfectly in Full Body Tracking for 5 minutes.
+>
+> ### 🏳️ Badge "Last Stand"
+> * _Legendary Badge_
+>   * Let someone punch your chest 1000 times.
+>
+> ### 🪫 Badge "Inconvenient"
+> * _Legendary Badge_
+>   * Wear a avatar with 500 mbits.
+
+---
+
 > [!CAUTION]
-> ## Secret Achievement
+> ## <img width="1000" height="100" alt="Secret" src="https://github.com/user-attachments/assets/d10006db-75d5-4d1c-94a8-58715fa07f62" />
+>
 > ### ✝️ Badge "If God is for us. Who is against us?"
 > * _Secret Badge_
 >   * This badge is awarded only to those who unlock the secret achievement.
