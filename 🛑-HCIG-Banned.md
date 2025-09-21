@@ -1,16 +1,14 @@
-# HCIG Banned  
-![Banned](https://badgen.net/badge/BAN/INFORMATION/red/?icon=zeit)
+<img width="1200" height="200" alt="Punishment" src="https://github.com/user-attachments/assets/2324bf0d-28f6-42a9-8e5a-48847f0cfed8" /> 
+
+---
 
 **Last Regulation Update Date:** 08.03.2025
 
----
+![Banned](https://badgen.net/badge/BAN/INFORMATION/red/?icon=zeit)
 
 ## Policy On Prohibited Behavior
 
 We are dedicated to maintaining a respectful and safe environment for all MagicChatbox users. Our [Terms of Service (TOS)](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md) ensure that all interactions remain civil and free of harmful language.
-
-> [!IMPORTANT]
-> ### **Any language or behavior in lobbies that causes friction or disrupts the experience for others will be subject to enforcement.**
 
 > [!CAUTION]
 > ### Guidelines for Acceptable Use
@@ -59,11 +57,13 @@ We are dedicated to maintaining a respectful and safe environment for all MagicC
 > - **Overview:**  
 > Integration bans limit your ability to send or share content that may be considered offensive (such as hate speech) through chats, statuses, or custom settings.
 >   
-> - **Variations:** 
-> **Temporary Integration Ban:** Your ability to publish content is restricted for a set duration.
-> **Permanent Integration Ban:** The restrictions on content publishing remain indefinitely.
+> - **Variations:**
 > 
-> In every instance, if a ban is applied, you will receive a notification detailing the type of ban, the reason for the action, and (when applicable) the duration.
+>  - Temporary Integration Ban:** Your ability to publish content is restricted for a set duration.
+>
+>  - Permanent Integration Ban:** The restrictions on content publishing remain indefinitely.
+> 
+> **In every instance, if a ban is applied, you will receive a notification detailing the type of ban, the reason for the action, and (when applicable) the duration.**
 ---
 
 > [!TIP]
