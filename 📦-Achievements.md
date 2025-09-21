@@ -16,13 +16,9 @@
 > [!IMPORTANT]
 > ## <img width="1000" height="100" alt="Epic" src="https://github.com/user-attachments/assets/8918db21-39a9-4994-a1d4-b92fdf8134f7" />
 >
-> ### 🏀 Badge "Burning Fitness"
-> * _Exclusive for Pulsoid BRO Members_
->   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
->
-> ### 🕺 Badge "Diooo?"
-> * _Exclusive FBT Achievement_
->   * Perform a perfect pose in Full Body Tracking (FBT).
+> ### 🕯️ Badge "FLASHBANG"
+> * _Epic Badge_
+>   * Get flashed by the software by a rare chance!
 >
 > ### 🗣️ Badge "???"
 > * _Epic Badge_
@@ -32,25 +28,21 @@
 > * _Epic Badge_
 >   * Encounter a Moderation Troll in your MagicChatbox.
 >
-> ### 🧘 Badge "Zen Master"
-> * _Exclusive FBT Achievement_
->   * Hold a perfect meditation pose in Full Body Tracking (FBT) for 10 minutes without moving.
->
-> ### 👹 Badge "RAAAAAAAAAAAH"
-> * _Exclusive for Pulsoid BRO Members_
->   * Reach a BPM of 190.
->
 > ### 🚬 Badge "Bad Habits."
 > * _Epic Badge_
 >   * Be AFK every 5 Minutes for a period of 30 Minutes.
 >
-> ### ✨ Badge "Hell yeah!"
-> * _Exclusive for Pulsoid BRO Members_
->   * Unlock an Pulsoid BRO subscription!
->
 > ### 💤 Badge "Am eepyy..."
 > * _Epic Badge_
 >   * Be awake when your local time hits 3AM.
+>
+> ### 🕺 Badge "Diooo?"
+> * _Exclusive FBT Achievement_
+>   * Perform a perfect pose in Full Body Tracking (FBT).
+>
+> ### 🧘 Badge "Zen Master"
+> * _Exclusive FBT Achievement_
+>   * Hold a perfect meditation pose in Full Body Tracking (FBT) for 10 minutes without moving.
 >
 > ### 🖼️ Badge "Pay to Win"
 > * _Exclusive Booster Badge_
@@ -60,9 +52,18 @@
 > * _Exclusive Booster Badge_
 >   * Enable your extra features only for boosters!
 >
-> ### 🕯️ Badge "FLASHBANG"
-> * _Epic Badge_
->   * Get flashed by the software by a rare chance!
+> ### ✨ Badge "Hell yeah!"
+> * _Exclusive for Pulsoid BRO Members_
+>   * Unlock an Pulsoid BRO subscription!
+>
+> ### 👹 Badge "RAAAAAAAAAAAH"
+> * _Exclusive for Pulsoid BRO Members_
+>   * Reach a BPM of 190.
+>
+> ### 🏀 Badge "Burning Fitness"
+> * _Exclusive for Pulsoid BRO Members_
+>   * This badge is only obtainable by those who are members of the Pulsoid BRO plan. They have to burn a certain amount of calories that day.
+>
 
 ---
 
