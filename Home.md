@@ -11,11 +11,9 @@
 | ◥◣  [Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🪟-Window-Activity) | Instructions to use the Window Module. |
 | ◥◣  [Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | Instructions to use the Heart Rate Module + <img src="https://github.com/user-attachments/assets/61dce195-46b1-4a5a-ba2e-8dae90b4ac25" alt="8689219_discount_voucher_coupon_sales_marketing_icon" width="16" height="13"> Get Permanent 15% Discount. |
 | ◥◣  [Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🎼-Music-Display) | Instructions to use the Music Display. |
-| ◥◣  [Achievements 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📦-Achievements) | All unlockable badges of MagicChatbox. |
-| ◥◣  [Daystreak Badge 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🔥-Daystreak-Badge) | Explains the Daystreak Feature. |
-| ◥◣  [Event Badge🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🧩-Event-Badges) | Explains the Event Badge Feature. |
-| ◥◣  [MCB Ranks 🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explains the MagicChatbox Rank Feature. |
-| ◥◣  [HCIG Banned🔒](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%9B%91-HCIG-Banned) | Understanding MagicChatbox ban procedures. |
+| ◥◣  [Achievements](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/📦-Achievements) | All unlockable badges of MagicChatbox. |
+| ◥◣  [Hyrachia](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/🫂-Ranks) | Explains the MagicChatbox Rank Feature. |
+| ◥◣  [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%9B%91-HCIG-Banned) | Understanding MagicChatbox ban procedures. |
 | _More Coming soon..._ | Stay tuned for more guides and updates. |
 
 _🔒 = Feature is not publicly available yet._
