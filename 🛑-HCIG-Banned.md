@@ -59,9 +59,9 @@ We are dedicated to maintaining a respectful and safe environment for all MagicC
 >   
 > - **Variations:**
 > 
->  - Temporary Integration Ban:** Your ability to publish content is restricted for a set duration.
+>  - Temporary Integration Ban: Your ability to publish content is restricted for a set duration.
 >
->  - Permanent Integration Ban:** The restrictions on content publishing remain indefinitely.
+>  - Permanent Integration Ban: The restrictions on content publishing remain indefinitely.
 > 
 > **In every instance, if a ban is applied, you will receive a notification detailing the type of ban, the reason for the action, and (when applicable) the duration.**
 ---
