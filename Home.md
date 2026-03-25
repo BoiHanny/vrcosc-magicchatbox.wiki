@@ -19,3 +19,5 @@
 > **Nevertheless, here are some interesting forks that you might find useful:**
 
 > 📄 [mcb-unrated](https://github.com/vrchatp/mcb-unrated) by vrchatp
+
+> 📄 [Linux RustyChatBox](https://github.com/Voiasis/RustyChatBox) by Voiasis
