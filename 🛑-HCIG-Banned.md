@@ -1,4 +1,5 @@
-<img width="1200" height="200" alt="Punishment" src="https://github.com/user-attachments/assets/2324bf0d-28f6-42a9-8e5a-48847f0cfed8" /> 
+
+<img width="1746" height="140" alt="image" src="https://github.com/user-attachments/assets/9c2968e0-b55e-4573-8796-7e12b0a7b564" />
 
 ---
 
