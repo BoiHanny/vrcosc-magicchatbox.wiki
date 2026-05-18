@@ -10,8 +10,8 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 
 | Developer Documentation | Description |
 | ------------- | ------------- |
-| [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | Understanding MagicChatbox ban procedures. |
-| _More Coming soon..._ | Stay tuned for more guides and updates. |
+| [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+| _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
 > _🔒 = Feature is not publicly available yet._
 
