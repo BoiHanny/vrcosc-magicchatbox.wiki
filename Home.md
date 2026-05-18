@@ -1,6 +1,6 @@
 ***
 
-<img width="1750" height="190" alt="image" src="https://github.com/user-attachments/assets/50b9c3b3-d792-43ea-abc2-f9bb34f1d668" />
+<img width="1750" height="140" alt="image" src="https://github.com/user-attachments/assets/50b9c3b3-d792-43ea-abc2-f9bb34f1d668" />
 
 ***
 
@@ -17,7 +17,7 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 
 ***
 
-<img width="1750" height="190" alt="image" src="https://github.com/user-attachments/assets/f84f3bc8-e8a8-4a60-a302-7b3a7e993fdd" />
+<img width="1750" height="140" alt="image" src="https://github.com/user-attachments/assets/f84f3bc8-e8a8-4a60-a302-7b3a7e993fdd" />
 
 ***
 
