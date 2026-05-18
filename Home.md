@@ -1,4 +1,8 @@
-# **📓 Documentation** ![Version](https://badgen.net/badge/Wiki-Version/V1/purple/?icon=terminal) ![Downloads](https://badgen.net/badge/Installations/176k/blue/?icon=github) ![Discord](https://badgen.net/discord/members/magicchatbox/?icon=discord) ![Runtime](https://badgen.net/badge/Runtime/NET-8/black/?icon=windows)
+***
+
+<img width="1750" height="190" alt="image" src="https://github.com/user-attachments/assets/50b9c3b3-d792-43ea-abc2-f9bb34f1d668" />
+
+***
 
 **Welcome to the MagicChatbox Documentation!** 
 
@@ -11,7 +15,11 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 
 > _🔒 = Feature is not publicly available yet._
 
-# 📦 Forks
+***
+
+<img width="1750" height="190" alt="image" src="https://github.com/user-attachments/assets/f84f3bc8-e8a8-4a60-a302-7b3a7e993fdd" />
+
+***
 
 > [!WARNING]
 > Please be aware that forked versions of MagicChatbox are not supervised or endorsed by MagicChatbox. These forks are custom creations by external users, and as such, we cannot guarantee their functionality or security.
