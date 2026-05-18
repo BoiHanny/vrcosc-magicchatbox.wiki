@@ -30,5 +30,5 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 
 | Last Checked | Fork-Name | Author | Link |
 |----------|----------|----------|----------|
-| *18.05.2026*  | 📄 `RustyChatbox`     | Voiasis     |**[Open](https://github.com/Voiasis/RustyChatBox)**     |
-| *18.06.2026*  | 📄 `mcb-unrated`     | vrchatp     | **[Open](https://github.com/vrchatp/mcb-unrated)**     |
+| *04.12.2025*  | 📄 `RustyChatbox`     | Voiasis     |**[Open](https://github.com/Voiasis/RustyChatBox)**     |
+| *29.08.2024*  | 📄 `mcb-unrated`     | vrchatp     | **[Open](https://github.com/vrchatp/mcb-unrated)**     |
