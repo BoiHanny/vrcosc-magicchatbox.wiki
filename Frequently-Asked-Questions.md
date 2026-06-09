@@ -10,6 +10,37 @@
 
 ---
 
+## `I can't display my song or music`
+
+- Most of the time, users think they need the **Spotify Module** to display songs. This is a common misunderstanding.
+
+  1. Go to the **Integrations** tab.
+  2. Scroll all the way down to the **MediaLink** module.
+  3. Enable **MediaLink** to display music from any streaming service that runs through the Windows Sound API.
+
+<br>
+
+---
+
+## `My Chatbox is not showing in-game`
+
+- A common cause for this is that **OSC** is not enabled in your VRChat options.
+
+  1. Open your action wheel by pressing the **R** key.
+  2. Go to **Options**.
+  3. Open the **OSC** settings.
+  4. Turn the **OSC Service** to **Enabled**.
+
+- If it still does not work, check whether the **VR** or **Desktop** field is glowing on each module inside the **Integrations** tab.
+
+<br>
+
+<img width="697" height="65" alt="Bildschirmfoto 2026-06-09 um 11 06 48" src="https://github.com/user-attachments/assets/5094f1b2-5419-4f87-8e3f-96f0f774196f" />
+
+<br>
+
+---
+
 ## `Can I use the software standalone?`
 
 - Yes, you can use the software standalone. You will need your VR headset and at least a low-performance laptop, for example when using it with your Quest.
