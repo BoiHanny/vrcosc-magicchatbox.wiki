@@ -30,7 +30,7 @@
 
 ---
 
-## `I am confused about the wordings users use`
+## `I am confused about the definition users use`
 
 - Don't worry, the wording is pretty easy to understand. If a user or employee uses these terms, this is what they mean:
 
