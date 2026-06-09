@@ -30,7 +30,7 @@
   2. Windows may show a warning because the software does not currently have Microsoft certificates.
   3. Each release includes a VirusTotal link on GitHub, so users can check the scan results themselves.
 
-- You can bypass the Windows SmartScreen warning by clicking **More info** and then **Run anyway**. Starting the software as administrator at the beginning may also bypass the warning.
+- You can bypass the Windows SmartScreen warning by clicking **More options** and then **Run anyway**. Starting the software as administrator at the beginning may also bypass the warning.
 
 <br>
 
