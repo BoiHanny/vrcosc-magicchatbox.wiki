@@ -30,6 +30,18 @@
 
 ---
 
+## `I am confused about the wordings users use`
+
+- Don't worry, the wording is pretty easy to understand. If a user or employee uses these terms, this is what they mean:
+
+  1. **Software** means the complete MagicChatbox tool you are using.
+  2. **Module** means the features you can toggle, such as Personal Status, Media Link, or Component Stats.
+  3. **Integration** means either a full folder of modules or an external add-on added to the software.
+
+<br>
+
+---
+
 ## `Can I get banned for using this software on VRChat?`
 
 - No, everything provided within the software complies with VRChat's Terms of Service. We have a department that regularly makes sure it stays up to date with them.
@@ -46,14 +58,4 @@
 <br>
 
 ---
-
-## `I am confused about the wordings users use`
-
-- Don't worry, the wording is pretty easy to understand. If a user or employee uses these terms, this is what they mean:
-
-  1. **Software** means the complete MagicChatbox tool you are using.
-  2. **Module** means the features you can toggle, such as Personal Status, Media Link, or Component Stats.
-  3. **Integration** means either a full folder of modules or an external add-on added to the software.
-
-<br>
 
