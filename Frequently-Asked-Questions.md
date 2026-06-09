@@ -41,6 +41,6 @@
 
 <br>
 
-<img width="1670" height="412" alt="image" src="https://github.com/user-attachments/assets/5d7be568-bede-4eec-be2a-09af264e540e" />
+<img width="1270" height="412" alt="image" src="https://github.com/user-attachments/assets/5d7be568-bede-4eec-be2a-09af264e540e" />
 
 <br>
