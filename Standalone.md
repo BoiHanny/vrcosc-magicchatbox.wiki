@@ -208,12 +208,6 @@ After entering the headset IP address, you can test if the standalone connection
 4. Activate one of the available MagicChatbox modules.
 5. Check if the Chatbox output appears in-game.
 
-<br>
-
-> (Insert picture here: MagicChatbox module enabled)
-
-<br>
-
 If everything was set up correctly, MagicChatbox should now transmit information to your standalone VRChat session.
 
 <br>
