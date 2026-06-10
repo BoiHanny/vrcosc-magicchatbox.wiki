@@ -43,8 +43,6 @@ Before starting, make sure you have the following:
 
 Before we can create a standalone connection, a few things need to be prepared on your desktop, VR headset, and inside VRChat.
 
-<br>
-
 ---
 
 <br>
@@ -106,15 +104,198 @@ Next, you need to find the local IPv4 address of your standalone headset.
 
 7. Find and remember your headset’s **IPv4 address**.
 
-<br>
-
-> <img width="686" height="438" alt="ip quest_LI" src="https://github.com/user-attachments/assets/92d0d6ce-28a6-4b0d-9436-146e0acf9234" />
-
-<br>
-
 The IPv4 address usually looks similar to this:
 
 <br>
 
 ```txt
 192.168.x.x
+```
+
+<br>
+
+> <img width="686" height="438" alt="ip quest_LI" src="https://github.com/user-attachments/assets/92d0d6ce-28a6-4b0d-9436-146e0acf9234" />
+
+<br>
+
+> [!NOTE]  
+> Make sure you save or remember this IPv4 address. You will need it later inside MagicChatbox.
+
+<br>
+
+---
+
+<br>
+
+### Game Task
+
+Now you need to enable OSC inside VRChat.
+
+<br>
+
+1. Open **VRChat** on your standalone headset.
+2. Open your VRChat settings.
+3. Locate your [OSC Settings](https://youtu.be/o1BdsEYfXqE?si=sERWLjxV1Oo_FZpz&t=130).
+4. Enable the **OSC Connection** setting.
+
+<br>
+
+> <img width="1067" height="337" alt="osc-enable" src="https://github.com/user-attachments/assets/8abbebd9-bb9e-46b6-b3aa-30e18cc6d948" />
+
+<br>
+
+> [!IMPORTANT]  
+> OSC must be enabled inside VRChat. If OSC is disabled, MagicChatbox will not be able to send information into the game.
+
+---
+
+<br>
+
+## 2. Initialization
+
+After finishing the setup steps, MagicChatbox needs to know where it should send its information.
+
+This means we have to replace the local target IP with the IPv4 address of your VR headset.
+
+---
+
+<br>
+
+### MagicChatbox Configuration
+
+1. Open the **MagicChatbox** software.
+2. If you followed the previous steps, you should still be inside:
+   - **Options**
+   - **App-Options**
+
+3. Find the field called **Local IP address**.
+
+<br>
+
+> <img width="628" height="145" alt="Bildschirmfoto 2026-06-10 um 10 12 33" src="https://github.com/user-attachments/assets/aee7f872-f955-46d1-a295-d1ea5de3870e" />
+
+<br>
+
+4. Replace the current value with the IPv4 address you copied from your VR headset earlier.
+
+<br>
+
+Example:
+
+<br>
+
+```txt
+192.168.x.x
+```
+
+5. Save or apply the change if necessary.
+
+<br>
+
+---
+
+<br>
+
+## 3. Testing the Connection
+
+After entering the headset IP address, you can test if the standalone connection works.
+
+<br>
+
+1. Make sure your VR headset is still connected to the same Wi-Fi network as your Windows device.
+2. Make sure VRChat is open.
+3. Make sure OSC is enabled in VRChat.
+4. Activate one of the available MagicChatbox modules.
+5. Check if the Chatbox output appears in-game.
+
+<br>
+
+> (Insert picture here: MagicChatbox module enabled)
+
+<br>
+
+If everything was set up correctly, MagicChatbox should now transmit information to your standalone VRChat session.
+
+<br>
+
+---
+
+<br>
+
+## 4. Troubleshooting
+
+If MagicChatbox does not show anything in-game, check the following points:
+
+<br>
+
+### Check Your Network
+
+- Make sure your Windows device and VR headset are connected to the same Wi-Fi.
+- Make sure you entered the correct IPv4 address.
+- Make sure the IPv4 address belongs to your VR headset, not your PC.
+
+<br>
+
+### Check VRChat
+
+- Make sure VRChat is running on your standalone headset.
+- Make sure OSC is enabled inside VRChat.
+- Restart VRChat after enabling OSC if it still does not work.
+
+<br>
+
+### Check MagicChatbox
+
+- Make sure MagicChatbox is running on your Windows device.
+- Make sure you changed the **Local IP address** field to your headset’s IPv4 address.
+- Make sure at least one module is enabled.
+- Try restarting MagicChatbox after changing the IP address.
+
+<br>
+
+### Check Firewall
+
+If the connection still does not work, your Windows firewall may be blocking the connection.
+
+<br>
+
+Try the following:
+
+<br>
+
+- Allow MagicChatbox through Windows Firewall.
+- Restart MagicChatbox as administrator.
+- Check if your antivirus software is blocking network communication.
+
+<br>
+
+---
+
+<br>
+
+## 5. Final Notes
+
+Standalone support depends on your local network connection.
+
+<br>
+
+If your headset IP address changes, you may need to update the IP address inside MagicChatbox again.
+
+<br>
+
+This can happen after:
+
+<br>
+
+- Restarting your router
+- Reconnecting your headset to Wi-Fi
+- Switching networks
+- Restarting the headset
+
+<br>
+
+Once everything is set correctly, MagicChatbox should work with standalone VRChat without needing PCVR.
+
+<br>
+
+---
