@@ -84,20 +84,18 @@ Next, you need to find the local IPv4 address of your standalone headset.
 
 > <img width="624" height="502" alt="quest-osc-step1" src="https://github.com/user-attachments/assets/eb7d3c82-d9fa-426c-8d40-e4b83435f3b6" />
 
-
 <br>
 
 3. Find and open your **Internet / Wireless-LAN / Wi-Fi** settings.
+4. Locate your home Wi-Fi network.
+5. Click on the **ⓘ** icon or anything related to showing more information.
 
 <br>
 
 > <img width="646" height="470" alt="image" src="https://github.com/user-attachments/assets/01b84fe6-735c-4b9f-bf0c-c70bf6bcbc12" />
 
-
 <br>
 
-4. Locate your home Wi-Fi network.
-5. Click on the **ⓘ** icon or anything related to showing more information.
 6. Optional: If needed, click on **Show Advanced Information**.
 
 <br>
