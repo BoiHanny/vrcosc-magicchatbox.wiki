@@ -58,6 +58,14 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [TTS & Voice](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TTS-and-Voice) | `Speak messages aloud and dictate them.` |
 | [IntelliChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/IntelliChat) | `AI spelling, shortening and translation.` |
 
+### 🔊 Audio setup
+
+| Guide | Description |
+| ------------- | ------------- |
+| [VB-Audio Cable (simple)](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup)) | `Quickest way to route TTS into VRChat.` |
+| [VoiceMeeter Potato](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat) | `Full control over audio routing.` |
+| [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | `The deep dive on audio routing.` |
+
 ### 🎁 Perks
 
 | Page | Description |
