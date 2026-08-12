@@ -14,12 +14,12 @@
 - Nothing external. It reads the focused window locally.
 
   1. Enable **Window Activity** on the **Integrations** tab.
-  2. Approve the 🪟 **Window Activity** permission when MagicChatbox asks for it.
+  2. Approve the 📋 **Window Activity** permission when MagicChatbox asks for it.
 
 <br>
 
 > [!IMPORTANT]  
-> This integration needs the 🪟 **Window Activity** permission, because it reads the titles of windows you have open. If you decline, the integration switches itself back off. You can grant it later under **Options → Privacy**.
+> This integration needs the 📋 **Window Activity** permission, because it reads the titles of windows you have open. If you decline, the integration switches itself back off. You can grant it later under **Options → Privacy**.
 
 <br>
 

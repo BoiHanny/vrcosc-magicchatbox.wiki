@@ -18,6 +18,11 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Dedicated Spotify integration and templates.` |
 | [📐 Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%93%90-Personal-Status-Feature) | `Custom status messages and AFK detection.` |
 | [🪟 Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%AA%9F-Window-Activity) | `Show VR/desktop mode and focused app.` |
+| [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
+| [Time](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Time) | `Show your local time and time zone.` |
+| [Weather](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Weather) | `Current conditions next to your time.` |
+| [Component Stats](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Component-Stats) | `CPU, GPU, RAM and VRAM readings.` |
+| [Network Statistics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Network-Statistics) | `Live connection speed and totals.` |
 | [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 

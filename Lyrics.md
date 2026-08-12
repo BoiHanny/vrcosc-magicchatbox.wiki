@@ -1,0 +1,103 @@
+# **Lyrics**
+## Show the line that is playing right now, in time with the music.
+
+**Lyrics** finds synced lyrics for whatever you are listening to and shows the current line in your chatbox, following the playback position. It works with both [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) and [🎼 MediaLink](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display).
+
+<br>
+
+> [!NOTE]  
+> Lyrics is not a separate item on the Integrations tab. It attaches to whichever music card is playing — enable it with the **Lyrics** toggle on the Spotify or MediaLink card, and a ribbon appears underneath showing the live line.
+
+<br>
+
+---
+
+## `What do I need?`
+
+  1. A music integration already working — Spotify or MediaLink.
+  2. The 🌐 **Internet Access** permission, for looking lyrics up online.
+
+<br>
+
+> [!IMPORTANT]  
+> Without the 🌐 **Internet Access** permission, only local `.lrc` files can be used. Online lookup is disabled entirely.
+
+<br>
+
+---
+
+## `Where do lyrics come from?`
+
+- Two sources, tried in order.
+
+  1. **Local files** — a folder of `.lrc` files on your PC. Checked first, costs nothing, works offline.
+  2. **LRCLIB** — a free public lyrics database, used when no local file matches.
+
+<br>
+
+- Local files are matched first by exact `Artist - Title.lrc`, then by a normalized name search, so minor punctuation differences still match.
+
+<br>
+
+> [!NOTE]  
+> Only **synced** lyrics are used. A plain text file with no timestamps cannot follow the music, so it is ignored.
+
+<br>
+
+---
+
+## `Settings`
+
+  1. **Offset (ms)** — shift the lyrics earlier or later. Raise it if lines appear too early, lower it if they lag. Default **0**.
+  2. **Line hold** — how long a line stays up before it is cleared. Default **6 seconds**.
+  3. **Gap threshold** — how long an instrumental break must be before Lyrics treats it as a gap rather than holding the last line. Default **8 seconds**.
+  4. **Minimum characters** — skip very short lines that are not worth the space. Default **24**.
+  5. **Show note icon** — put a ♪ in front of the line.
+  6. **Show gap marker** — display a marker during instrumental sections instead of nothing.
+  7. **Use local files** — check your own `.lrc` folder before going online. On by default.
+  8. **Local lyrics folder** — where those files live.
+
+<br>
+
+---
+
+## `Coexistence with the song title`
+
+- Both the track name and the lyric want the same space, so you choose:
+
+  1. **Show both** — the title and the lyric appear together.
+  2. **Hide the song title while a lyric shows** — the title steps aside whenever a line is on screen, and comes back during gaps. This is the default.
+
+<br>
+
+> [!TIP]  
+> The default is the right choice for most people. 144 characters does not comfortably hold an artist, a title and a line of lyrics at once.
+
+<br>
+
+---
+
+## `Why is it not finding my song?`
+
+- A few reasons, all deliberate.
+
+  1. **It is not music.** Anything over **15 minutes**, under **25 seconds**, or with spoken-word markers in the title — podcast, audiobook, livestream, gameplay, interview, documentary — is never looked up. Browser media sessions produce a lot of these and every one would be a guaranteed miss.
+  2. **No synced version exists.** LRCLIB may only have plain lyrics for that track, which cannot be timed.
+  3. **The match was rejected.** Candidates are scored on title, artist *and* duration together, and a candidate has to clear a minimum similarity on both title and artist. This is deliberate — without it, a karaoke or cover version with a coincidentally similar length wins the match and you get the wrong words.
+
+<br>
+
+> [!NOTE]  
+> Misses are remembered for 24 hours so the same track is not looked up repeatedly. The cache is held in memory, so it resets when you restart MagicChatbox.
+
+<br>
+
+---
+
+## `How do I get help?`
+
+- You can find help in our [Discord Server](https://discord.gg/ZaSFwBfhvG) by creating a ticket.
+
+<br>
+
+---
