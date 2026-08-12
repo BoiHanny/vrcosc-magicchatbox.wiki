@@ -4,7 +4,7 @@
 
 ## `How do I get help?`
 
-- You can find help in our [Discord Server](https://discord.gg/YOUR-LINK) by creating a ticket.
+- You can find help in our [Discord Server](https://discord.gg/ZaSFwBfhvG) by creating a ticket.
 
 <br>
 
@@ -61,7 +61,7 @@
 
   1. Make sure your VR headset is ready to connect.
   2. Use a device that can run the required software setup.
-  3. Follow the standalone setup guide in the Wiki: [Standalone-Setup](https://github.com/magicchatbox/wiki/Standalone-Setup).
+  3. Follow the standalone setup guide in the Wiki: [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone).
 
 <br>
 
