@@ -37,6 +37,12 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
   3. **Enable OSC in VRChat** — follow this [YouTube guide](https://www.youtube.com/watch?v=OHjN_q6RqGY&t=80s).
   4. **Download the Pulsoid mobile app** for [iOS](https://pulsoid.net/s/ios-app) or [Android](https://play.google.com/store/apps/details?id=com.pulsoid.swung).
   5. **Connect your heart rate device** — sign in to Pulsoid on the mobile app and pair your device so it starts transmitting.
+  6. **Approve the Internet Access permission** — the first time you enable **Heart Rate** in the Integrations tab, MagicChatbox asks for the 🌐 **Internet Access** permission.
+
+<br>
+
+> [!IMPORTANT]  
+> Heart rate cannot connect until the 🌐 **Internet Access** permission is approved. If you declined it, the integration switches itself back off. You can grant it again under **Options → Privacy**.
 
 <br>
 
@@ -120,6 +126,11 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 <br>
 
+> [!IMPORTANT]  
+> **Pulsoid to OSC** must be enabled, or nothing at all is sent. In the table below, "Always" means *whenever Pulsoid to OSC is on* — with that toggle off, not even `isHRConnected` is transmitted.
+
+<br>
+
 | Parameter Address | Type | Description | Available When |
 | ------------- | ------------- | ------------- | ------------- |
 | `/avatar/parameters/isHRConnected` | bool | Whether the heart rate connection to Pulsoid is active. | Always |
@@ -152,6 +163,8 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 > [!NOTE]  
 > **Parameter types:** `bool` is a true or false value, `float` is a floating-point number, and `int` is a whole number.
+>
+> **Every `MCB_Heartrate_*` parameter also needs Pulsoid Stats data.** Besides the toggles listed above, these are only sent once statistics have loaded from Pulsoid. If stats are unavailable, Hot, Sleepy and the trend parameters never fire even with the toggle enabled.
 
 <br>
 
@@ -219,6 +232,12 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
   1. **Smooth Heart Rate to Chatbox** — smooth the displayed value across a configurable number of updates.
   2. **Heart Rate Adjustment** — offset the reading by a set number of BPM.
   3. **Enable Heart Rate Offline Check** — mark the heart rate as offline if it has not changed within a set number of seconds.
+  4. **Max Heart Rate / Max Overflow** — compress every reading above **Max Heart Rate** into a narrow band on top of it, no wider than **Max Overflow**.
+
+<br>
+
+> [!CAUTION]  
+> **Max Heart Rate changes the numbers other people see.** With it enabled, anything above the threshold is compressed rather than shown as measured — a real 180 BPM is reported as something just above your maximum. This applies to the chatbox *and* to everything sent over OSC. Leave it off if you want your true heart rate displayed.
 
 <br>
 
