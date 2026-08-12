@@ -1,0 +1,65 @@
+### **MagicChatbox Wiki**
+
+[🏠 Home](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki)
+
+---
+
+**Getting started**
+
+- [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions)
+- [App Options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options)
+- [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions)
+- [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone)
+
+---
+
+**Music**
+
+- [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display)
+- [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify)
+- [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics)
+- [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad)
+
+---
+
+**You**
+
+- [📐 Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%93%90-Personal-Status-Feature)
+- [🪟 Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%AA%9F-Window-Activity)
+- [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate)
+- [Time](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Time)
+- [Weather](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Weather)
+
+---
+
+**Hardware & VR**
+
+- [Component Stats](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Component-Stats)
+- [Network Statistics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Network-Statistics)
+- [VR Performance](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VR-Performance)
+- [Tracker Battery](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Tracker-Battery)
+- [VRChat Radar](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VRChat-Radar)
+
+---
+
+**Social**
+
+- [Discord](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Discord)
+- [Twitch](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Twitch)
+- [TikTok Live](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TikTok-Live)
+
+---
+
+**Chat & voice**
+
+- [Chatbox & Chatting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Chatbox-and-Chatting)
+- [TTS & Voice](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TTS-and-Voice)
+- [IntelliChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/IntelliChat)
+
+---
+
+**More**
+
+- [Pulsoid 15% Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan)
+- [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment)
+- [Discord Server](https://discord.gg/ZaSFwBfhvG)

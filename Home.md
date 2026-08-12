@@ -8,30 +8,62 @@
 
 Here you’ll find comprehensive guides and resources to help you get the most out of MagicChatbox. Whether you’re setting up for the first time or looking to explore advanced features, our documentation has you covered.
 
-| Developer Documentation | Description |
+### 🚀 Getting started
+
+| Guide | Description |
 | ------------- | ------------- |
 | [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
-| [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+| [App Options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options) | `OSC connection, startup and global settings.` |
+| [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions) | `What each permission unlocks, and why.` |
 | [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
-| [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | `Pulsoid heart rate and OSC integration.` |
+| [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+
+### 🎵 Music
+
+| Integration | Description |
+| ------------- | ------------- |
 | [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) | `Show any music playing on your PC.` |
 | [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Dedicated Spotify integration and templates.` |
+| [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
+| [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
+
+### 🙋 You
+
+| Integration | Description |
+| ------------- | ------------- |
 | [📐 Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%93%90-Personal-Status-Feature) | `Custom status messages and AFK detection.` |
 | [🪟 Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%AA%9F-Window-Activity) | `Show VR/desktop mode and focused app.` |
-| [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
+| [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | `Pulsoid heart rate and OSC integration.` |
 | [Time](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Time) | `Show your local time and time zone.` |
 | [Weather](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Weather) | `Current conditions next to your time.` |
+
+### 🖥️ Hardware & VR
+
+| Integration | Description |
+| ------------- | ------------- |
 | [Component Stats](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Component-Stats) | `CPU, GPU, RAM and VRAM readings.` |
 | [Network Statistics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Network-Statistics) | `Live connection speed and totals.` |
 | [VR Performance](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VR-Performance) | `Frames, reprojection and headroom.` |
 | [Tracker Battery](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Tracker-Battery) | `Battery levels for VR hardware.` |
 | [VRChat Radar](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VRChat-Radar) | `World, join, leave and photo events.` |
-| [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
+
+### 💬 Social, chat & voice
+
+| Integration | Description |
+| ------------- | ------------- |
 | [Discord](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Discord) | `Voice channel state and Rich Presence.` |
 | [Twitch](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Twitch) | `Stream status, viewers and shoutouts.` |
 | [TikTok Live](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TikTok-Live) | `Profile stats and live stream events.` |
-| [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
-| _More Coming soon..._ | `Stay tuned for more guides and updates.` |
+| [Chatbox & Chatting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Chatbox-and-Chatting) | `Typing messages into VRChat.` |
+| [TTS & Voice](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TTS-and-Voice) | `Speak messages aloud and dictate them.` |
+| [IntelliChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/IntelliChat) | `AI spelling, shortening and translation.` |
+
+### 🎁 Perks
+
+| Page | Description |
+| ------------- | ------------- |
+| [Pulsoid 15% Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `15% off Pulsoid's BRO Plan.` |
+
 
 > _🔒 = Feature is not publicly available yet._
 
