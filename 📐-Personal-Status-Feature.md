@@ -64,7 +64,7 @@
 
 <br>
 
-- **Ten styles ship with MagicChatbox** and are always available:
+- **Sixteen styles ship with MagicChatbox** and are always available:
 
   | Style | Looks like |
   | --- | --- |
@@ -77,9 +77,13 @@
   | At the gym | 🏋️ ᵃᵗ ᵗʰᵉ GYM ᶠᵒʳ 12ᵐ |
   | Raiding the fridge | 🍜 ʳᵃⁱᵈⁱⁿᵍ ᵗʰᵉ fridge ᶠᵒʳ 12ᵐ |
   | Coffee run | ☕ coffee ʳᵘⁿ, ᵇᵃᶜᵏ ⁱⁿ 12ᵐ |
+  | In the shower | 🚿 ⁱⁿ ᵗʰᵉ shower ᶠᵒʳ 12ᵐ |
+  | The cat won | 🐈 ᵗʰᵉ cat ʷᵒⁿ, ᵍᵒⁿᵉ 12ᵐ |
   | One minute | ⏳ ᵒⁿᵉ ᵐⁱⁿᵘᵗᵉ ᵗᵘʳⁿᵉᵈ ⁱⁿᵗᵒ 47ᵐ |
-
-  …plus **In the shower**, **The cat won**, **One more game**, **Deceased**, **On the phone** and **Staring at a wall**.
+  | One more game | 🎮 "ᵒⁿᵉ ᵐᵒʳᵉ game" ᶠᵒʳ 2ʰ 13ᵐ |
+  | Deceased | 💀 ᵗᵉᵐᵖᵒʳᵃʳⁱˡʸ deceased |
+  | On the phone | 📞 ᵒⁿ ᵗʰᵉ phone ᶠᵒʳ 12ᵐ |
+  | Staring at a wall | 🧍 ˢᵗᵃʳⁱⁿᵍ ᵃᵗ ᵃ wall ᶠᵒʳ 12ᵐ |
 
 <br>
 
