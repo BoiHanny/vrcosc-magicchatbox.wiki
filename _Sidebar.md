@@ -8,6 +8,7 @@
 
 - [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions)
 - [App Options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options)
+- [Reading the Integrations page](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Reading-the-Integrations-page)
 - [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions)
 - [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone)
 

@@ -6,7 +6,32 @@
 <br>
 
 > [!NOTE]  
-> Lyrics is not a separate item on the Integrations tab. It attaches to whichever music card is playing — enable it with the **Lyrics** toggle on the Spotify or MediaLink card, and a ribbon appears underneath showing the live line.
+> Lyrics is not a separate item on the Integrations tab. It attaches to whichever music card is playing — enable it with the **LYRICS** chip on the Spotify or MediaLink card, and a ribbon appears underneath showing the live line.
+
+<br>
+
+---
+
+## `Which players to follow`
+
+- **Spotify and Media link have a switch each.** They are independent: turning lyrics off for Media link leaves Spotify alone, and the other way round.
+
+  1. **Spotify** — follow the track Spotify itself reports, using its own timing.
+  2. **Media link** — follow whatever Windows is playing: browsers, local players, anything with media keys.
+
+<br>
+
+- Both switches appear in two places, and they are the same setting: the **LYRICS** chip on each card on the Integrations tab, and the **Which players to follow** card in Options.
+
+<br>
+
+> [!TIP]  
+> With both on, Spotify is used whenever it is playing and Windows playback is used otherwise. With only one on, the other player is ignored entirely — useful if you want lyrics for your music but not for every video in a browser tab.
+
+<br>
+
+> [!NOTE]  
+> The summary line under those switches tells you what will actually happen, including the awkward case where lyrics are set to follow a player whose integration is switched off on the Integrations tab.
 
 <br>
 
@@ -72,6 +97,24 @@
 
 > [!TIP]  
 > The default is the right choice for most people. 144 characters does not comfortably hold an artist, a title and a line of lyrics at once.
+
+<br>
+
+---
+
+## `What happens when I pause?`
+
+- The lyric clears and the ribbon reads **Paused**. The track stays loaded, so resuming picks straight back up without another lookup.
+
+<br>
+
+> [!NOTE]  
+> A paused player still reports a position — it is simply frozen. Left alone, that means the same line sits on screen for as long as the pause lasts, and because a visible lyric hides the song title, there is nothing on the line to say anything stopped. So lyrics stop while you are paused, and the song title is free to come back.
+
+<br>
+
+> [!TIP]  
+> If the song title still does not appear while paused, check the **TRANSIENT** chip on that card — that setting only shows the title for a short while after the track changes.
 
 <br>
 

@@ -95,6 +95,25 @@
 
 ---
 
+## `Starting and stopping`
+
+- Reading hardware sensors means opening a sensor library, which takes a moment the first time. The tile says where it is up to rather than sitting blank.
+
+  | The tile shows | It means |
+  | --- | --- |
+  | *starting…* | The sensors are coming up. No readings yet. |
+  | A time, e.g. *23:05:13* | When the readings were last refreshed. |
+  | *stopping…* | The sensors are shutting down after you switched it off. |
+  | Nothing | Switched off. |
+
+<br>
+
+- The CPU / GPU / VRAM / RAM panel under the tile appears with the readings and goes away with them, so it is only there when there is something to show.
+
+<br>
+
+---
+
 ## `How do I get help?`
 
 - You can find help in our [Discord Server](https://discord.gg/ZaSFwBfhvG) by creating a ticket.

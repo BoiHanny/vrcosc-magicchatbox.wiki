@@ -14,6 +14,7 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | ------------- | ------------- |
 | [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
 | [App Options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options) | `OSC connection, startup and global settings.` |
+| [Reading the Integrations page](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Reading-the-Integrations-page) | `Which integrations are reaching the chatbox, and why others are not.` |
 | [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions) | `What each permission unlocks, and why.` |
 | [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
 | [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
