@@ -12,6 +12,8 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | ------------- | ------------- |
 | [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
 | [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+| [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
+| [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
 > _🔒 = Feature is not publicly available yet._
