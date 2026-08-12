@@ -3,7 +3,7 @@
 
 ### 🎟️ **[Claim your discount here](https://pulsoid.net/pricing?promo_campaign_id=613e3915-a6ba-40f1-a8d4-9ae68c433c6e)**
 
-<img width="1672" height="641" alt="image" src="https://github.com/user-attachments/assets/1f884390-2893-4749-baff-c4d625c3f367" />
+<img alt="image" src="https://github.com/user-attachments/assets/1f884390-2893-4749-baff-c4d625c3f367" />
 
 <br>
 
