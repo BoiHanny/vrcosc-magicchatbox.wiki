@@ -27,6 +27,9 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [Tracker Battery](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Tracker-Battery) | `Battery levels for VR hardware.` |
 | [VRChat Radar](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VRChat-Radar) | `World, join, leave and photo events.` |
 | [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
+| [Discord](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Discord) | `Voice channel state and Rich Presence.` |
+| [Twitch](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Twitch) | `Stream status, viewers and shoutouts.` |
+| [TikTok Live](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TikTok-Live) | `Profile stats and live stream events.` |
 | [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
