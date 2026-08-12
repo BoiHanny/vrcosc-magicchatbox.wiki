@@ -14,6 +14,10 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
 | [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
 | [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | `Pulsoid heart rate and OSC integration.` |
+| [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) | `Show any music playing on your PC.` |
+| [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Dedicated Spotify integration and templates.` |
+| [📐 Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%93%90-Personal-Status-Feature) | `Custom status messages and AFK detection.` |
+| [🪟 Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%AA%9F-Window-Activity) | `Show VR/desktop mode and focused app.` |
 | [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
