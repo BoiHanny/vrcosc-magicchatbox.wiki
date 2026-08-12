@@ -13,6 +13,7 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
 | [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
 | [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
+| [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | `Pulsoid heart rate and OSC integration.` |
 | [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
