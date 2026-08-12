@@ -23,6 +23,10 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [Weather](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Weather) | `Current conditions next to your time.` |
 | [Component Stats](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Component-Stats) | `CPU, GPU, RAM and VRAM readings.` |
 | [Network Statistics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Network-Statistics) | `Live connection speed and totals.` |
+| [VR Performance](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VR-Performance) | `Frames, reprojection and headroom.` |
+| [Tracker Battery](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Tracker-Battery) | `Battery levels for VR hardware.` |
+| [VRChat Radar](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VRChat-Radar) | `World, join, leave and photo events.` |
+| [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
 | [Pulsoid Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `Get 15% off Pulsoid's BRO Plan.` |
 | _More Coming soon..._ | `Stay tuned for more guides and updates.` |
 
