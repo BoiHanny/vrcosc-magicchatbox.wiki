@@ -1,12 +1,9 @@
-<img width="1024" height="587" alt="Pulsoid BRO Plan discount for MagicChatbox users" src="https://github.com/user-attachments/assets/f4858f5c-31c7-4229-84c7-5b69c5a71dec" />
-
----
-
-**Exciting News!** As part of our partnership with Pulsoid, MagicChatbox users get a **permanent 15% discount** on the BRO Plan, which unlocks premium features and seamless integration with VRChat and MagicChatbox.
-
-<br>
+#  **Exciting News!** As part of our partnership with Pulsoid
+## MagicChatbox users get a **permanent 15% discount** on the BRO Plan, which unlocks premium features and seamless integration with VRChat and MagicChatbox.
 
 ### 🎟️ **[Claim your discount here](https://pulsoid.net/pricing?promo_campaign_id=613e3915-a6ba-40f1-a8d4-9ae68c433c6e)**
+
+<img width="1672" height="641" alt="image" src="https://github.com/user-attachments/assets/1f884390-2893-4749-baff-c4d625c3f367" />
 
 <br>
 
