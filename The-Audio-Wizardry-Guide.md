@@ -1,4 +1,16 @@
-Hello, virtual stars! Ready to make your VRChat experience sound like magic? We've got a super-simple guide to get your audio just right, whether you're jamming to tunes or chatting with friends. No tech wizardry needed – just follow these steps, click some buttons, and you'll be the life of the virtual party! 🎈🔊
+# **The Audio Wizardry Guide**
+## The deep dive on getting VRChat audio exactly the way you want it.
+
+Ready to make your VRChat experience sound like magic? This guide gets your audio just right, whether you're jamming to tunes or chatting with friends. No tech wizardry needed — just follow these steps, click some buttons, and you'll be the life of the virtual party! 🎈🔊
+
+<br>
+
+> [!TIP]  
+> If you only want other people to hear your text to speech, start with the [VB-Audio Cable simple setup](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup)) instead. It takes five minutes. Come back here when you want full control.
+
+<br>
+
+---
 
 ![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/1b82c686-a458-43da-9127-28a22c85155a)
 

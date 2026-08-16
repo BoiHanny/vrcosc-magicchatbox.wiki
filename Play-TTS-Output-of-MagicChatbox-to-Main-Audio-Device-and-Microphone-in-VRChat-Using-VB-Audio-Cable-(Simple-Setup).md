@@ -1,44 +1,117 @@
-### 📦 Setup Guide: Play TTS Output of MagicChatbox to Main Audio Device and Microphone in VRChat Using VB-Audio Cable (Simple Setup)
+# **VB-Audio Cable (simple setup)**
+## The quickest way to make other people hear your text to speech.
 
-![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/67c2e6b2-91cc-483c-b691-b76b169d2831)
+![VB-Audio Cable setup](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/67c2e6b2-91cc-483c-b691-b76b169d2831)
 
+Text to speech comes out of your **speakers** by default, which means only you can hear it. To let the room hear it, the sound has to arrive at VRChat as if it were your **microphone**. A virtual audio cable does exactly that.
 
-💻 **Requirements:**
+<br>
 
-* MagicChatbox application
-* VB-Audio Cable software
-* VRChat
+> [!NOTE]  
+> This is the simple setup, and it has one real trade-off: while it is in use, VRChat hears the cable **instead of** your real microphone. If you want both at once, use the [VoiceMeeter Potato guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat) instead.
 
-🔧 **Installation and Configuration Steps:**
+<br>
 
-1. **Download and install VB-Audio Cable** from the official website (https://vb-audio.com/Cable/), please make sure to **restart your system**.
-2. **You can watch this QUICK video** to understand more about the VB-AUDIO CABLE: https://youtu.be/8zPnJxLI5gA (not required)
+---
 
-2.   **Configure MagicChatbox TTS output:**
-     - Open the MagicChatbox application.
-     - Go to the settings and find the TTS output dropdown menu.
-     - Select "CABLE Input (VB-Audio Virtual Cable)" as the TTS output device.
+## `What do I need?`
 
-3.   **Configure system audio settings to play TTS output through the main audio device:**
-     - Right-click on the speaker icon in the system tray (usually on the bottom right corner of your screen) and select "Sounds" or "Open Sound settings."
-     - Go to the "Recording" tab.
-     - Find "CABLE Output (VB-Audio Virtual Cable)" in the list, right-click on it, and select "Properties."
-     - Go to the "Listen" tab, check the box next to "Listen to this device," and select your main audio playback device (e.g., speakers or headphones) from the "Playback through this device" dropdown menu.
-     - Click "OK" to save your changes.
+  1. **MagicChatbox**.
+  2. **[VB-Audio Cable](https://vb-audio.com/Cable/)** — free.
+  3. **VRChat**.
 
-4.   **Configure VRChat to use VB-Audio Cable as the microphone input:**
-     - Open VRChat and go to Settings > Audio & Voice.
-     - Under the "Microphone" section, click on "Change Device" next to the current device.
-     - Select "CABLE Output (VB-Audio Virtual Cable)" from the list of available devices.
+<br>
 
-🚨 Note: This is a simple setup, which means that you can only use TTS in VRChat when you have "CABLE Output (VB-Audio Virtual Cable)" selected as the microphone input. You won't be able to use your main microphone in VRChat with this setup.
+---
 
+## `Step 1 — Install the cable`
 
-🔍 **Advanced Setup (Level Up 🚀):**
+  1. Download **VB-Audio Cable** from [vb-audio.com/Cable](https://vb-audio.com/Cable/).
+  2. Run the installer **as administrator**.
+  3. **Restart your PC.** Windows will not list the new devices properly until you do.
 
-If you wish to elevate your audio routing setup to enable the use of both TTS and your main microphone in VRChat simultaneously, consider transitioning to an advanced setup using VoiceMeeter Potato. This setup not only allows you to merge "CABLE Output (VB-Audio Virtual Cable)" and your main microphone as one microphone output, but also provides a plethora of routing options for other audio sources such as Spotify and VoiceMod.
+<br>
 
-Dive into the advanced setup guide to learn how to utilize VoiceMeeter Potato to its fullest and achieve a comprehensive audio management experience in VRChat: [Advanced Setup with VoiceMeeter Potato in VRChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat)
+> [!TIP]  
+> If you would like to see what a virtual cable actually does before installing one, [this short video](https://youtu.be/8zPnJxLI5gA) explains it well. It is not required.
+
+<br>
+
+---
+
+## `Step 2 — Send TTS into the cable`
+
+  1. Open MagicChatbox and go to **Options → Text to speech**.
+  2. Set **Play through** to **CABLE Input (VB-Audio Virtual Cable)**.
+
+<br>
+
+> [!IMPORTANT]  
+> Note the direction. MagicChatbox plays **into** `CABLE Input`; VRChat listens **from** `CABLE Output`. Getting these the wrong way round is the single most common mistake in this guide.
+
+<br>
+
+---
+
+## `Step 3 — Hear it yourself as well`
+
+- At this point the speech goes down the cable and you can no longer hear it. This step plays a copy through your own speakers too.
+
+<br>
+
+  1. Right-click the speaker icon in your system tray and choose **Sounds**.
+  2. Open the **Recording** tab.
+  3. Right-click **CABLE Output (VB-Audio Virtual Cable)** and choose **Properties**.
+  4. Open the **Listen** tab.
+  5. Tick **Listen to this device**.
+  6. Under **Playback through this device**, pick your headphones or speakers.
+  7. Click **OK**.
+
+<br>
+
+> [!TIP]  
+> Skip this step and everything still works — you just will not hear your own text to speech. Most people want to hear it, if only to know it fired.
+
+<br>
+
+---
+
+## `Step 4 — Tell VRChat to listen to the cable`
+
+  1. In VRChat, open **Settings → Audio & Voice**.
+  2. Under **Microphone**, click **Change Device**.
+  3. Select **CABLE Output (VB-Audio Virtual Cable)**.
+
+<br>
+
+> [!CAUTION]  
+> **Your real microphone is now unused.** VRChat is listening to the cable, so nobody hears you speak — only your text to speech. Switch the device back when you want to talk normally.
+
+<br>
+
+---
+
+## `Test it`
+
+  1. Type a message in MagicChatbox with **Text to speech** switched on.
+  2. Send it.
+  3. You should hear it, and so should the room.
+
+<br>
+
+- If nobody hears it, check that **Switch your VRChat microphone on while it speaks** is enabled in **Options → Text to speech** — VRChat cannot transmit while you are muted.
+
+<br>
+
+---
+
+## `Want both TTS and your real microphone?`
+
+- That needs a mixer rather than a plain cable. **VoiceMeeter Potato** merges the cable and your microphone into a single input VRChat can use, and gives you routing for Spotify, VoiceMod and anything else along the way.
+
+<br>
+
+- See [Advanced Setup with VoiceMeeter Potato](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat).
 
 <br>
 

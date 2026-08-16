@@ -61,10 +61,22 @@ The **TikTok Live** integration has two halves. The **profile** half shows your 
 
 - The live half connects to an active broadcast.
 
-  1. **Enable live connector** — off by default.
-  2. **Host username** — whose stream to follow.
-  3. **Auto-connect on startup** — on by default, once the connector is enabled.
-  4. **Experimental** — enables experimental behaviour in the connector.
+  1. **Connect to my live room** — off by default.
+  2. **I understand this may break at any time** — a second, separate confirmation. Both must be ticked before anything connects.
+  3. **Name of the live room host** — whose stream to follow.
+  4. **Give up after (seconds)** — connection timeout, 5 to 60. Default **15**.
+  5. **Try again after (seconds)** — retry delay, 3 to 60. Default **6**.
+  6. **Connect to the live room as soon as MagicChatbox starts** — on by default.
+
+<br>
+
+> [!CAUTION]  
+> **The live half is experimental, and that is why it asks twice.** It reaches into TikTok live rooms through a route TikTok does not officially offer, so it can stop working without warning whenever TikTok changes something. That is a limitation of the approach, not a bug we can fix.
+
+<br>
+
+> [!NOTE]  
+> No TikTok password is ever asked for or stored — only your public username is used.
 
 <br>
 
@@ -121,10 +133,13 @@ The **TikTok Live** integration has two halves. The **profile** half shows your 
 
 ## `Display and layout`
 
-  1. **Display mode** — how events are shown. **Event overlay** by default.
-  2. **Combine profile and live** — show both halves in one segment. On by default.
-  3. **Output order** — **Profile then live**, or the reverse.
-  4. **Combined separator** — between the two halves. Default ` | `.
+  1. **What the live room puts in the chatbox** — three choices:
+     - **LIVE summary only** — just the running viewer and like counts.
+     - **LIVE events, then summary** — pop-ups for follows and gifts, falling back to the summary. **The default.**
+     - **LIVE events only** — nothing between events.
+  2. **Show both on one line** — combine the follower count and the live room. On by default.
+  3. **Which one comes first** — profile then LIVE, or the reverse.
+  4. **What goes between them** — default ` | `.
 
 <br>
 

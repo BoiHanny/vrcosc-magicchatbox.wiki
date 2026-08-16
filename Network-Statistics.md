@@ -27,38 +27,52 @@
 
 ---
 
-## `What to show`
+## `Right now`
 
-- Everything is off by default except current download and utilization, because each value costs characters.
-
-  1. **Current down** — live download rate. On by default.
-  2. **Current up** — live upload rate.
-  3. **Max down** — the highest download rate seen this session.
-  4. **Max up** — the highest upload rate seen this session.
-  5. **Total down** — how much you have downloaded.
-  6. **Total up** — how much you have uploaded.
-  7. **Network utilization** — how much of the available capacity you are using, as a percentage. On by default.
+  1. **Show how fast you are downloading**.
+  2. **Show how fast you are uploading**.
 
 <br>
 
 ---
 
-## `Utilization basis`
+## `Best and total since the app started`
 
-  1. **Use interface max speed** — measure utilization against the adapter's reported maximum link speed rather than against the highest rate observed.
+- These reset every time MagicChatbox restarts — they are a session record, not a monthly data counter.
+
+<br>
+
+  1. **Show your fastest download so far**.
+  2. **Show your fastest upload so far**.
+  3. **Show how much you have downloaded in total**.
+  4. **Show how much you have uploaded in total**.
+
+<br>
+
+---
+
+## `How busy your connection is`
+
+  1. **Show how much of your connection is in use, as a percentage**.
+  2. **Compare against the adapter's rated speed instead** — measure that percentage against the adapter's reported link speed rather than against the fastest rate you have actually reached.
 
 <br>
 
 > [!NOTE]  
-> A gigabit adapter reports 1000 Mbps regardless of what your actual internet connection provides. On a 100 Mbps line that makes utilization look permanently low. Leave this off and utilization is measured against what you have really achieved, which is usually the more meaningful number.
+> A gigabit adapter reports 1000 Mbps no matter what your actual internet connection provides. On a 100 Mbps line that makes the percentage look permanently tiny. Leave the second setting **off** and the percentage is measured against what you have really achieved, which is usually the more meaningful number.
 
 <br>
 
 ---
 
-## `Formatting`
+## `How it is written`
 
-  1. **Styled characters** — render the figures in styled characters rather than plain digits. On by default.
+  1. **Small raised labels** — `ᵈᵒʷⁿ` instead of `Down`. On by default.
+
+<br>
+
+> [!TIP]  
+> Each value you add costs characters, and network figures are wide — `↓ 842 Mbps` is eleven of your 144 before any label. Turning on all six is usually enough to push another integration out of the line entirely.
 
 <br>
 

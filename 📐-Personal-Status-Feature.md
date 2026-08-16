@@ -40,16 +40,21 @@
 
 <br>
 
-  1. **Show prefix icon** — put an icon in front of your status so it stands out from the rest of the line.
-  2. **Cycle status** — rotate automatically through your saved statuses instead of showing one.
-  3. **Switch interval** — how many seconds each status stays up before the next one.
-  4. **Random cycling** — shuffle the order rather than going through them in sequence.
-  5. **Emoji shuffle** — cycle through a list of emojis you supply, so the same message looks different each time.
+  1. **Put an icon in front of my status** — so it stands out from the rest of the line.
+  2. **Use my own icons, a different one each time** — cycle through a list of emoji you supply, so the same message looks different each time.
+  3. **Take turns showing every status marked 💛** — rotate automatically instead of showing one.
+  4. **Move to the next one every [N] seconds**.
+  5. **Pick them in a random order rather than top to bottom**.
 
 <br>
 
 > [!TIP]  
-> You choose whether *every* saved status joins the rotation or only the ones you mark for cycling — so you can keep a long library and rotate just a handful.
+> Only statuses you have marked with 💛 join the rotation, so you can keep a long library and cycle just a handful of them.
+
+<br>
+
+> [!NOTE]  
+> Random order is weighted by how long ago each status was last shown, rather than being a plain shuffle. A message that has not appeared for a while is more likely to come up next, so you do not get the same one twice in a row.
 
 <br>
 
@@ -59,10 +64,20 @@
 
 - MagicChatbox can notice you have stopped moving and swap in an AFK message on its own.
 
-  1. **Enable AFK detection** — turn the whole feature on.
-  2. **AFK timeout** — how long you must be inactive before you are marked AFK.
-  3. **Activate in VR** — also detect AFK while you are in VR, not only on desktop.
-  4. **Small letters for duration** — render the duration in small characters so it takes less room.
+  1. **Show an away message when I stop moving** — turn the whole feature on.
+  2. **Do this while I am in VR too** — otherwise AFK detection pauses while you are in a headset.
+  3. **Count me as away after [N] seconds** — default **120**.
+  4. **Write the h, m and s small, like 12ᵐ** — so the duration takes less room.
+
+<br>
+
+> [!IMPORTANT]  
+> **While you are away, the AFK message replaces your status entirely** — your normal statuses and any cycling stop until you come back. This happens even if the Personal status integration itself is switched off, so AFK is the one thing that can put text in your chatbox on its own.
+
+<br>
+
+> [!NOTE]  
+> Being "away" is measured from your last keyboard or mouse activity. MagicChatbox only reads *when* you last touched them, never what you typed.
 
 <br>
 
@@ -171,9 +186,23 @@
 
 - Everything you have written is kept, so you can build a library and reuse it.
 
-  1. Browse by **recently used**, by **saved**, or sorted by **creation date**.
+  1. Sort by **recently used**, **last edited**, **creation date**, or by which ones are marked to cycle.
   2. **Edit** or **delete** any saved status.
-  3. **Mark** statuses to include them in the automatic cycle.
+  3. **Mark** statuses with 💛 to include them in the automatic cycle.
+
+<br>
+
+- For tidying up a large library there is a **selection mode**, which unlocks bulk actions:
+
+  1. **Select all** or **select none**.
+  2. **Clone** or **delete** everything selected at once.
+  3. **Move** the selection into another status set.
+  4. **Share** — export a set, or just the statuses you selected, to a file you can send to someone else.
+
+<br>
+
+> [!TIP]  
+> Sharing exports to a plain file, so a set of statuses is something you can hand to a friend or keep as a backup before a big clear-out.
 
 <br>
 

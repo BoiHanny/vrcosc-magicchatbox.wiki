@@ -1,6 +1,18 @@
-![image](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/e9c1bf18-f1f7-4201-a793-d33f234ad4ae)
+# **VoiceMeeter Potato (advanced setup)**
+## Use text to speech *and* your real microphone at the same time.
 
-Optimize your audio routing experience in VRChat using VoiceMeeter Potato, alongside MagicChatbox TTS, Spotify, and VoiceMod. This setup facilitates seamless audio management, enabling you to control different audio sources effortlessly.
+![VoiceMeeter Potato setup](https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/e9c1bf18-f1f7-4201-a793-d33f234ad4ae)
+
+Optimise your audio routing in VRChat using VoiceMeeter Potato, alongside MagicChatbox TTS, Spotify and VoiceMod. This setup lets you manage several audio sources at once and control each of them independently.
+
+<br>
+
+> [!NOTE]  
+> This is the guide to use when the [simple VB-Audio Cable setup](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup)) is not enough — most often because you want the room to hear your text to speech **and** your own voice without swapping devices.
+
+<br>
+
+---
 
 #### 💻 **Requirements**:
 
