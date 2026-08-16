@@ -10,21 +10,30 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 
 ### 🚀 Getting started
 
+**New here? Start with [Installation & first run](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Installation-and-First-Run).** It takes about five minutes.
+
 | Guide | Description |
 | ------------- | ------------- |
-| [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
-| [App Options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options) | `OSC connection, startup and global settings.` |
+| [Installation & first run](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Installation-and-First-Run) | `Download, install, enable OSC, and see your first line.` |
 | [Reading the Integrations page](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Reading-the-Integrations-page) | `Which integrations are reaching the chatbox, and why others are not.` |
+| [Troubleshooting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Troubleshooting) | `Nothing showing? Work down this page in order.` |
+| [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
+| [App options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options) | `Where the text is sent, tray behaviour, and every line's wrapping.` |
 | [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions) | `What each permission unlocks, and why.` |
 | [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
 | [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+
+<br>
+
+> [!TIP]  
+> **Most integrations need no account at all** — music, time, weather, hardware stats, window activity and VRChat radar all just work. Only Spotify, Twitch, Discord voice, Pulsoid and IntelliChat need setting up, and each of their pages walks you through it.
 
 ### 🎵 Music
 
 | Integration | Description |
 | ------------- | ------------- |
-| [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) | `Show any music playing on your PC.` |
-| [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Dedicated Spotify integration and templates.` |
+| [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) | `Show any music playing on your PC. No account needed.` |
+| [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Spotify-only detail and templates. Needs setup.` |
 | [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
 | [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
 
@@ -73,8 +82,6 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | ------------- | ------------- |
 | [Pulsoid 15% Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `15% off Pulsoid's BRO Plan.` |
 
-
-> _🔒 = Feature is not publicly available yet._
 
 ***
 

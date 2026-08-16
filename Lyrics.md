@@ -73,14 +73,33 @@
 
 ## `Settings`
 
-  1. **Offset (ms)** — shift the lyrics earlier or later. Raise it if lines appear too early, lower it if they lag. Default **0**.
+  1. **Offset (ms)** — shift the lyrics earlier or later. Raise it if lines appear too early, lower it if they lag. Default **+100 ms**, nudged in steps of 100 and 500 with the buttons either side. **Reset** puts it back to +100, not to zero.
   2. **Line hold** — how long a line stays up before it is cleared. Default **6 seconds**.
   3. **Gap threshold** — how long an instrumental break must be before Lyrics treats it as a gap rather than holding the last line. Default **8 seconds**.
   4. **Minimum characters** — skip very short lines that are not worth the space. Default **24**.
-  5. **Show note icon** — put a ♪ in front of the line.
-  6. **Show gap marker** — display a marker during instrumental sections instead of nothing.
-  7. **Use local files** — check your own `.lrc` folder before going online. On by default.
-  8. **Local lyrics folder** — where those files live.
+  5. **Show a ♪ before the lyric** — on by default.
+  6. **Raise (backing vocals) to ᵇᵃᶜᵏⁱⁿᵍ ᵛᵒᶜᵃˡˢ** — on by default. Lifts anything in brackets into small raised text, so backing vocals and ad-libs read as asides instead of competing with the main line.
+  7. **Show a marker during intros and instrumental breaks** — on by default, with **Which marker** to choose its style.
+  8. **Use my own .lrc files first** — check your own folder before going online. On by default.
+  9. **Local lyrics folder** — where those files live, with a **Browse** button.
+
+<br>
+
+---
+
+## `Finding the right lyrics`
+
+- Two settings control how hard MagicChatbox tries, and how fussy it is about what it accepts.
+
+<br>
+
+  1. **How sure the match must be** — how closely the found lyrics must match the track before they are used.
+  2. **Search again without the version in the title** — on by default. If `Song (2011 Remaster)` finds nothing, it retries as `Song`.
+
+<br>
+
+> [!TIP]  
+> Loosen the strictness if common tracks are not being found; tighten it if you are getting lyrics from the wrong song. Remixes and live versions are the usual culprits for both.
 
 <br>
 

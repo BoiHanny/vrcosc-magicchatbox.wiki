@@ -20,7 +20,7 @@
 <br>
 
 > [!NOTE]  
-> Some sensors — particularly power draw and hotspot temperatures — are only exposed when MagicChatbox runs with administrator rights. If a value stays blank, that is usually why.
+> Not every card exposes every sensor. Power draw, hotspot temperature, fan speed and memory temperature depend on what your specific GPU and its drivers report — if one stays blank, your hardware most likely does not publish it. MagicChatbox does not need administrator rights, and running it elevated will not reveal more.
 
 <br>
 
@@ -83,13 +83,50 @@
 
 ---
 
-## `Temperature and formatting`
+## `Temperature`
 
-  1. **Autoswitch temperature units** — follow your global unit setting.
-  2. **Fahrenheit** — force Fahrenheit instead of Celsius.
-  3. **Use emojis for temperature and power** — replace the labels with emoji to save room.
-  4. **Stylized uppercase letters** — render labels in styled capitals.
-  5. **Stats separator** — sits between each component's stats. Default ` ¦ `. Leave blank to use the default.
+- Five scales, each with its own checkbox, and you can tick as many as you like:
+
+<br>
+
+  1. **Celsius** — `64.0°C`
+  2. **Fahrenheit** — `147.2°F`
+  3. **Kelvin** — `337.2K`
+  4. **Rankine** — `606.9°R`
+  5. **Réaumur** — `51.2°Ré`
+
+<br>
+
+- Tick more than one and a **Swap to the next scale every [N] seconds** box appears — the reading rotates through your chosen scales instead of trying to show them all at once.
+
+<br>
+
+- Separately, a dropdown adds a **companion scale in brackets**, so you can print `64°C (147°F)` permanently rather than rotating.
+
+<br>
+
+> [!TIP]  
+> Rotating scales is the cheaper option when characters are tight — one reading, changing every few seconds. The bracketed companion costs more room but never makes anyone wait for the number they wanted.
+
+<br>
+
+---
+
+## `Everything at once`
+
+  1. **Use icons instead of words** — `♨️ 64°C` instead of `ᵗᵉᵐᵖ 64°C`.
+  2. **What goes between the readings** — default ` ¦ `.
+  3. **Pick the graphics card automatically** — on by default.
+  4. **Selected GPU** — appears when the above is off, so you can choose the card yourself.
+
+<br>
+
+> [!TIP]  
+> On a laptop with both an integrated and a discrete GPU, automatic selection prefers the discrete card. If you are seeing the wrong one — idle temperatures when you know the game is working hard — switch automatic off and pick the right card here.
+
+<br>
+
+- Each component card (**Processor**, **Graphics card**, **Graphics memory**, **Memory**) also has its own **Small raised label**, **Round to whole numbers**, and options to use the chip's real name or a shorter one you choose.
 
 <br>
 

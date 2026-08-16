@@ -6,7 +6,7 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 <br>
 
 > [!NOTE]  
-> If you only want "what is playing", [🎼 MediaLink](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) does that with no account at all. Use this integration when you want the extra Spotify-only detail or the templating.
+> If you only want "what is playing", [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) does that with **no account and no setup at all**. Use this integration when you want the extra Spotify-only detail or the templating — and be aware that it takes about five minutes to set up the first time.
 
 <br>
 
@@ -16,31 +16,72 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
   1. A **Spotify account**.
   2. The 🌐 **Internet Access** permission, which MagicChatbox asks for when you enable the integration.
-  3. Nothing else — MagicChatbox handles the login.
+  3. **Your own Spotify Developer app.** This is free, takes a few minutes, and is explained step by step below.
+  4. **Spotify Premium** — only if you want the play, pause, skip and volume buttons to work. Showing the track works on a free account.
 
 <br>
 
 > [!IMPORTANT]  
-> Spotify needs the 🌐 **Internet Access** permission. Decline it and the integration switches itself back off. You can grant it later under **Options → Privacy**.
+> **MagicChatbox does not ship with a Spotify login.** Spotify requires every application to identify itself with its own Client ID, and does not allow one to be shared between users. So you create a Spotify app of your own — it exists only to let *your* copy of MagicChatbox talk to *your* Spotify account. Nobody else ever sees it.
 
 <br>
 
 ---
 
-## `How do I connect it?`
+## `Setting up the connection`
 
-  1. Enable **Spotify** on the **Integrations** tab.
-  2. Click **Connect**. A browser window opens for Spotify's login.
-  3. Approve access. You are redirected back and MagicChatbox reports it is connected.
+- This is a one-time setup. Have the **Connect** dialog open in MagicChatbox while you do it, because you need to copy a value out of it.
 
 <br>
 
-- **Auto-connect on startup** is on by default, so this is a one-time step.
+  1. In MagicChatbox, enable **Spotify** on the **Integrations** tab, then open **Options → Spotify** and click **Connect**.
+  2. In the dialog that opens, find the **Return address** box and click **Copy**. The value is:
+
+     ```txt
+     http://127.0.0.1:7387/callback/
+     ```
+
+  3. Click **Open the Spotify Developer Dashboard** (or go to [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard)) and log in with your normal Spotify account.
+  4. Click **Create app**. Give it any name and description you like — "MagicChatbox" is fine.
+  5. In **Redirect URIs**, paste the return address you copied, **exactly** as it is, and click **Add**.
+  6. Save the app, then open its **Settings** and copy the **Client ID**.
+  7. Back in MagicChatbox, paste the Client ID into the **Client ID** box and click **Connect**.
+  8. Your browser opens Spotify's approval page. Approve it, and MagicChatbox reports it is connected.
 
 <br>
 
-> [!TIP]  
-> If the browser handoff fails, it is almost always a local port problem rather than a Spotify one — MagicChatbox has to listen briefly for the redirect. Close anything else using the port and try again.
+> [!CAUTION]  
+> **A mismatched redirect URI is the single most common reason connecting fails.** It must match character for character, including the trailing slash. If you get an `INVALID_CLIENT` error or the browser never comes back, check this first.
+
+<br>
+
+> [!NOTE]  
+> You are pasting a **Client ID**, which is public by design. You are *not* asked for a client secret, and MagicChatbox never asks for your Spotify password. The login happens on Spotify's own page using the Authorization Code + PKCE flow.
+
+<br>
+
+- **Connect again by itself when MagicChatbox starts** is on by default, so you only do this once. The token is encrypted for your Windows account and can be cleared at any time with **Disconnect**.
+
+<br>
+
+---
+
+## `What MagicChatbox asks Spotify for`
+
+- These are the permissions requested on the approval page:
+
+  | Scope | Why |
+  | ------------- | ------------- |
+  | `user-read-playback-state` | Read what is playing and on which device |
+  | `user-read-currently-playing` | Read the current track |
+  | `user-modify-playback-state` | The play, pause, skip and volume buttons |
+  | `user-library-read` | Tell whether you have liked the track |
+  | `user-library-modify` | Let you like a track from MagicChatbox |
+
+<br>
+
+> [!NOTE]  
+> Playlist editing and private listening history are **not** requested.
 
 <br>
 
@@ -48,11 +89,11 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 ## `Privacy choices`
 
-- The first time you connect, MagicChatbox asks what it may put in the chatbox. These are separate from the display toggles: they are a hard allow-list.
+- The first time you connect, MagicChatbox asks what it may put in the chatbox. These are separate from the display toggles below — they are a hard allow-list, under the heading **Allowed to leave your PC**.
 
-  1. **Track title**, **artist**, **album**, **device** and **volume** can each be allowed or denied.
-  2. **Playback state** controls whether the play/pause icon is shown at all.
-  3. **Privacy mode** replaces the text with **Hidden** instead of removing it, so the line keeps its shape without revealing what you are listening to.
+  1. **Song name**, **Artist**, **Album**, **Which speaker or phone** and **Volume** can each be allowed or denied.
+  2. **Playing or paused** controls whether the play/pause icon is shown at all.
+  3. **Hide it all for now, and say the words above instead** — replaces everything with your privacy text, so the line keeps its shape without revealing what you are listening to.
 
 <br>
 
@@ -65,15 +106,15 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 ## `What appears in the chatbox`
 
-- These decide which pieces are available to your template.
+- Under **Included in the line**, these decide which pieces are available to your template.
 
-  1. **Show title** — on by default.
-  2. **Show artist** — on by default.
-  3. **Show album** — off by default.
-  4. **Show device** — off by default.
-  5. **Show volume** — on by default.
-  6. **Show progress** — off by default.
-  7. **Show explicit / liked / shuffle / repeat** — the four status icons, all on by default.
+  1. **Song name** — on by default.
+  2. **Artist** — on by default.
+  3. **Album** — off by default.
+  4. **How far through** — off by default.
+  5. **Which speaker or phone** — off by default.
+  6. **Volume** — on by default.
+  7. **Explicit mark**, **Whether you liked it**, **Shuffle mark** and **Repeat mark** — the four status icons.
 
 <br>
 
@@ -86,6 +127,10 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 <br>
 
 **Default:** `{play_icon} {artist} - {title} {liked_icon} {explicit_icon}`
+
+<br>
+
+- A **preset picker** sits next to the box with ready-made layouts: **Compact**, **Rich**, **MediaLink style**, **Compact Seekbar**, **Album**, **Controls**, **Party/DJ** and **Minimal**. Pick one as a starting point and edit from there.
 
 <br>
 
@@ -132,8 +177,8 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 - Party mode swaps in a second template built around the queue, for when you are the one picking the music.
 
-  1. **Enable party mode** — on by default.
-  2. **Party template** — default `{play_icon} DJ: {title} - {artist} {queue}`.
+  1. **Use the Party mode line instead** — on by default.
+  2. **And when Party mode is on** — the template. Default `{play_icon} DJ: {title} - {artist} {queue}`.
 
 <br>
 
@@ -146,15 +191,9 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 ## `Progress display`
 
-  1. **Display mode** — **None**, **Text only**, **Small numbers** or **Seekbar**.
-  2. **Progress bar length** — how many characters wide the bar is. Default **8**.
-  3. **Filled / middle / non-filled characters** — the three characters the bar is drawn from. Defaults `▒`, `▓`, `░`.
-  4. **Show time** — print elapsed and total alongside the bar.
-  5. **Time in superscript** — render the time small so it takes less room.
-  6. **Bar on top** — put the bar above the time instead of beside it.
-  7. **Spacing options** — control the spaces around the bar, between prefix/suffix and time, and whether the time prefix and suffix sit inside or outside.
-  8. **Time prefix / suffix** — your own characters around the time.
-  9. **Auto downgrade progress** — on by default. When space runs short, the bar drops to a compact form rather than pushing other integrations out.
+  1. **How to show it** — **Nothing**, **Just the times, as plain text**, **Just the times, in small raised digits**, or **A progress bar**.
+  2. **Use a shorter progress bar when the line runs out of room** — on by default. When space runs short, the bar drops to a compact form rather than pushing other integrations out.
+  3. **Which progress bar** — only shown when you picked a progress bar. The bar styles are shared with [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display), where you can also design your own.
 
 <br>
 
@@ -166,14 +205,13 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
   1. **Playing** `▶` and **Paused** `⏸`.
   2. **Explicit** `🅴`.
-  3. **Liked** `♥` and **Unliked** `♡`.
-  4. **Shuffle on** `🔀`, shuffle off blank by default.
-  5. **Repeat context** `🔁` and **repeat track** `🔂`, repeat off blank by default.
-  6. **Separator** — default ` - `.
+  3. **Liked** `♥` and **Not liked** `♡`.
+  4. **Shuffle** and **Repeat** marks.
+  5. **Between pieces** — the separator. Default ` - `.
 
 <br>
 
-- And the fallback messages:
+- And the fallback messages, for when there is nothing to say:
 
   1. **Disconnected** — `Spotify: connect account`
   2. **Nothing playing** — `Spotify: nothing playing`
@@ -184,40 +222,80 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 ---
 
-## `Behaviour`
+## `Show it briefly, then hide it`
 
-  1. **Pause output mode** — what happens when you pause: **Hide** the output, show the **pause text**, or keep showing the **last track**.
-  2. **Transient mode** — only show the track for a short time after it changes, then release the space.
-  3. **Polling interval** — how often MagicChatbox asks Spotify for an update. Default **5 seconds**.
-  4. **Idle polling interval** — a slower rate used when nothing is playing. Default **30 seconds**.
+  1. **Only show the song when it changes** — print the track for a moment after it changes, then release the space to everything else.
+  2. **Hide it again after** — how long that moment lasts. Default **25 seconds**.
 
 <br>
 
 > [!TIP]  
-> The idle interval exists to be gentle on the API when you are not listening. There is no benefit to lowering either value below the defaults — Spotify does not update faster than that.
+> This is the most effective way to run Spotify alongside a busy chatbox. The song appears when it matters — when it changed — and then gets out of the way.
 
 <br>
 
 ---
 
-## `Working alongside MediaLink`
+## `How often it checks`
 
-- Both integrations can see the same track, so **MediaLink coexistence** decides what happens:
+- Under **The Spotify panel in MagicChatbox**:
 
-  1. **Ask me once** — MagicChatbox prompts you the first time it notices the overlap. This is the default.
-  2. **Prefer dedicated Spotify** — the Spotify integration owns the line and MediaLink stays quiet for it.
-  3. **Allow both outputs** — both print, which is usually not what you want.
+  1. **While something is playing, every** — default **5 seconds**, and it will not go below 2 or above 120.
+  2. **Otherwise, every** — a slower idle rate. Default **30 seconds**, between 5 and 600.
+
+<br>
+
+> [!TIP]  
+> The idle interval exists to be gentle on the API when you are not listening. There is no benefit to lowering either value below the defaults — Spotify does not update faster than that, and hammering it will get you rate-limited.
 
 <br>
 
 ---
 
-## `The in-app widget`
+## `Working alongside Music Display`
 
-- The Integrations tab shows a live Spotify card with controls.
+- Both integrations can see the same track, so **When Spotify and Media link are both on** decides what happens:
 
-  1. **Widget mode** — **Compact** or **Detailed**.
-  2. **Show progress**, **device**, **controls** and **volume** on the widget, each independently. These affect the app's own UI only, never the chatbox.
+  1. **Ask me the first time it happens** — MagicChatbox prompts you the first time it notices the overlap. This is the default.
+  2. **Show Spotify only** — the Spotify integration owns the line and Music Display stays quiet for it.
+  3. **Show both, even if that repeats the song** — both print, which is usually not what you want.
+
+<br>
+
+> [!NOTE]  
+> This setting lives on **this** page, not on the Music Display page, even though it affects both.
+
+<br>
+
+---
+
+## `The in-app panel`
+
+- MagicChatbox shows a live Spotify card in its own window. These affect the app's own UI only, never the chatbox.
+
+  1. **Show how far through**.
+  2. **Show which speaker or phone**.
+  3. **Show the play and skip buttons**.
+  4. **Show the volume slider**.
+
+<br>
+
+> [!IMPORTANT]  
+> The play, pause, skip and volume controls need **Spotify Premium** and an already-active Spotify device. If the buttons do nothing, open Spotify on your phone, desktop app or the web player first so there is something to control.
+
+<br>
+
+---
+
+## `When something goes wrong`
+
+  | What you see | What it means |
+  | ------------- | ------------- |
+  | *Spotify token exchange failed. Check your Client ID and redirect URI.* | The redirect URI on your Spotify app does not match, or the Client ID is wrong. |
+  | The browser never returns | Port `7387` is in use by something else. Close it and try again. |
+  | *Spotify rate limited MagicChatbox. Retrying in Ns.* | You are polling too fast. It backs off automatically; leave the intervals at their defaults. |
+  | **Reconnect Spotify** appears | The saved token was rejected. Click Connect again. |
+  | Nothing after two minutes | The approval page timed out. Start the connect again. |
 
 <br>
 
@@ -225,7 +303,7 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 ## `Can I show lyrics with it?`
 
-- Yes. Enable **Lyrics** on the Spotify card for synced lyrics that follow Spotify's own playback position. See [🩵 Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics).
+- Yes. Enable **Lyrics** on the Spotify card for synced lyrics that follow Spotify's own playback position. See [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics).
 
 <br>
 

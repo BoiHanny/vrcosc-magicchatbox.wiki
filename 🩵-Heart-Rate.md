@@ -74,7 +74,7 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 ### Manual setup
 
-  1. Go to **Options → Pulsoid Heart Rate Options** and select **"Manual web authorization"**.
+  1. Go to **Options → Pulsoid heart rate options** and click **"Trouble signing in? Paste a token instead"**, below the Connect button. It only appears while you are not connected.
 
 <img alt="Manual web authorization" src="https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/a1f90510-fdbe-4239-afbe-6b0e3afee61b" />
 
@@ -86,7 +86,12 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 <img alt="Authorization token page" src="https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/46a04ec3-e745-41ba-bd8c-67a7ea91b604" />
 
-  4. Copy the token, paste it into MagicChatbox, and click **"Connect"**.
+  4. Copy the token, paste it into MagicChatbox, and click **"Connect"**. You can paste either the bare `access_token` or the whole redirect URL — MagicChatbox will pull the token out of it.
+
+<br>
+
+> [!NOTE]  
+> Your token is encrypted for your Windows account. If you later see *"the saved Pulsoid token could not be decrypted"*, you are signed into a different Windows account than the one that saved it — reconnect and it will be fine. If MagicChatbox warns that it could not encrypt the token, it will work now but will not survive a restart.
 
 <img alt="Paste token and connect" src="https://github.com/BoiHanny/vrcosc-magicchatbox/assets/114599052/ca125596-8c42-4a5d-a4ba-b9a173cea493" />
 
@@ -196,48 +201,73 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 <br>
 
-### Display
+### The icon and the label
 
-  1. **Show Prefix Icon** — display a custom icon before your heart rate.
-  2. **Auto-Change Icons** — switch icons automatically based on heart rate zones.
-  3. **Show Temperature Status** — display body temperature alongside heart rate.
-  4. **Show Heart Rate Trends** — enable trend indicators for heart rate changes.
-  5. **Show BPM Suffix** — append "bpm" after the value.
-  6. **Show Heart-Rate Title** — display a custom title before the value, optionally separated by a line break.
+  1. **Show a heart in front of the heart rate**.
+  2. **Change the heart every beat** — only offered once the heart above is on.
+  3. **Show 'bpm' after the number**.
+  4. **Put a label in front of the heart rate**, with a **Label** box and **Put the label on its own line**.
 
 <br>
 
-### Pulsoid stats
+### Stats over a longer period
 
-  1. **Enable Pulsoid Stats** — toggle detailed statistics.
-  2. **Select Time Frame** — choose 24h, 7d or 30d.
-  3. **Show Calories / Average / Maximum / Minimum / Recorded Time** — pick which metrics appear.
-  4. **Hide Current Heart Rate** — hide the live value while stats are shown.
-  5. **Place Trend Indicator Behind Stats** — move the trend indicator after the stats.
-
-<br>
-
-### OSC
-
-  1. **Enable OSC Support** — activate OSC output.
-  2. **Send Magic Info to OSC** — send the extra `MCB_Heartrate_*` parameters.
-  3. **Send Legacy Heart Rate Info to OSC** — send the per-digit values.
-  4. **Disable Legacy OSC Support** — turn off the older parameters for better performance.
-  5. **Smooth OSC Heart Rate** — smooth the values sent over OSC, across a configurable number of updates.
+  1. **Show these longer-term stats**.
+  2. **How far back to look** — 24 hours, 7 days or 30 days.
+  3. **Show calories**, **Show average heart rate**, **Show maximum heart rate**, **Show minimum heart rate**.
+  4. **Show how long was recorded**, and **Say which period it covers — 'duration over 24h'**.
+  5. **Hide the live number and show only these stats**.
+  6. **Put the rising/falling arrow after the stats instead of in front**.
 
 <br>
 
-### Smoothing and accuracy
+> [!NOTE]  
+> Longer-term stats need the statistics permission on your Pulsoid token. If they never appear, MagicChatbox will say that Pulsoid refused them for this token — reconnect to pick up the newer permissions.
 
-  1. **Smooth Heart Rate to Chatbox** — smooth the displayed value across a configurable number of updates.
-  2. **Heart Rate Adjustment** — offset the reading by a set number of BPM.
-  3. **Enable Heart Rate Offline Check** — mark the heart rate as offline if it has not changed within a set number of seconds.
-  4. **Max Heart Rate / Max Overflow** — compress every reading above **Max Heart Rate** into a narrow band on top of it, no wider than **Max Overflow**.
+<br>
+
+### Sending your heart rate to your avatar
+
+  1. **Send my heart rate to my avatar** — the master switch for all OSC output.
+  2. **Also send the extras: rising/falling, and the highest, lowest and average**.
+  3. **Send those extras the old way as well, for older avatars**.
+  4. **Even out the number sent to the avatar**, with **Average the last N readings together**.
+  5. **Stop sending the old avatar values** — drops the per-digit parameters.
+
+<br>
+
+### Showing how hard you are working
+
+  1. **Show a word for how hard you are working** — appears under the heart icon settings.
+  2. **Below [X] show [word]** and **Above [X] show [word]** — your own wording for the two ends.
+
+<br>
+
+### The rising and falling arrow
+
+  1. **Show an arrow when it is rising or falling**.
+  2. **Which arrows to use** — five pairs: `↑/↓`, `⤴️/⤵️`, `⬆/⬇`, `↗/↘`, `🔺/🔻`.
+  3. **Look at the last [N] readings to decide whether it is rising or falling** — default **4**.
+  4. A **Small change ↔ Big change** slider setting how much movement counts as a trend.
+
+<br>
+
+### Smoothing, correction and cut-off
+
+  1. **Even out the number in the chatbox** — **Average the last N readings together**, counted in **seconds**.
+  2. **Correct a sensor that reads high or low** — **Change every reading by [N] BPM**.
+  3. **Hide the heart rate when the sensor stops** — **If nothing changes for [N] seconds, treat the sensor as gone.** Default **30**.
+  4. **Cap very high readings** — **Stop counting normally above [N] BPM** and **Squeeze the rest into a further [N] BPM**. Defaults **105** and **10**.
+
+<br>
+
+> [!NOTE]  
+> The two smoothing settings use different units, which is easy to miss. The chatbox one averages over a number of **seconds**; the avatar one averages a number of **readings**.
 
 <br>
 
 > [!CAUTION]  
-> **Max Heart Rate changes the numbers other people see.** With it enabled, anything above the threshold is compressed rather than shown as measured — a real 180 BPM is reported as something just above your maximum. This applies to the chatbox *and* to everything sent over OSC. Leave it off if you want your true heart rate displayed.
+> **Cap very high readings changes the numbers other people see.** With it on, anything above your threshold is compressed rather than shown as measured — a real 180 BPM is reported as something just above your cap. This applies to the chatbox *and* to everything sent over OSC. Leave it off if you want your true heart rate displayed.
 
 <br>
 

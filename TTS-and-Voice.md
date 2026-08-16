@@ -9,26 +9,36 @@ MagicChatbox can read your messages aloud through **text to speech**, and can tu
 
 ## `Text to speech`
 
-  1. **TikTok TTS** — use the TikTok voice set. Off by default.
-  2. **Recent voice** — the voice you last selected.
-  3. **Playback output** — which audio device the speech plays through.
-  4. **TTS volume** — default **0.2**, deliberately low so it sits under game audio rather than over it.
-  5. **TTS cut-off** — stop the current speech when a new message starts. On by default.
-  6. **TTS on resend** — speak again when you resend a message. Off by default.
+> [!IMPORTANT]  
+> **The voices come from TikTok's voice service, and that is the only engine available.** MagicChatbox does not use Windows' built-in voices. That service is not run by us and is not always up — if speech stops working for everyone at once, it is usually the service rather than your setup.
 
 <br>
 
----
+- The **on/off switch, the voice picker and the volume slider** are in the panel on the right of the main window while the **Chatting** page is open — not in Options. Volume defaults to **0.2**, deliberately low so speech sits under game audio rather than over it.
 
-## `Microphone handling`
+<br>
 
-  1. **Auto unmute for TTS** — unmute automatically so your speech is actually heard by others. On by default.
-  2. **Toggle voice with V** — use the V key to toggle. On by default.
+- **Options → TTS** holds the rest:
+
+  1. **Cut off the current message when a new one arrives** — on by default.
+  2. **Speak it again when you resend a message**.
+  3. **Switch your VRChat microphone on while it speaks** — so other people actually hear it.
+  4. **Voice** — the voice to use.
+  5. **Play through** — which audio device the speech comes out of.
+
+<br>
+
+- **Mute and unmute VRChat with the V key** is in **Options → App options → Other**, along with the rest of the app-wide shortcuts.
 
 <br>
 
 > [!IMPORTANT]  
 > For other people to hear TTS, the audio has to reach your **microphone input**, not just your speakers. That needs a virtual audio cable. See the audio setup guides below.
+
+<br>
+
+> [!TIP]  
+> **Play through** is the setting that makes those guides work — point it at your virtual cable, not at your headphones.
 
 <br>
 
@@ -48,16 +58,31 @@ MagicChatbox can read your messages aloud through **text to speech**, and can tu
 
 ## `Speech to text`
 
-- The **Whisper** module transcribes what you say so you can dictate a message instead of typing it.
+- **Talk instead of typing** transcribes what you say so you can dictate a message. The settings are in **Options → OpenAI**, because it runs on the same account as [IntelliChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/IntelliChat).
 
-  1. Select your input device.
-  2. Pick a transcription model.
-  3. Speak, and the transcription lands in the chat box for you to review before sending.
+<br>
+
+  1. **Microphone** — which input to listen on.
+  2. **Model** — see the table below.
+  3. **Translate what I say into another language**, and **Into** — the target language.
+  4. **Stop listening after** — milliseconds of quiet before it stops.
+  5. **Send it as soon as I stop talking** — skip the review step.
+  6. **How loud you have to be before it starts listening** — the noise gate. Raise it in a noisy room.
+
+<br>
+
+> [!IMPORTANT]  
+> **This needs an OpenAI key.** Dictation is not done on your PC — the audio is uploaded to OpenAI and billed to your account, exactly like the IntelliChat tools. Connect OpenAI first or this section will not work.
 
 <br>
 
 > [!NOTE]  
-> Transcription is a separate step from sending. Nothing is transmitted to VRChat until you send it, so a misheard word is yours to fix first.
+> Unless you turn on **Send it as soon as I stop talking**, transcription is a separate step from sending. Nothing reaches VRChat until you send it, so a misheard word is yours to fix first.
+
+<br>
+
+> [!TIP]  
+> Only **whisper-1** can translate. If **Translate what I say into another language** appears to do nothing, check which model you are on.
 
 <br>
 

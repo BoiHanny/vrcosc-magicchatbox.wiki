@@ -44,24 +44,45 @@
 <br>
 
 > [!NOTE]  
-> If you use Spotify specifically, you can run the dedicated [Spotify integration](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) alongside this one. **Spotify coexistence** in the basic options decides which of the two owns the line so they do not both claim it.
+> If you use Spotify specifically, you can run the dedicated [Spotify integration](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) alongside this one. The setting that decides which of the two owns the line lives on the **Spotify** page, under *When Spotify and Media link are both on* — not here.
 
 <br>
 
 ---
 
-## `Basic options`
+## `The basics`
 
-- These control when media appears at all.
+  1. **Show a music icon in front** — a small icon before the track.
+  2. **Swap it for a pause icon while the music is paused** — only offered when the icon above is off.
 
-  1. **Spotify coexistence** — decide how MediaLink behaves when the Spotify integration is also running, so the two do not print the same track twice.
-  2. **Transient mode** — only show the track for a short time after it changes, then give the space back to your other integrations.
-  3. **Hide after** — how long transient mode keeps the track on screen. Default is **25 seconds**.
+<br>
+
+---
+
+## `Show it briefly, then hide it`
+
+- These control how long media occupies the line.
+
+  1. **Only show the song when it changes** — print the track for a moment after it changes, then give the space back to your other integrations.
+  2. **Hide it again after** — how long that moment lasts. Default **25 seconds**.
 
 <br>
 
 > [!TIP]  
-> Transient mode is the single most useful setting here if you run a lot of integrations. The chatbox is limited to 144 characters, and a permanently pinned track eats a large share of it.
+> This is the single most useful setting here if you run a lot of integrations. The chatbox is limited to 144 characters, and a permanently pinned track eats a large share of it.
+
+<br>
+
+---
+
+## `Long song names`
+
+- Both of these are on by default, and both exist to stop one long title pushing everything else out.
+
+<br>
+
+  1. **Shorten instead of dropping the song** — when the line is tight, the track is trimmed step by step — the progress bar first, then featured-artist credits, then the title itself — rather than the whole thing disappearing.
+  2. **Tidy up video titles** — strips the clutter that YouTube titles collect, like `(Official Music Video)` and `[HD]`, so a browser tab reads like a song.
 
 <br>
 

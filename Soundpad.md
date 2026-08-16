@@ -21,14 +21,34 @@ The **Soundpad** integration displays the name of the sound currently playing in
 
 ---
 
-## `How it works`
+## `There is nothing to configure`
 
-- MagicChatbox talks to Soundpad over its **remote control pipe** — the interface Soundpad provides for exactly this purpose. It asks Soundpad directly for its playback state and the title of the current sound.
+- **Soundpad has no Options section**, and that is deliberate — the bridge permission is its only setting. Everything else is automatic:
+
+  1. Your Soundpad installation is found on its own. There is no path to enter.
+  2. The 🎶 icon in front of the sound name is fixed.
+  3. The output is the sound title in quotes, with the icon:
+
+<br>
+
+  `🎶 'airhorn.mp3'`
+
+<br>
+
+- The Integrations tile gives you the on/off switch, the **DESKTOP** and **VR** chips, and playback buttons — **Previous**, **Next**, **Random**, **Play**, **Pause** and **Stop** — so you can drive Soundpad without leaving MagicChatbox.
 
 <br>
 
 > [!NOTE]  
-> Because it uses the remote control pipe rather than reading the window, it keeps working when Soundpad is **minimised to the tray**. Earlier approaches that scraped the window title could not do this.
+> If you are looking for a "Soundpad location" or "Prefix icon" setting because you read about them somewhere, they do not exist. The tile's **CUSTOMIZE** door says so rather than sending you to an empty page.
+
+<br>
+
+---
+
+## `How it works`
+
+- MagicChatbox talks to Soundpad over its **remote control pipe** — the interface Soundpad provides for exactly this purpose. It asks Soundpad directly for its playback state and the title of the current sound.
 
 <br>
 
@@ -36,20 +56,16 @@ The **Soundpad** integration displays the name of the sound currently playing in
 
 <br>
 
----
-
-## `Settings`
-
-  1. **Soundpad location** — the path to your Soundpad installation, if it is not found automatically.
-  2. **Prefix icon** — show a 🎶 in front of the sound name. On by default.
+- If the pipe cannot be reached, MagicChatbox falls back to reading Soundpad's window title. **That fallback cannot see anything while Soundpad is minimised to the tray**, so you may get:
 
 <br>
 
-- The output is simply the sound title in quotes, with the icon if enabled:
+  > *😞 Unable to read Soundpad — remote control unavailable and its window is minimized to the tray. Updating Soundpad usually fixes this.*
 
 <br>
 
-`🎶 'airhorn.mp3'`
+> [!TIP]  
+> That message means the pipe is unavailable, and an out-of-date Soundpad is the usual reason. Update Soundpad, or bring its window out of the tray as a temporary workaround.
 
 <br>
 
@@ -59,10 +75,15 @@ The **Soundpad** integration displays the name of the sound currently playing in
 
 - Work through these in order.
 
-  1. **Is Soundpad running?** The integration has nothing to read otherwise.
+  1. **Is Soundpad running?** The integration has nothing to read otherwise, and says *😞 Soundpad is not running.*
   2. **Is a sound actually playing?** Nothing is printed when playback is stopped.
   3. **Was the permission granted?** Check **Options → Privacy** for the 🔊 Soundpad Bridge entry.
-  4. **Is the install path right?** Set **Soundpad location** manually if auto-detection failed.
+  4. **Did it switch itself off?** After five failures in a row the integration disables itself with a notice: *Soundpad integration disabled after repeated errors — re-enable it to retry.* Switch it back on once Soundpad is healthy.
+
+<br>
+
+> [!NOTE]  
+> Revoking the Soundpad Bridge permission while it is running stops it immediately, with a notice saying so.
 
 <br>
 

@@ -73,7 +73,11 @@
 
 <br>
 
-- Available placeholders include `{user}`, `{world}`, `{count}`, `{type}`, `{region}`, `{master}`, `{size}`, `{speed}`, `{worlds}`, `{players}`, `{peak_session}` and `{peak}`.
+- Available placeholders are `{user}`, `{world}`, `{count}`, `{type}`, `{region}`, `{owner}`, `{master}`, `{size}`, `{speed}`, `{worlds}`, `{players}`, `{peak_session}`, `{peak}`, `{session_time}`, `{app_session}` and `{offline}`. Use `\n` for a line break.
+
+<br>
+
+- The **Where I am** line also has a preset picker with ten ready-made templates: Detailed, With Owner, Compact, Full Stats, Session, Multi-line, Minimal, World Host, Host Stats and Event Host.
 
 <br>
 
@@ -141,10 +145,15 @@
 
 ---
 
-## `Log handling`
+## `Going easy on your PC`
 
-  1. **Max log entries** — how many entries to keep. Default **50,000**.
-  2. **Max backfill size** — how much existing log to read on startup, in megabytes. Default **10**.
+  1. **How much of the old log to read at startup (MB)** — between 1 and 200. Default **10**. This is what decides how much history the radar knows about when you launch it mid-session.
+  2. **How many log lines to keep in memory** — between 500 and 100,000. Default **50,000**.
+
+<br>
+
+> [!NOTE]  
+> The second setting currently has no effect — the radar reads the log as a stream rather than holding lines in memory, so there is no buffer for it to size. Changing it is harmless, but it will not alter anything. **How much of the old log to read at startup** is the one that matters.
 
 <br>
 

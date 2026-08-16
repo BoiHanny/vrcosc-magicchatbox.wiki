@@ -8,44 +8,24 @@
 
 <br>
 
----
-
-## `I can't display my song or music`
-
-- Most of the time, users think they need the **Spotify Module** to display songs. This is a common misunderstanding.
-
-  1. Go to the **Integrations** tab.
-  2. Scroll all the way down to the **MediaLink** module.
-  3. Enable **MediaLink** to display music from any streaming service that runs through the Windows Sound API.
+- For anything that is not working, [Troubleshooting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Troubleshooting) works through the common causes in order.
 
 <br>
 
 ---
 
-## `Is MagicChatbox harmful to my device?`
+## `My chatbox is not showing in-game`
 
-- No, MagicChatbox is not a RAT, Trojan, or spyware. Some antivirus programs or Windows SmartScreen may show a warning, but this is usually a false flag.
+- Nine times out of ten, **OSC is not enabled in VRChat**.
 
-  1. The software is open source and available on GitHub.
-  2. Windows may show a warning because the software does not currently have Microsoft certificates.
-  3. Each release includes a VirusTotal link on GitHub, so users can check the scan results themselves.
-
-- You can bypass the Windows SmartScreen warning by clicking **More options** and then **Run anyway**. Starting the software as administrator at the beginning may also bypass the warning.
-
-<br>
-
----
-
-## `My Chatbox is not showing in-game`
-
-- A common cause for this is that **OSC** is not enabled in your VRChat options.
-
-  1. Open your action wheel by pressing the **R** key.
+  1. Open your action menu by pressing the <kbd>R</kbd> key.
   2. Go to **Options**.
   3. Open the **OSC** settings.
-  4. Turn the **OSC Service** to **Enabled**.
+  4. Turn **OSC** to **Enabled**.
 
-- If it still does not work, check whether the **VR** or **Desktop** field is glowing on each module inside the **Integrations** tab.
+<br>
+
+- If it still does not work, check whether the **VR** or **DESKTOP** chip is lit on the tile in the **Integrations** tab — an integration set to VR only shows nothing while you are on desktop.
 
 <br>
 
@@ -53,48 +33,84 @@
 
 <br>
 
----
-
-## `Can I use the software standalone?`
-
-- Yes, you can use the software standalone. You will need your VR headset and at least a low-performance laptop, for example when using it with your Quest.
-
-  1. Make sure your VR headset is ready to connect.
-  2. Use a device that can run the required software setup.
-  3. Follow the standalone setup guide in the Wiki: [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone).
+- Still stuck? [Troubleshooting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Troubleshooting) covers the rest.
 
 <br>
 
 ---
 
-## `Software does not show up after starting`
+## `I can't display my song or music`
 
-- This might be because the software is already running in the background. Check the tray icon folder at the bottom right of Windows.
+- Most people assume they need the **Spotify** integration for this. You almost certainly do not.
+
+  1. Go to the **Integrations** tab.
+  2. Find **🎼 Music Display**.
+  3. Switch it on.
+
+<br>
+
+- **Music Display** shows anything playing through Windows — Spotify, YouTube, browsers, local players — with **no account and no setup**.
+
+<br>
+
+> [!TIP]  
+> The dedicated [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) integration is only worth the setup if you want Spotify-only detail: liked tracks, explicit flags, shuffle and repeat state, the active device, or the queue. For "show what I'm listening to", Music Display is the answer.
 
 <br>
 
 ---
 
-## `I am confused about the definition users use`
+## `Why do Spotify, Twitch and Discord need so much setup?`
 
-- Don't worry, the wording is pretty easy to understand. If a user or employee uses these terms, this is what they mean:
+- Because those services require every application to identify itself with its own credentials, and do not allow one set to be shared between users.
 
-  1. **Software** means the complete MagicChatbox tool you are using.
-  2. **Module** means the features you can toggle, such as Personal Status, Media Link, or Component Stats.
-  3. **Integration** means either a full folder of modules or an external add-on added to the software.
+<br>
+
+  | Integration | What you supply |
+  | ------------- | ------------- |
+  | **Spotify** | Your own Spotify Developer app's Client ID |
+  | **Twitch** | Your own Client ID and a User Access Token |
+  | **Discord** (voice) | A browser sign-in; optionally your own Application ID |
+  | **Discord** (Rich Presence) | Nothing |
+  | **Pulsoid** | A sign-in, and a Pulsoid subscription |
+
+<br>
+
+- Everything else — music, hardware stats, time, weather, window activity, VRChat radar — needs **no account at all**.
 
 <br>
 
 ---
 
-## `Can I get banned for using this software on VRChat?`
+## `Is MagicChatbox harmful to my device?`
 
-- No, everything provided within the software complies with VRChat's Terms of Service. We have a department that regularly makes sure it stays up to date with them.
+- No. MagicChatbox is not a RAT, Trojan or spyware. Some antivirus tools and Windows SmartScreen show a warning, and this is a false positive.
 
-  1. MagicChatbox is designed to stay within VRChat's rules.
-  2. The software is regularly checked for Terms of Service compliance.
-  3. Officially, Tupper also stated: "Does MagicChatbox break TOS?: Nope."  
-     [Original message](https://discord.com/channels/189511567539306508/189511567539306508/1265126328693166144)
+  1. The source code is published on GitHub for anyone to read.
+  2. Windows warns because the app is not signed with a Microsoft certificate — this happens to every unsigned application.
+  3. Each release includes a VirusTotal link so you can check the exact file you downloaded.
+
+<br>
+
+- To get past SmartScreen, click **More info** and then **Run anyway**.
+
+<br>
+
+> [!NOTE]  
+> "Source available" is not quite the same as "open source" — MagicChatbox ships under a custom [source-available proprietary licence](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). You can read every line; you cannot redistribute it freely.
+
+<br>
+
+---
+
+## `Can I get banned for using this on VRChat?`
+
+- No. Everything in the software stays within VRChat's Terms of Service, and we check that it stays that way.
+
+<br>
+
+- Officially, Tupper has also stated: *"Does MagicChatbox break TOS?: Nope."*  
+  [Original message](https://discord.com/channels/189511567539306508/189511567539306508/1265126328693166144)
 
 <br>
 
@@ -104,3 +120,58 @@
 
 ---
 
+## `The software does not show up after starting`
+
+- It is probably already running in the background. Check the tray icons at the bottom right of Windows, next to the clock.
+
+<br>
+
+- MagicChatbox can **start hidden in the tray** and **keep running when you close the window** — both are in **Options → App options → Window and tray**.
+
+<br>
+
+---
+
+## `Can I use it without a PC in VR?`
+
+- Yes. MagicChatbox runs on any Windows PC and sends over your network, so a low-end laptop can drive the chatbox on a standalone Quest.
+
+<br>
+
+- Follow the [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) guide.
+
+<br>
+
+---
+
+## `Why does my text keep getting cut?`
+
+- VRChat's chatbox holds **144 characters**, and that limit is VRChat's, not ours.
+
+<br>
+
+- When you go over, MagicChatbox drops whole integrations rather than chopping words in half. Which one goes first is fixed — [Reading the Integrations page](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Reading-the-Integrations-page) has the full order and how to make room.
+
+<br>
+
+---
+
+## `What do the words mean?`
+
+  | Word | What it means |
+  | ------------- | ------------- |
+  | **Integration** | One thing you can switch on — Time, Spotify, Heart Rate. Each has a tile on the Integrations tab. |
+  | **Tile** | The card for an integration, with its switch, its mode chips and its **CUSTOMIZE** door. |
+  | **Rail** | The thin coloured line down a tile's left edge. Lit means its text is in the chatbox right now. |
+  | **OSC** | The messaging system VRChat uses. It is how MagicChatbox sends your line into the game. |
+  | **Segment** | One integration's contribution to the line. |
+  | **Trimmed** | Dropped from the line because there was no room. |
+
+<br>
+
+> [!NOTE]  
+> Older guides and Discord messages sometimes say **module** instead of integration, and **MediaLink** instead of **Music Display**. They mean the same things.
+
+<br>
+
+---

@@ -1,42 +1,71 @@
 # **Discord**
 ## Show your voice channel, who is talking, and set your Discord status from VRChat.
 
-The **Discord** integration does two separate things: it puts your voice channel state into the VRChat chatbox, and it can set your Discord Rich Presence from what MagicChatbox knows about VRChat.
+The **Discord** integration does two separate things, and they are worth keeping apart in your head because they need very different amounts of setup:
+
+<br>
+
+  | Half | What it does | Setup |
+  | ------------- | ------------- | ------------- |
+  | 🌐 **Rich Presence** | Puts your VRChat world on your **Discord profile**. | None. Turn on the **RICH** chip. |
+  | 🎙 **Who is talking** | Puts your **voice channel** in the VRChat chatbox. | A Discord application and a one-time sign-in. |
 
 <br>
 
 ---
 
-## `What do I need?`
+## `Rich Presence — the easy half`
 
-  1. The **Discord desktop app**, running and logged in.
-  2. Nothing else — MagicChatbox talks to the local Discord client.
+  1. Have the **Discord desktop app** running and logged in.
+  2. Turn on the **RICH** chip on the Discord tile.
+
+<br>
+
+- That is genuinely all. MagicChatbox talks to the Discord app over a local pipe, the same way games do.
+
+<br>
+
+---
+
+## `Who is talking — the half that needs setup`
+
+- Reading your voice channel needs Discord's permission, and Discord only grants that to a registered application signing in through a browser.
+
+<br>
+
+> [!IMPORTANT]  
+> **This is a real sign-in against `discord.com`, not just a local connection.** MagicChatbox opens your browser, you approve it, and the approval is what lets it read the voice channel. The Rich Presence half does not need any of this.
+
+<br>
+
+- MagicChatbox ships with a built-in Application ID that works for most people. Click **Connect with Discord**, approve it in the browser, and you are done.
+
+<br>
+
+- **If Discord refuses**, or you would rather use your own application, **Options → Discord** walks you through it in three steps:
+
+<br>
+
+  1. **Choose a Discord Application ID.** Click **Open Developer Portal**, create an application, and copy its ID into the **Application ID** box.
+  2. **Add the Redirect URI.** Copy the **Redirect URI** shown in MagicChatbox and add it to your application's OAuth2 redirects, exactly as given. The **Check port** button confirms nothing else is using it locally.
+  3. **Connect.** Click **Connect with Discord** and approve in the browser.
 
 <br>
 
 > [!NOTE]  
-> This connects to the Discord app on your PC, not to Discord's servers on your behalf. If Discord is closed, there is nothing to read.
+> If Discord declines the voice permission, MagicChatbox automatically retries with basic permissions only. You stay connected and Rich Presence keeps working — but the speaker list will stay empty. This is a Discord restriction on unapproved applications, not a fault in your setup.
+
+<br>
+
+- **Connect to Discord as soon as MagicChatbox starts** reconnects automatically, but only once you have connected by hand at least once.
 
 <br>
 
 ---
 
-## `How do I connect it?`
+## `What goes in your VRChat chatbox`
 
-  1. Enable **Discord** on the **Integrations** tab.
-  2. Click **Connect** and approve the request in Discord.
-
-<br>
-
-- **Auto-connect on startup** is off by default. Turn it on to reconnect automatically each time.
-
-<br>
-
----
-
-## `Voice channel output`
-
-- The chatbox line is built from a template.
+- The chatbox line is built from a template, and a **preset picker** offers nine ready-made layouts: Detailed, Compact, Minimal, Speaker Count, Count Only, Multi-line, Speaker Focus, Status Bar and Emoji Rich.
 
 <br>
 
@@ -49,17 +78,37 @@ The **Discord** integration does two separate things: it puts your voice channel
 | `{channel}` | Voice channel name |
 | `{count}` | How many people are in it |
 | `{speaking}` | Who is currently talking |
-| `{mute_state}` / `{mute_emoji}` | Your mute and deafen state |
-| `{voice_state}` | Combined voice state |
 | `{speaking_count}` | Number of people speaking |
+| `{mute_emoji}` / `{mute_state}` | Your mute and deafen state |
+| `{voice_state}` | Combined voice state |
 
 <br>
 
-  1. **Empty speaking text** — shown when nobody is talking. Default `Quiet...`.
-  2. **Not in VC text** — shown when you are not in a voice channel. Empty by default, which hides the integration entirely.
-  3. **Max speaking users to show** — cap the name list. Default **2**.
-  4. **Show user count only** — replace names with a count.
-  5. **Hide self from speakers** — leave your own name out of the talking list.
+> [!NOTE]  
+> Use `\n` anywhere in the template to insert a line break.
+
+<br>
+
+---
+
+## `The speaker list`
+
+  1. **How many names to list at once** — 1 to 10. Default **2**.
+  2. **Wait this long before dropping a name** — 200 to 2000 ms. Default **500**.
+  3. **Leave my own name out of the list**.
+  4. **Show only how many are talking, never their names**.
+
+<br>
+
+> [!TIP]  
+> That second setting is what stops the line flickering on every syllable in a busy channel. Raise it if names are changing too fast to read.
+
+<br>
+
+- And what to say when there is nothing to report:
+
+  1. **Say this when the call is quiet** — default `Quiet...`.
+  2. **Say this when you are not in a call** — empty by default, which hides the integration entirely.
 
 <br>
 
@@ -67,37 +116,32 @@ The **Discord** integration does two separate things: it puts your voice channel
 
 ## `Mute and deafen`
 
-  1. **Show mute/deafen emoji** — on by default.
-  2. **Mute emoji** — default `ᵐᵘᵗᵉᵈ`.
-  3. **Deafen emoji** — default `ᵈᵉᵃᶠᵉⁿ`.
+  1. **Show a small icon when my mic or sound is off** — on by default.
+  2. **Mic off** — default `ᵐᵘᵗᵉᵈ`.
+  3. **Sound off** — default `ᵈᵉᵃᶠᵉⁿ`.
 
 <br>
 
 ---
 
-## `Speaker detection`
+## `Let your avatar react`
 
-  1. **Speaker debounce** — how long a voice must settle before the display updates, in milliseconds. Default **500**.
-
-<br>
-
-> [!TIP]  
-> Debounce is what stops the line flickering on every syllable in a busy channel. Raise it if names are changing too fast to read.
+- Discord state can drive avatar parameters as well as the chatbox. Both are off by default.
 
 <br>
 
----
-
-## `OSC output`
-
-- Discord state can drive avatar parameters as well as the chatbox.
-
-  1. **Send mute/deafen OSC** — off by default.
-  2. **Send voice state OSC** — off by default.
+  1. **Tell my avatar when my mic or sound is off** — sends `DiscordMuted` and `DiscordDeafened`.
+  2. **Tell my avatar about the call I am in** — sends `DiscordInVC`, `DiscordVCCount` and `DiscordSpeaking`.
 
 <br>
 
-- Available parameters: `DiscordInVC`, `DiscordMuted`, `DiscordDeafened`, `DiscordSpeaking` and `DiscordVCCount`.
+| Parameter | Type | What it is |
+| ------------- | ------------- | ------------- |
+| `/avatar/parameters/DiscordMuted` | bool | Your microphone is muted |
+| `/avatar/parameters/DiscordDeafened` | bool | You are deafened |
+| `/avatar/parameters/DiscordInVC` | bool | You are in a voice channel |
+| `/avatar/parameters/DiscordVCCount` | int | People in the channel |
+| `/avatar/parameters/DiscordSpeaking` | bool | You are talking right now |
 
 <br>
 
@@ -108,17 +152,37 @@ The **Discord** integration does two separate things: it puts your voice channel
 
 ---
 
-## `Rich Presence`
+## `What your Discord profile says you are doing`
 
 - The reverse direction: show your VRChat activity on your Discord profile.
 
-  1. **Enable Rich Presence** — off by default.
-  2. **Details** — the first line. Default `In {world}`.
-  3. **State** — the second line. Default `{count} players • {type}`.
-  4. **Show elapsed** — display how long you have been in the session. On by default.
-  5. **Show VR/desktop mode** — indicate which mode you are in. On by default.
-  6. **Large text / image key** and **small text / image key** — the artwork and its tooltips. Defaults `VRChat` / `vrchat_logo` and `MagicChatbox` / `magicchatbox`.
-  7. **Show join button** and **Join button label** — off by default, labelled `Join World`.
+<br>
+
+  1. **Show this on my Discord profile** — off by default.
+  2. **Start from a ready-made one** — thirteen presets: World Info, Minimal, Region, Social, World Host, Host Stats, Event Host, Now Playing, Full Status, Health, Gamer, Streamer and All Stats.
+  3. **First line** and **Second line** — the two lines of your presence, written with the placeholders below.
+  4. **Show how long I have been in this world**.
+  5. **Give friends a Join button when the world is open to everyone** — the button only appears for **Public** instances.
+
+<br>
+
+- Rich Presence can pull from almost every other integration:
+
+<br>
+
+| Placeholder | From |
+| ------------- | ------------- |
+| `{world}` `{count}` `{type}` `{region}` | VRChat Radar |
+| `{unique}` `{peak}` `{worlds}` | Your session so far |
+| `{status}` `{mode}` `{time}` | Your status, VR/desktop mode, the clock |
+| `{media}` | Spotify |
+| `{heart_rate}` | Pulsoid |
+| `{cpu}` | Component Stats |
+| `{window}` | Window Activity |
+| `{weather}` | Weather |
+| `{network}` | Network Statistics |
+| `{viewers}` | Twitch |
+| `{vr_battery}` | Tracker Battery |
 
 <br>
 

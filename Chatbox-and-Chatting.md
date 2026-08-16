@@ -57,7 +57,7 @@ Separate from the integrations, MagicChatbox has its own **chat** — you type, 
 
 ## `AI tools in the chat box`
 
-  1. **Hide OpenAI tools** — remove the AI buttons from the chat interface if you do not use them. Off by default.
+  1. **Hide the AI buttons above the chat box** — removes them if you do not use them. Off by default. This checkbox lives at the bottom of **Options → OpenAI**, not in the Chatting section.
 
 <br>
 

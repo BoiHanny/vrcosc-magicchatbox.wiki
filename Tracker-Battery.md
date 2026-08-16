@@ -47,6 +47,11 @@
 | `{icon}` | The device's icon |
 | `{name}` | The device name |
 | `{batt}` | Battery percentage |
+| `{status}` | Your wording for on or off |
+| `{low}` | Your low-battery warning tag |
+| `{kind}` | Headset, controller or tracker |
+| `{model}` | The model name SteamVR reports |
+| `{serial}` | The device's serial number |
 
 <br>
 
@@ -71,13 +76,44 @@
 
 ## `Sorting and overflow`
 
-  1. **Sort mode** — **As detected**, **Name (A-Z)**, **Battery low to high**, or **Battery high to low**.
-  2. **Rotate overflow** — when there are too many devices to fit, cycle through them across successive updates instead of cutting the list off.
+  1. **List the devices by** — **As detected**, **Name (A-Z)**, **Battery low to high**, **Battery high to low**, or **Type, then name**.
+  2. **Take turns when they will not all fit** — cycle through devices across successive updates instead of cutting the list off, with **Swap over every [N] seconds**.
+  3. **Most devices to name at once**.
+  4. **Longest one device may be, in characters** — `0` means no limit.
 
 <br>
 
 > [!TIP]  
 > **Battery low to high** puts whatever is about to die first in the line — which is exactly what you want to see, and what survives if the line gets trimmed.
+
+<br>
+
+---
+
+## `Per-device settings`
+
+- Every device MagicChatbox has seen gets its own card, and the settings there override the global ones:
+
+<br>
+
+  1. **Icon** and **Call it** — your own icon and name. The original model name stays visible underneath so you can tell them apart.
+  2. **Include this one** — leave a device out entirely.
+  3. **Only when it is low** — a device that stays quiet until it needs attention.
+  4. **Its own low point** — a different threshold for this device.
+
+<br>
+
+> [!TIP]  
+> Set your controllers to **Only when it is low**. They charge often and you rarely need to see them — but you very much want to know before one dies mid-session.
+
+<br>
+
+- Three buttons sit at the top of the section: **Look for devices** to rescan now, **Start the wording over** to reset the templates, and **Forget my devices** to clear the saved list and start fresh.
+
+<br>
+
+> [!NOTE]  
+> Devices are remembered by serial number, so your custom names and icons survive reconnects and reboots. Base stations are deliberately ignored. Anything that does not report a battery at all is shown as 100%.
 
 <br>
 

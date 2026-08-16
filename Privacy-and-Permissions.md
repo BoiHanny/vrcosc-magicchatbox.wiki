@@ -10,13 +10,18 @@ MagicChatbox asks for a permission the first time an integration needs one. Noth
 
 <br>
 
+> [!NOTE]  
+> Two are exceptions and stay switched on while quietly doing nothing: **AFK detection** under 💤 AFK Sensor, and **Weather** under 🌐 Internet Access. If either looks enabled but never produces anything, check its permission here.
+
+<br>
+
 ---
 
 ## `The permissions`
 
 | Permission | Used by | What it allows |
 | ------------- | ------------- | ------------- |
-| 🌐 **Internet Access** | Spotify, Twitch, TikTok Live, Heart Rate, Lyrics, Weather, IntelliChat | Making network requests to those services |
+| 🌐 **Internet Access** | Spotify, Twitch, TikTok Live, Heart Rate, Lyrics, Weather, IntelliChat, text to speech and dictation | Making network requests to those services |
 | 🖥️ **Hardware Monitor** | Component Stats | Reading CPU, GPU, RAM and VRAM sensors |
 | 📋 **Window Activity** | Window Activity | Reading the title of the window you have focused |
 | 🎵 **Media Session** | MediaLink | Reading what Windows reports as playing |

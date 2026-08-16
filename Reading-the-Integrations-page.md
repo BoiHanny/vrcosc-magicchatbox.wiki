@@ -20,15 +20,33 @@ Every integration you switch on is competing for the same **144 characters**. Th
 
 - **Lit is not the same as switched on.** A tile can be switched on and still show a dark rail, for any of these reasons:
 
-  1. It has nothing to say — Discord with a quiet voice channel, Pulsoid with no device connected, MediaLink with the music paused.
+  1. It has nothing to say — Discord with a quiet voice channel, Pulsoid with no device connected, Music Display with the music paused.
   2. Its **DESKTOP** / **VR** chips exclude the mode you are currently in.
   3. It was **trimmed** to make room inside the 144 characters.
   4. **Send to VRChat** is off, in which case nothing is reaching the chatbox at all and every rail is dark.
+  5. It **failed repeatedly and was put to sleep** — see below.
 
 <br>
 
 > [!TIP]  
-> The rail is the fastest way to answer "is this thing working?". If it is dark while the integration is on, one of the four reasons above applies — and the notices at the top of the page name the last two directly.
+> The rail is the fastest way to answer "is this thing working?". If it is dark while the integration is on, one of the five reasons above applies — and the notices at the top of the page name reasons 2 and 3 directly.
+
+<br>
+
+---
+
+## `When an integration keeps failing`
+
+- If an integration throws errors **three times in a row**, MagicChatbox stops calling it for **60 seconds**, then quietly tries once more. If that probe succeeds, it comes straight back.
+
+<br>
+
+- This is why a broken integration goes quiet rather than filling your chatbox with errors — but it also means a dark rail can mean "it is in its cooldown" rather than "it has nothing to say".
+
+<br>
+
+> [!TIP]  
+> **Switching the integration off and back on clears the cooldown immediately**, so you do not have to wait out the minute. If it keeps happening, the log folder — **Options → App options → Open log folder** — names the actual error.
 
 <br>
 
@@ -64,8 +82,34 @@ Every integration you switch on is competing for the same **144 characters**. Th
 
   1. **Switch off what you are not reading.** The fastest fix.
   2. **Use the DESKTOP / VR chips.** Hardware stats in VR, window activity on desktop — no integration has to be on in both.
-  3. **Shorten what stays.** Most integrations have wording you can trim in their Options section, and fancy text costs more than it looks: **bold, italic and monospace letters cost two characters each**.
-  4. **Reorder priorities.** *Reorder integrations* in the side panel decides who gets cut first — what sits at the bottom is dropped first.
+  3. **Shorten what stays.** Most integrations have wording you can trim in their Options section, and fancy text costs more than it looks: **bold, italic and monospace letters cost two characters each**, because they are Unicode symbols rather than ordinary letters.
+  4. **Trim the wrapping.** Your separator, prefix and suffix in **App options** are charged to every line.
+
+<br>
+
+---
+
+## `Which integration is dropped first`
+
+- The order is **fixed and built in**. From first dropped to last kept:
+
+<br>
+
+  `Time` → `Weather` → `Network stats` → `Soundpad` → `Component stats` → `VR performance` → `VR gear battery` → `TikTok` → `Twitch` → `Discord` → `Heart rate` → `VRChat radar` → `Window activity` → `Spotify` → `Lyrics` → `Music Display` → `Personal status`
+
+<br>
+
+- So your **Personal status** is the last thing standing, and **Time** is the first to go. The reasoning is that what you chose to say yourself outranks a clock anyone can read.
+
+<br>
+
+> [!IMPORTANT]  
+> **Reorder integrations does not change this.** It sets the order pieces appear *in the line*, left to right, and gives the earlier ones a larger share of the remaining room to size themselves against. It has no effect on who gets cut.
+
+<br>
+
+> [!NOTE]  
+> If only one integration is left and it still does not fit, it is shortened with an ellipsis rather than dropped — so you are never left with an empty chatbox.
 
 <br>
 

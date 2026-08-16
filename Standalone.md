@@ -168,7 +168,7 @@ This means we have to replace the local target IP with the IPv4 address of your 
    - **Options**
    - **App-Options**
 
-3. Find the field called **Local IP address**.
+3. Find the field called **Address**.
 
 <br>
 
@@ -241,7 +241,7 @@ If MagicChatbox does not show anything in-game, check the following points:
 ### Check MagicChatbox
 
 - Make sure MagicChatbox is running on your Windows device.
-- Make sure you changed the **Local IP address** field to your headset’s IPv4 address.
+- Make sure you changed the **Address** field to your headset’s IPv4 address.
 - Make sure at least one module is enabled.
 - Try restarting MagicChatbox after changing the IP address.
 

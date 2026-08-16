@@ -9,13 +9,37 @@
 
 ## `What do I need?`
 
-  1. An **OpenAI API key**, entered in Options.
-  2. The 🌐 **Internet Access** permission.
+  1. An **OpenAI account** with billing set up.
+  2. Both your **Organization ID** (`org-…`) and an **API key** (`sk-…`).
+  3. The 🌐 **Internet Access** permission.
 
 <br>
 
 > [!IMPORTANT]  
-> IntelliChat uses your own OpenAI account and your own key. Usage is billed to you by OpenAI, not by MagicChatbox. The app tracks token usage so you can see what you are spending.
+> IntelliChat uses your own OpenAI account and your own key. **Usage is billed to you by OpenAI, not by MagicChatbox.** The app shows tokens used per request and a running daily total next to each response, so you can see what you are spending as you spend it.
+
+<br>
+
+---
+
+## `Connecting`
+
+- Click **Connect with OpenAI** in **Options → OpenAI**. The dialog walks you through both values, in this order:
+
+<br>
+
+  1. **Organization ID** — from [platform.openai.com/account/organization](https://platform.openai.com/account/organization). It starts with `org-`.
+  2. **API key** — from [platform.openai.com/api-keys](https://platform.openai.com/api-keys). It starts with `sk-`.
+
+<br>
+
+> [!NOTE]  
+> Both are required, and the dialog will not let you continue until each one has the right prefix. If you have only copied the API key, go back for the organization ID.
+
+<br>
+
+> [!CAUTION]  
+> An API key is a billable credential. MagicChatbox stores it encrypted for your Windows account, but treat it like a password — never paste it into a screenshot or a support ticket.
 
 <br>
 
@@ -41,20 +65,15 @@
 
 ---
 
-## `Language`
+## `Rewriting and translating`
 
-  1. **Auto language selection** — detect the language you are writing in. On by default.
-  2. **Translate language** — the target language for translation.
-  3. **Supported languages** — the list you can pick from.
+  1. **Style** — the tone applied when you rewrite a message.
+  2. **Translate into** — the target language for translation.
 
 <br>
 
----
-
-## `Writing style`
-
-  1. **Selected writing style** — apply a tone to rewrites.
-  2. **Supported writing styles** — the available set.
+> [!NOTE]  
+> There is no language to set for the *source* text — the model works out what you wrote in on its own.
 
 <br>
 
@@ -62,9 +81,7 @@
 
 ## `Moderation`
 
-  1. **Perform moderation** — check text against OpenAI's moderation endpoint before it is sent. **On by default.**
-  2. **Moderation model** — the moderation model used.
-  3. **Moderation timeout** — how long to wait, in seconds. Default **7**.
+- **Check messages with OpenAI's free content filter before they are used** — on by default, and free.
 
 <br>
 
@@ -75,20 +92,33 @@
 
 ---
 
-## `Timeouts and models`
+## `Which model does what`
 
-  1. **IntelliChat timeout** — how long to wait for a response, in seconds. Default **10**.
-  2. **Per-tool models** — every tool has its own model setting, defaulting to a small fast model.
-  3. **Token usage** — tracked so you can see your consumption.
+- Every tool picks its own model, so you can spend more on the ones that matter and less on the rest. Four are set here:
+
+<br>
+
+  1. **Suggest something to say**.
+  2. **Make it fit the chatbox**.
+  3. **Fix spelling and grammar**.
+  4. **Finish my sentence**.
+
+<br>
+
+- The picker offers the current OpenAI chat models — the GPT‑5 family including the mini and nano variants, the GPT‑4.1 and GPT‑4o families, and the o1 and o3 reasoning models.
+
+<br>
+
+> [!TIP]  
+> The small, fast models are more than good enough for spelling and shortening, and cost a fraction of the large ones. Save the expensive models for **Suggest something to say**, where the quality actually shows.
 
 <br>
 
 ---
 
-## `UI`
+## `The buttons in the chat box`
 
-  1. **UI label** — show a custom label on the IntelliChat controls.
-  2. **Hide OpenAI tools** — remove the buttons entirely, in [Chatbox & Chatting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Chatbox-and-Chatting).
+- **Hide the AI buttons above the chat box** removes them entirely. It lives at the bottom of the **OpenAI** options section — not on the Chatting page, where you might reasonably look for it.
 
 <br>
 

@@ -36,8 +36,7 @@ The **Time** integration prints your current time in the chatbox. It sounds triv
 
 ## `Daylight saving`
 
-  1. **Use daylight saving time** — apply DST to the displayed time.
-  2. **Auto-set daylight** — work out whether DST currently applies rather than making you toggle it twice a year. On by default.
+  1. **Follow daylight saving time** — on by default. MagicChatbox works out whether DST currently applies, so there is nothing to toggle twice a year.
 
 <br>
 
