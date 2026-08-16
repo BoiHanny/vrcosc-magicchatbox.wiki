@@ -178,6 +178,20 @@
 
 ---
 
+## `The Status page`
+
+- Writing and organising your statuses happens on the **Status** tab, separately from the settings above.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/status-page.png" alt="The Status page" width="900" />
+
+<sub>The Status page, where your messages are written and kept.</sub>
+
+<br>
+
+---
+
 ## `Status management`
 
 <img alt="Status management" src="https://github.com/user-attachments/assets/23a851cd-d78e-433b-a129-066dccf7a499" />

@@ -9,16 +9,6 @@
 
 <sub>The VR performance section in Options.</sub>
 
-<details>
-<summary><b>See the rest of this section</b></summary>
-<br>
-
-<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-vr-performance-2.png" alt="The VR performance section in Options (continued)" width="900" />
-
-<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-vr-performance-3.png" alt="The VR performance section in Options (continued)" width="900" />
-
-</details>
-
 <br>
 
 ---
@@ -66,18 +56,23 @@
   5. **Motion smoothing** — whether motion smoothing is engaging.
   6. **Time the game takes to draw a frame** — VRChat's own GPU time.
   7. **Time SteamVR takes on top** — the compositor's share.
-  8. **Time to spare each frame %** — see the warning below.
+  8. **How full each frame is %** — the share of the frame budget already spent.
   9. **Time your PC takes to prepare a frame** — the CPU-side frame time.
 
 <br>
 
-> [!CAUTION]  
-> **"Time to spare each frame %" is named backwards.** It reports the percentage of your frame budget that has been **used**, not what is left. **Higher is worse** — around 65% is a healthy session and around 97% means you are on the edge of dropping frames. Read it as "how full the frame is".
+> [!IMPORTANT]  
+> **"How full each frame is" counts up, not down.** A higher number means *less* room left — around **65%** is a comfortable session, and anything near **100%** is on the edge of dropping frames.
 
 <br>
 
 > [!NOTE]  
-> That number is still the most predictive one here. Frame rate tells you what already went wrong; this tells you how close you are to it going wrong.
+> It is still the most predictive number here. Frame rate tells you what already went wrong; this tells you how close you are to it going wrong.
+
+<br>
+
+> [!TIP]  
+> On the Integrations tile the same toggle is labelled **Budget**, and in the chatbox it prints as `65% budget`.
 
 <br>
 

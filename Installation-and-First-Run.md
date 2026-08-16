@@ -112,6 +112,25 @@ This page takes you from nothing to text above your head. It should take about f
 
 ---
 
+## `Finding the settings`
+
+- Every integration's settings live under the **Options** tab, grouped by what they do. Each row opens where it sits, so you never lose your place.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/options-overview.png" alt="The Options tab" width="900" />
+
+<sub>The Options tab, with every section collapsed.</sub>
+
+<br>
+
+> [!TIP]  
+> You rarely need to hunt through this list. On any tile in the **Integrations** tab, **CUSTOMIZE ›** jumps straight to that integration's section.
+
+<br>
+
+---
+
 ## `Permissions`
 
 - Most integrations need one specific permission before they can read anything, and MagicChatbox asks the first time you switch one on.

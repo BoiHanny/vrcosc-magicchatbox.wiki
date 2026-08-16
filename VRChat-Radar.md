@@ -163,13 +163,17 @@
 
 ## `Going easy on your PC`
 
-  1. **How much of the old log to read at startup (MB)** — between 1 and 200. Default **10**. This is what decides how much history the radar knows about when you launch it mid-session.
-  2. **How many log lines to keep in memory** — between 500 and 100,000. Default **50,000**.
+- **How much of the old log to read at startup (MB)** — between 1 and 200. Default **10**. This decides how much history the radar knows about when you launch it part-way through a session.
+
+<br>
+
+> [!TIP]  
+> Raise it if you start MagicChatbox after VRChat and want the worlds and people from earlier in the evening counted. Lower it if startup feels slow.
 
 <br>
 
 > [!NOTE]  
-> The second setting currently has no effect — the radar reads the log as a stream rather than holding lines in memory, so there is no buffer for it to size. Changing it is harmless, but it will not alter anything. **How much of the old log to read at startup** is the one that matters.
+> There used to be a second setting here, *How many log lines to keep in memory*. It never did anything — the radar reads the log as a stream and keeps no line buffer — so it has been removed.
 
 <br>
 
