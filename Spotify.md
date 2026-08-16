@@ -10,6 +10,22 @@ The **Spotify** integration connects to your Spotify account directly, so it kno
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-spotify.png" alt="The Spotify section in Options" width="900" />
+
+<sub>The Spotify section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-spotify-2.png" alt="The Spotify section in Options (continued)" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-spotify-3.png" alt="The Spotify section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

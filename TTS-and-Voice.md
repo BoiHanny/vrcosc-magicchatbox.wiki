@@ -5,6 +5,12 @@ MagicChatbox can read your messages aloud through **text to speech**, and can tu
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-tts.png" alt="The Text to speech section in Options" width="900" />
+
+<sub>The Text to speech section in Options.</sub>
+
+<br>
+
 ---
 
 ## `Text to speech`

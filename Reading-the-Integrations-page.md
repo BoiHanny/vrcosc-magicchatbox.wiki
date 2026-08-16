@@ -5,6 +5,12 @@ Every integration you switch on is competing for the same **144 characters**. Th
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/integrations-page.png" alt="The Integrations tab" width="900" />
+
+<sub>The Integrations tab.</sub>
+
+<br>
+
 ---
 
 ## `The line on the left of a tile`

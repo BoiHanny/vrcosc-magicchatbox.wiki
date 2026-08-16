@@ -15,6 +15,12 @@ MagicChatbox asks for a permission the first time an integration needs one. Noth
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-privacy.png" alt="The Privacy & permissions section" width="900" />
+
+<sub>The Privacy & permissions section.</sub>
+
+<br>
+
 ---
 
 ## `The permissions`

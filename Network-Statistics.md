@@ -5,6 +5,12 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-network-stats.png" alt="The Network statistics section in Options" width="900" />
+
+<sub>The Network statistics section in Options.</sub>
+
+<br>
+
 ---
 
 ## `What do I need?`

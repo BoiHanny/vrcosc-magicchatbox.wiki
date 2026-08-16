@@ -5,6 +5,20 @@ This page takes you from nothing to text above your head. It should take about f
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/first-run-permissions.png" alt="The permission prompt on first launch" width="900" />
+
+<sub>The permission prompt on first launch.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/integrations-page.png" alt="The permission prompt on first launch (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What you need`

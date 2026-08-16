@@ -5,6 +5,22 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-vr-performance.png" alt="The VR performance section in Options" width="900" />
+
+<sub>The VR performance section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-vr-performance-2.png" alt="The VR performance section in Options (continued)" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-vr-performance-3.png" alt="The VR performance section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

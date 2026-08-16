@@ -5,6 +5,20 @@ The **Weather** integration adds current conditions to your chatbox — temperat
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-weather.png" alt="The Weather section in Options" width="900" />
+
+<sub>The Weather section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-weather-2.png" alt="The Weather section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

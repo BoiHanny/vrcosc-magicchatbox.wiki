@@ -5,6 +5,20 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-app-options.png" alt="The App options section" width="900" />
+
+<sub>The App options section.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-app-options-2.png" alt="The App options section (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `Window and tray`

@@ -3,6 +3,12 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/integrations-page.png" alt="The Integrations tab, where most problems show themselves" width="900" />
+
+<sub>The Integrations tab, where most problems show themselves.</sub>
+
+<br>
+
 ---
 
 ## `Nothing appears in VRChat at all`

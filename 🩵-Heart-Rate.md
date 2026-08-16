@@ -7,6 +7,20 @@ The **Pulsoid Heart Rate** feature in MagicChatbox shows your heart rate in real
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-pulsoid.png" alt="The Pulsoid heart rate section in Options" width="900" />
+
+<sub>The Pulsoid heart rate section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-pulsoid-2.png" alt="The Pulsoid heart rate section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

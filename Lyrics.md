@@ -10,6 +10,20 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-lyrics.png" alt="The Lyrics section in Options" width="900" />
+
+<sub>The Lyrics section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-lyrics-2.png" alt="The Lyrics section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `Which players to follow`

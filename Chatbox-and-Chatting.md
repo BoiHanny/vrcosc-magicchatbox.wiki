@@ -5,6 +5,22 @@ Separate from the integrations, MagicChatbox has its own **chat** — you type, 
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/chatting-page.png" alt="The Chatting page" width="900" />
+
+<sub>The Chatting page.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-chatting.png" alt="The Chatting page (continued)" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-chatting-2.png" alt="The Chatting page (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `Sending behaviour`

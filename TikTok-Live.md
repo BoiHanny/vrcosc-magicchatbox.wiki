@@ -5,6 +5,20 @@ The **TikTok Live** integration has two halves. The **profile** half shows your 
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-tiktok.png" alt="The TikTok section in Options" width="900" />
+
+<sub>The TikTok section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-tiktok-2.png" alt="The TikTok section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

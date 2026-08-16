@@ -5,6 +5,22 @@
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-component-stats.png" alt="The Component stats section in Options" width="900" />
+
+<sub>The Component stats section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-component-stats-2.png" alt="The Component stats section in Options (continued)" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-component-stats-3.png" alt="The Component stats section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`
@@ -26,53 +42,47 @@
 
 ---
 
-## `CPU`
+## `The four components`
 
-  1. **Display model name instead of 'CPU'** — show the real processor name rather than the generic label.
-  2. **Set custom CPU model name** — override it with anything you like, useful when the real name is long.
-  3. **Round off CPU usage percentage** — drop the decimals.
+- The section has one card per component — **Processor**, **Graphics card**, **Graphics memory** and **Memory** — and each card names the hardware it found, so you always know which chip you are configuring.
+
+<br>
+
+- All four share the same three wording controls:
+
+  1. **Small raised label** — `ᶜᵖᵘ` instead of `CPU:`.
+  2. **Round to whole numbers** — `23﹪` instead of `23.4﹪`.
+  3. **Use the chip's own name instead of 'CPU'**, and **…or a shorter name you choose** with a **Call it** box for when the real name is too long.
+
+<br>
+
+- **Memory** adds **Show how much there is in total** and **Show which generation it is** — `⁽ᴰᴰᴿ⁵⁾`. **Graphics memory** also has **Show how much there is in total**.
 
 <br>
 
 ---
 
-## `GPU`
-
-  1. **Auto-select GPU** — pick the GPU automatically. On by default.
-  2. **Selected GPU** — choose it yourself when auto-selection picks the wrong one.
-  3. **Display model name instead of 'GPU'** and **Set custom GPU model name** — as with the CPU.
-  4. **Round off GPU usage percentage**.
-  5. **Show GPU wattage** — power draw.
-  6. **Show GPU temperature** and **Show GPU hotspot temperature**.
-
-<br>
-
-> [!TIP]  
-> On a laptop or handheld with both an integrated and a discrete GPU, auto-selection can land on the wrong one — you get the iGPU's idle numbers while your real GPU does the work. If your readings look implausibly low, turn auto-select off and pick the card yourself.
-
-<br>
-
----
-
-## `Extra GPU sensors`
+## `Extra graphics card sensors`
 
 - These are off by default because each one costs characters. Turn on only what you want.
 
-  1. **Fan speed (%)**.
-  2. **Core clock (MHz)** — appends the core frequency, for example `core clk 2100MHz`.
-  3. **Memory clock (MHz)** — appends the VRAM frequency, for example `mem clk 9500MHz`.
-  4. **Memory temperature** — VRAM die temperature. Only available on GDDR6X and some newer cards.
-  5. **Memory controller load (%)** — how busy the memory controller is.
-  6. **Vendor GPU sensors** — use the vendor's own sensor interface for readings the generic path cannot reach. On by default.
+  1. **Show how hot the card is**.
+  2. **Show the hottest spot on the chip** — the hotspot reading.
+  3. **Show how much power the card is drawing**.
+  4. **Show how hard the fan is working**.
+  5. **Show the chip's clock speed** and **Show the memory clock speed**.
+  6. **Show how hot the card's memory is** — only reported by GDDR6X and some newer cards.
+  7. **Show how busy the card's memory is**.
+  8. **Read the card's own sensors** — uses the vendor's sensor interface for readings the generic path cannot reach.
 
 <br>
 
 ---
 
-## `3D hooks`
+## `Measuring 3D load only`
 
-  1. **Utilization is based on 3D usage** — report the 3D engine's load rather than overall GPU usage.
-  2. **VRAM usage is based on 3D usage** — the same idea for memory.
+  1. **Measure the load from 3D rendering only** — on the graphics card card.
+  2. **Measure from 3D rendering only** — the same idea on graphics memory.
 
 <br>
 
@@ -123,10 +133,6 @@
 
 > [!TIP]  
 > On a laptop with both an integrated and a discrete GPU, automatic selection prefers the discrete card. If you are seeing the wrong one — idle temperatures when you know the game is working hard — switch automatic off and pick the right card here.
-
-<br>
-
-- Each component card (**Processor**, **Graphics card**, **Graphics memory**, **Memory**) also has its own **Small raised label**, **Round to whole numbers**, and options to use the chip's real name or a shorter one you choose.
 
 <br>
 

@@ -5,6 +5,22 @@ The **Twitch** integration displays whether you are live, what you are playing, 
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-twitch.png" alt="The Twitch section in Options" width="900" />
+
+<sub>The Twitch section in Options.</sub>
+
+<details>
+<summary><b>See the rest of this section</b></summary>
+<br>
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-twitch-2.png" alt="The Twitch section in Options (continued)" width="900" />
+
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-twitch-3.png" alt="The Twitch section in Options (continued)" width="900" />
+
+</details>
+
+<br>
+
 ---
 
 ## `What do I need?`

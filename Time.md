@@ -5,6 +5,12 @@ The **Time** integration prints your current time in the chatbox. It sounds triv
 
 <br>
 
+<img src="https://raw.githubusercontent.com/wiki/BoiHanny/vrcosc-magicchatbox/images/sec-time.png" alt="The Time section in Options" width="900" />
+
+<sub>The Time section in Options.</sub>
+
+<br>
+
 ---
 
 ## `What do I need?`
