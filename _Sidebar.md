@@ -22,6 +22,7 @@
 - [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify)
 - [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics)
 - [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad)
+- [Voicemod](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Voicemod)
 
 ---
 

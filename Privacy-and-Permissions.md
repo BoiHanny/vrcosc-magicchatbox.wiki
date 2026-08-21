@@ -35,6 +35,7 @@ MagicChatbox asks for a permission the first time an integration needs one. Noth
 | 🎮 **VR Tracker Battery** | Tracker Battery | Reading battery levels from VR devices |
 | 📶 **Network Statistics** | Network Statistics | Reading network adapter throughput counters |
 | 🔊 **Soundpad Bridge** | Soundpad | Talking to Soundpad's remote control pipe |
+| 🎙️ **Voicemod Control** | Voicemod | Talking to Voicemod's local Control API |
 | 📡 **VRChat Log Reader** | VRChat Radar | Reading VRChat's local log files |
 | 🎯 **VR Performance** | VR Performance | Reading SteamVR compositor statistics |
 

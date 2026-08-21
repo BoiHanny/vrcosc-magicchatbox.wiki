@@ -36,6 +36,7 @@ Here you’ll find comprehensive guides and resources to help you get the most o
 | [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Spotify-only detail and templates. Needs setup.` |
 | [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
 | [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
+| [Voicemod](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Voicemod) | `Soundboard and voice changer controls.` |
 
 ### 🙋 You
 
