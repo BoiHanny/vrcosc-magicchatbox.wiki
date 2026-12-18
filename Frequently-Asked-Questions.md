@@ -89,18 +89,18 @@
 
 - No. MagicChatbox is not a RAT, Trojan or spyware. Some antivirus tools and Windows SmartScreen show a warning, and this is a false positive.
 
-  1. The source code is published on GitHub for anyone to read.
-  2. Windows warns because the app is not signed with a Microsoft certificate — this happens to every unsigned application.
-  3. Each release includes a VirusTotal link so you can check the exact file you downloaded.
+  1. Every release EXE carries a **MagicChatbox** digital signature. Right-click the EXE, open **Properties → Digital Signatures**, and check that it is valid.
+  2. Each release page lists the SHA-256 checksum (and an `.exe.sha256` asset), so you can confirm the file you downloaded is the one we published.
+  3. A new release can still trigger SmartScreen until Windows has seen enough downloads of it.
 
 <br>
 
-- To get past SmartScreen, click **More info** and then **Run anyway**.
+- Only use **More info → Run anyway** after the signature is valid and the checksum matches.
 
 <br>
 
 > [!NOTE]  
-> "Source available" is not quite the same as "open source" — MagicChatbox ships under a custom [source-available proprietary licence](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). You can read every line; you cannot redistribute it freely.
+> MagicChatbox 1.1 is **closed-source** software, distributed as a built program under the [Software License Agreement](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). Only the old 0.9.x archive is source-available, under its original licence.
 
 <br>
 

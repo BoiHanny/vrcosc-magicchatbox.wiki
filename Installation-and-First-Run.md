@@ -53,7 +53,7 @@ This page takes you from nothing to text above your head. It should take about f
 <br>
 
 > [!IMPORTANT]  
-> **Windows SmartScreen may warn you.** MagicChatbox is not signed with a Microsoft certificate, and unsigned apps always get this warning. Click **More info → Run anyway**. Every release also carries a VirusTotal link on the Releases page if you would like to check for yourself.
+> **Windows SmartScreen may warn you** about a new release until Windows has seen enough downloads of it. First right-click the EXE, open **Properties → Digital Signatures**, and check for a valid **MagicChatbox** signature; then compare the SHA-256 checksum with the release page. Only then click **More info → Run anyway**.
 
 <br>
 
