@@ -37,7 +37,7 @@ Most permissions read local sensors, local files or programs on your PC, and wha
 
 | What | When | Where it goes |
 |---|---|---|
-| **Account check** | After you accept the Terms and while VRChat is running. Part of the Terms, not a permission, so it runs whatever you allow | The ID of the VRChat account you are using goes to the MagicChatbox Monitoring and Ban API to check whether the account is banned. No display name, no log text, no settings |
+| **Account check** | After you accept the Terms and while VRChat is running. Part of the Terms, not a permission, so it runs whatever you allow | The ID of the VRChat account you are using goes to MagicChatbox's account service to check whether the account is banned. No display name, no log text, no settings |
 | **Update check** | When MagicChatbox starts, about every six hours while it runs and when you press **Check for updates**, while the start-up check is on (it is by default). Part of the Terms, works with Internet Access off | GitHub's list of this project's releases. No account or personal data, and not the version you run. GitHub sees your IP address, as any website does |
 | **Update download** | When you update. Installing and restarting always needs your action | This project's own GitHub releases. The file is checked against its published checksum and signature before it is installed |
 | **Lyrics lookup** | While lyrics follow Spotify or Media link and **Internet Access** is allowed | LRCLIB (lrclib.net) receives the track title and artist, and the album and length when known. It also sees your IP address. Without Internet Access only your own .lrc files are used |
