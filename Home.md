@@ -1,103 +1,88 @@
-***
+# MagicChatbox wiki
 
-<img width="1750" height="140" alt="image" src="https://github.com/user-attachments/assets/50b9c3b3-d792-43ea-abc2-f9bb34f1d668" />
+Guides for **MagicChatbox 1.1**, the new Windows app. MagicChatbox writes your VRChat chatbox for you and drives your avatar over OSC: your song, the time, a status, your heart rate, your stream, and reactions when things happen.
 
-***
+> [!TIP]
+> New here? Start with [Getting started](Getting-Started-Guide). It takes about five minutes.
 
-**Welcome to the MagicChatbox Library!** 
+![The Live panel in MagicChatbox](images/app/live-panel.webp)
 
-Here you’ll find comprehensive guides and resources to help you get the most out of MagicChatbox. Whether you’re setting up for the first time or looking to explore advanced features, our documentation has you covered.
+## Getting started
 
-### 🚀 Getting started
+| Guide | What it covers |
+| --- | --- |
+| [Getting Started](Getting-Started-Guide) | Download MagicChatbox, open it for the first time, turn on OSC in VRChat and see your first line in the chatbox. |
+| [Updates and Settings](Updates-and-Settings-Guide) | Keep MagicChatbox up to date, and find the settings for language, the tray, shortcuts, notifications,… |
+| [Troubleshooting](Troubleshooting-Guide) | Nothing showing, or something not working? Work down this page in order. Most problems are solved in the… |
+| [FAQ](FAQ-Guide) | Quick answers to the questions people ask most about MagicChatbox. |
 
-**New here? Start with [Installation & first run](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Installation-and-First-Run).** It takes about five minutes.
+## Your chatbox
 
-| Guide | Description |
-| ------------- | ------------- |
-| [Installation & first run](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Installation-and-First-Run) | `Download, install, enable OSC, and see your first line.` |
-| [Reading the Integrations page](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Reading-the-Integrations-page) | `Which integrations are reaching the chatbox, and why others are not.` |
-| [Troubleshooting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Troubleshooting) | `Nothing showing? Work down this page in order.` |
-| [FAQ](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Frequently-Asked-Questions) | `Frequently asked questions from users.` |
-| [App options](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/App-Options) | `Where the text is sent, tray behaviour, and every line's wrapping.` |
-| [Privacy & Permissions](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Privacy-and-Permissions) | `What each permission unlocks, and why.` |
-| [Standalone](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Standalone) | `Setting up MagicChatbox for standalone VR.` |
-| [Punishment](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Punishment) | `Understanding MagicChatbox ban procedures.` |
+| Guide | What it covers |
+| --- | --- |
+| [Chatbox](Chatbox-Guide) | How MagicChatbox builds the text above your head, and how you send your own messages. |
+| [Status and Away](Status-and-Away-Guide) | Show a line about yourself in the chatbox, rotate through a few, and switch to an away message when you stop… |
+| [Themes and Looks](Themes-and-Looks-Guide) | Dress up your chatbox with a frame, decorations and effects, without changing what it shows. |
+| [Counters](Counters-Guide) | Keep a running total of things, like boops, songs or jumps, and show it where you like. |
+| [Scoreboard](Scoreboard-Guide) | Show your counter totals, like jumps or boops, in the chatbox above your head. |
 
-<br>
+## Heart rate
 
-> [!TIP]  
-> **Most integrations need no account at all** — music, time, weather, hardware stats, window activity and VRChat radar all just work. Only Spotify, Twitch, Discord voice, Pulsoid and IntelliChat need setting up, and each of their pages walks you through it.
+| Guide | What it covers |
+| --- | --- |
+| [Heart Rate](Heart-Rate-Guide) | Show your heart rate in the chatbox and on your avatar, with zones, calories, figures and a tracker battery… |
 
-### 🎵 Music
+## Automation and your avatar
 
-| Integration | Description |
-| ------------- | ------------- |
-| [🎼 Music Display](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%8E%BC-Music-Display) | `Show any music playing on your PC. No account needed.` |
-| [Spotify](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Spotify) | `Spotify-only detail and templates. Needs setup.` |
-| [Lyrics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Lyrics) | `Synced lyrics for Spotify and MediaLink.` |
-| [Soundpad](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Soundpad) | `Show the sound you are playing.` |
-| [Voicemod](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Voicemod) | `Soundboard and voice changer controls.` |
+| Guide | What it covers |
+| --- | --- |
+| [Reactions](Reactions-Guide) | Reactions let MagicChatbox do something for you whenever something else happens: a boop, a song change, a… |
+| [Live Links](Live-Links-Guide) | A live link keeps one value following another, such as an avatar light that glows as your voice gets louder. |
+| [Avatar Link](Avatar-Link-Guide) | Avatar Link is how MagicChatbox reads your VRChat avatar and, if you allow it, changes things on it. |
 
-### 🙋 You
+## Music
 
-| Integration | Description |
-| ------------- | ------------- |
-| [📐 Personal Status](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%93%90-Personal-Status-Feature) | `Custom status messages and AFK detection.` |
-| [🪟 Window Activity](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%AA%9F-Window-Activity) | `Show VR/desktop mode and focused app.` |
-| [🩵 Heart Rate](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/%F0%9F%A9%B5-Heart-Rate) | `Pulsoid heart rate and OSC integration.` |
-| [Time](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Time) | `Show your local time and time zone.` |
-| [Weather](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Weather) | `Current conditions next to your time.` |
+| Guide | What it covers |
+| --- | --- |
+| [Music and Media](Music-and-Media-Guide) | Show the song playing on your PC in your chatbox. Media link reads whatever Windows says is playing, so it… |
+| [Spotify](Spotify-Guide) | Connect your own Spotify account to show what you are playing, with extras Windows does not know: liked… |
+| [Lyrics](Lyrics-Guide) | Show the line being sung, in time with the song, in your chatbox. |
+| [Soundpad](Soundpad-Guide) | Show the sound you are playing in Soundpad in your chatbox, and control Soundpad from MagicChatbox. |
+| [Voicemod](Voicemod-Guide) | Pick Voicemod voices, play soundboard clips and bleep your mic from MagicChatbox, and show the clip or voice… |
 
-### 🖥️ Hardware & VR
+## Info and VR
 
-| Integration | Description |
-| ------------- | ------------- |
-| [Component Stats](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Component-Stats) | `CPU, GPU, RAM and VRAM readings.` |
-| [Network Statistics](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Network-Statistics) | `Live connection speed and totals.` |
-| [VR Performance](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VR-Performance) | `Frames, reprojection and headroom.` |
-| [Tracker Battery](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Tracker-Battery) | `Battery levels for VR hardware.` |
-| [VRChat Radar](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/VRChat-Radar) | `World, join, leave and photo events.` |
+| Guide | What it covers |
+| --- | --- |
+| [Integrations](Integrations-Guide) | Every integration in MagicChatbox 1.1 in one place: what it does, and where to read more. |
+| [Time and Weather](Time-and-Weather-Guide) | Put your clock and the local forecast into your chatbox, so nobody has to ask what time it is for you or what… |
+| [PC Stats and Network Speed](PC-Stats-Guide) | Show how hard your computer is working, and how busy your internet connection is, right in your chatbox. |
+| [VR Performance and VR Gear Battery](VR-Guide) | Show how smoothly your headset is running and how much charge your controllers and trackers have left, in… |
+| [Window Activity](Window-Activity-Guide) | Let your chatbox say which app you are using, without giving away what is inside it. |
+| [VRChat Radar](VRChat-Radar-Guide) | Show your world, who arrives and leaves, and your photos in the chatbox, by reading VRChat's own log. |
+| [osu!](Osu-Guide) | Show your current map and live score in the chatbox while you play osu!. |
 
-### 💬 Social, chat & voice
+## Social and streaming
 
-| Integration | Description |
-| ------------- | ------------- |
-| [Discord](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Discord) | `Voice channel state and Rich Presence.` |
-| [Twitch](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Twitch) | `Stream status, viewers and shoutouts.` |
-| [TikTok Live](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TikTok-Live) | `Profile stats and live stream events.` |
-| [Chatbox & Chatting](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Chatbox-and-Chatting) | `Typing messages into VRChat.` |
-| [TTS & Voice](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/TTS-and-Voice) | `Speak messages aloud and dictate them.` |
-| [IntelliChat](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/IntelliChat) | `AI spelling, shortening and translation.` |
+| Guide | What it covers |
+| --- | --- |
+| [Discord](Discord-Guide) | Show who is in your Discord voice call in your VRChat chatbox, and show your VRChat world on your Discord profile. |
+| [Twitch](Twitch-Guide) | Show your stream status in the chatbox, and post announcements and shoutouts to your Twitch chat from inside… |
+| [TikTok Live](TikTok-Live-Guide) | Show your TikTok follower count, and optionally your live room's viewers, likes, comments and gifts, in the… |
+| [OBS](OBS-Guide) | Show your OBS recording or streaming status in the chatbox, and let reactions control OBS. |
 
-### 🔊 Audio setup
+## Voice and AI
 
-| Guide | Description |
-| ------------- | ------------- |
-| [VB-Audio Cable (simple)](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Play-TTS-Output-of-MagicChatbox-to-Main-Audio-Device-and-Microphone-in-VRChat-Using-VB-Audio-Cable-(Simple-Setup)) | `Quickest way to route TTS into VRChat.` |
-| [VoiceMeeter Potato](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Advanced-Setup-with-VoiceMeeter-Potato-in-VRChat) | `Full control over audio routing.` |
-| [Audio Wizardry Guide](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/The-Audio-Wizardry-Guide) | `The deep dive on audio routing.` |
+| Guide | What it covers |
+| --- | --- |
+| [Voice and AI](Voice-and-AI-Guide) | Talk into your microphone and see your words in the VRChat chatbox, hear MagicChatbox speak for you, show… |
 
-### 🎁 Perks
+## Classic app (0.9.x)
 
-| Page | Description |
-| ------------- | ------------- |
-| [Pulsoid 15% Discount](https://github.com/BoiHanny/vrcosc-magicchatbox/wiki/Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) | `15% off Pulsoid's BRO Plan.` |
+Still on the Classic app? Its guides are all still here: [Classic app guides](Classic-Home).
 
+## Help
 
-***
-
-<img width="1750" height="140" alt="image" src="https://github.com/user-attachments/assets/f84f3bc8-e8a8-4a60-a302-7b3a7e993fdd" />
-
-***
-
-> [!WARNING]
-> Please be aware that forked versions of MagicChatbox are not supervised or endorsed by MagicChatbox. These forks are custom creations by external users, and as such, we cannot guarantee their functionality or security.
-> 
-> We advise caution when using these forked versions. Always ensure that you understand the source and trust the creator before using any forked software.
-> 
-> **Nevertheless, here are some interesting forks that you might find useful:**
-
-| Last Checked | Fork-Name | Author | Link |
-|----------|----------|----------|----------|
-| *04.12.2025*  | 📄 `RustyChatbox`     | Voiasis     |**[Open](https://github.com/Voiasis/RustyChatBox)**     |
-| *29.08.2024*  | 📄 `mcb-unrated`     | vrchatp     | **[Open](https://github.com/vrchatp/mcb-unrated)**     |
+- [Download MagicChatbox](https://github.com/BoiHanny/vrcosc-magicchatbox/releases)
+- [Discord server](https://discord.gg/ZaSFwBfhvG)
+- [Unlock a 15% discount on Pulsoid](Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan)

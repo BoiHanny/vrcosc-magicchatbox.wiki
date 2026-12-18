@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **Time**
 ## Show your local time, so nobody has to ask what hour it is where you are.
 

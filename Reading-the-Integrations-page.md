@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **Reading the Integrations page**
 ## Which of your integrations are actually reaching the chatbox, and why the others are not.
 

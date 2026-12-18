@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **VRChat Radar**
 ## Announce world changes, joins, leaves and screenshots as they happen.
 

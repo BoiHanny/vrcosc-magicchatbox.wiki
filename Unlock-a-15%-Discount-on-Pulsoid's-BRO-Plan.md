@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 #  **Exciting News!** As part of our partnership with Pulsoid
 ## MagicChatbox users get a **permanent 15% discount** on the BRO Plan, which unlocks premium features and seamless integration with VRChat and MagicChatbox.
 

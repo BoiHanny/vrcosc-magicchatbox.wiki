@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **Heart Rate** — Pulsoid & OSC Integration
 ## Display your heart rate live in VRChat, and let your avatar react to it in real time.
 

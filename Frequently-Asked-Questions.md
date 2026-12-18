@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 <img width="1746" height="140" alt="Bildschirmfoto 2026-06-09 um 09 39 04" src="https://github.com/user-attachments/assets/9e7ecc45-820c-4a76-bb6c-3515cc1bdb09" />
 
 ---

@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **TTS & Voice**
 ## Speak your messages out loud, and dictate them with your voice.
 

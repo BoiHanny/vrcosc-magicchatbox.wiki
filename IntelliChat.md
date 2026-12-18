@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **IntelliChat**
 ## AI help for what you are about to say — spelling, shortening, translation.
 

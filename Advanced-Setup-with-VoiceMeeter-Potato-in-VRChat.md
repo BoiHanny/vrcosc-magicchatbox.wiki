@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **VoiceMeeter Potato (advanced setup)**
 ## Use text to speech *and* your real microphone at the same time.
 

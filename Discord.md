@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+
 # **Discord**
 ## Show your voice channel, who is talking, and set your Discord status from VRChat.
 
