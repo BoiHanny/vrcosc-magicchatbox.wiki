@@ -1,75 +1,131 @@
-# OBS Guide
+# OBS
 
-Show your OBS recording or streaming status in the chatbox, and let reactions control OBS.
+> **In short:** Shows your OBS streaming or recording status (live, REC, scene, timer) in the VRChat chatbox, and lets reactions control OBS (switch scenes, mute a mic, start recording). It talks to OBS Studio's built-in WebSocket server.
+
+| You need | Time | Account |
+|---|---|---|
+| OBS Studio with its WebSocket server on | 5 minutes | None ([see Accounts and keys](Accounts-and-Keys-Guide#obs)) |
 
 ![The OBS page](images/app/int-obs-page.webp)
 
-## What it does
+## Quick start
+1. In OBS Studio open **WebSocket Server Settings** and turn the server on. Note the **Server Port** and password.
+2. In MagicChatbox open **Integrations**, then the **OBS** page, and turn on **OBS Studio on or off**.
+3. If it says "OBS Studio is not allowed", allow OBS Studio in **Privacy and safety**.
+4. Paste the OBS password into **Password** and press **Save password** (saved encrypted on this PC).
+5. Press **Check connection**.
+6. Done: status reads **Connected** ("OBS connected") and shows the current **Scene**. Start recording and the chatbox shows `⏺ REC`.
 
-- Puts a short OBS line in your chatbox: that you are live, that you are recording, the scene name and a timer.
-- Lets a reaction control OBS, for example switch scenes or mute a microphone. You can turn this off.
-- Has a **Live captions and OBS** button for showing your words on stream using Window Capture. Captions do not need an OBS password.
+Same PC and default port? Nothing else to change.
 
-## Set it up
-
-1. Open OBS Studio. OBS has a built-in WebSocket server. Open its **WebSocket Server Settings** and turn the server on.
-2. Note the **Server Port** and the password shown there.
-3. In MagicChatbox, open **Integrations** and open the **OBS** page.
-4. Turn on **OBS Studio on or off**.
-5. If it says "OBS Studio is not allowed", allow OBS Studio in **Privacy and safety**.
-6. Under **Password**, paste the password from OBS and press **Save password**. It is saved encrypted on this PC.
-7. Press **Check connection**.
-8. The status should read **Connected** with "OBS connected". It also shows the current **Scene**.
-
-If OBS runs on the same PC and uses the default port, you do not need to change anything else.
+## What you can do with it
+- **Live marker:** `🔴 Live` while streaming.
+- **Recording marker:** `⏺ REC`, and `Paused` when paused.
+- **Scene name** in the line (dropped first when space runs out).
+- **Timer:** stream time when live, otherwise recording time.
+- **Reactions control OBS:** scenes, start/stop recording or streaming, pause, replay buffer, virtual camera, muting inputs, studio-mode transition.
+- **Read-only mode:** turn off reaction control and OBS is never changed.
+- **OBS on another PC** with its address and port.
+- **Live captions** for stream, via the **Live captions and OBS** button (Window Capture, no OBS password needed).
 
 ## Settings
+One page, no tabs.
 
-![Options, OBS](images/app/set-obs.webp)
+<details>
+<summary><b>The OBS page</b>: connection, control and what the line says</summary>
+
+![Options, OBS](images/app/t-obs.webp)
 
 | Setting | What it does | Default |
 |---|---|---|
-| OBS Studio on or off | Master switch. It also controls the tile. Off means nothing from OBS reaches the chatbox. | Off |
+| OBS Studio on or off | Master switch, also the tile. Off means nothing from OBS reaches the chatbox. | Off |
 | Live captions and OBS | Opens the captions tools. | |
-| Where OBS is | The address of the PC running OBS. Leave it alone unless OBS runs on another PC. | `127.0.0.1` |
-| Password | Your OBS WebSocket password. Use **Paste** and **Save password**. | None |
-| Clear saved password… | Removes the saved password from this PC only. Your OBS options stay. | |
-| Check connection | Tests the connection to OBS. | |
+| Where OBS is | Address of the PC running OBS. Leave it unless OBS is on another PC. | `127.0.0.1` |
+| Password | Your OBS WebSocket password. **Paste**, then **Save password**. | None |
+| Clear saved password… | Removes the saved password from this PC only. | |
+| Check connection | Tests the connection. | |
 | Let a reaction control OBS | Off means reactions can read OBS but never change it. | On |
-| The port OBS listens on | The number beside Server Port in OBS WebSocket Server Settings (1 to 65535). Under **Advanced**. | 4455 |
+| The port OBS listens on | Number beside Server Port in OBS (1 to 65535). Under **Advanced**. | 4455 |
 | How often to ask OBS for its numbers | Milliseconds between checks (500 to 10000). Under **Advanced**. | 2000 |
-| Only say something while recording or streaming | Turn off to show the scene even when OBS is idle. | On |
-| Say when I am live | Shows 🔴 Live while OBS is streaming. | On |
-| Say when I am recording | Shows ⏺ REC while recording, and Paused when you pause. | On |
-| Put the scene name in the chatbox | The scene is dropped first when the line runs out of room. | On |
-| Show how long it has been running | Shows the stream timer when live, otherwise the recording timer. | Off |
-| Reset OBS… | Restores the nine OBS preferences and all three OBS routes to defaults. The saved password and the tile's OBS switch are kept. | |
+| Only say something while recording or streaming | Turn off to show the scene even when idle. | On |
+| Say when I am live | Shows 🔴 Live while streaming. | On |
+| Say when I am recording | Shows ⏺ REC, and Paused when paused. | On |
+| Put the scene name in the chatbox | Dropped first when the line runs out of room. | On |
+| Show how long it has been running | Timer: stream when live, otherwise recording. | Off |
+| Reset OBS… | Restores the nine OBS preferences and three OBS routes. Saved password and the tile switch are kept. | |
 
-The **Advanced** section opens by itself when the port or the check interval is not the default.
+**Advanced** opens by itself when the port or check interval is not the default.
+
+</details>
 
 ## What gets sent
+<details>
+<summary>Chatbox line and what goes to OBS</summary>
 
-**Chatbox.** The line can contain `🔴 Live`, `⏺ REC`, `Paused`, the scene name and a timer, depending on your switches.
+**Chatbox.** `🔴 Live`, `⏺ REC`, `Paused`, the scene name and a timer, depending on your switches.
 
-**To OBS.** MagicChatbox connects to `ws://` followed by your host and port, for example `ws://127.0.0.1:4455`. It sends the login answer (never your password itself) and, when **Let a reaction control OBS** is on and a reaction fires, control requests such as switching scenes, starting or stopping recording or streaming, pausing recording, saving the replay buffer, the virtual camera, muting inputs and the studio-mode transition.
+**To OBS.** MagicChatbox connects to `ws://` plus your host and port, e.g. `ws://127.0.0.1:4455`. It sends the login answer (never your password itself) and, when **Let a reaction control OBS** is on and a reaction fires, control requests: switching scenes, starting or stopping recording or streaming, pausing recording, saving the replay buffer, the virtual camera, muting inputs and the studio-mode transition. The link is a plain WebSocket and is not encrypted.
 
 OBS Studio needs your permission in **Privacy and safety** before MagicChatbox reads or controls it.
 
-## Tips
+</details>
 
-- Turn off **Let a reaction control OBS** if you only want the chatbox line.
-- Chatbox too crowded? Turn off **Put the scene name in the chatbox**.
-- Using OBS on a second PC? Put its address in **Where OBS is**, and use the port from that OBS.
+## Recipes
+
+<details>
+<summary><b>Switch OBS scene when you enter a new world</b></summary>
+
+1. Leave **Let a reaction control OBS** on.
+2. In [Reactions](Reactions-Guide) pick a trigger (for example the world changing) and the OBS scene action.
+3. Use **Try** in the editor, then test in VRChat.
+
+</details>
+
+<details>
+<summary><b>Chatbox "I'm live" notice only</b></summary>
+
+1. Turn **Let a reaction control OBS** off so nothing is ever changed.
+2. Keep **Say when I am live** on and turn off **Put the scene name in the chatbox**.
+
+</details>
+
+<details>
+<summary><b>Stream chat and live status together</b></summary>
+
+1. Set up [Twitch](Twitch-Guide) so the chatbox shows viewers.
+2. Here, turn on **Show how long it has been running** for a stream timer.
+
+</details>
 
 ## Troubleshooting
 
-| What you see | What to do |
-|---|---|
-| Access off, "OBS Studio is not allowed" | Allow OBS Studio in Privacy and safety. |
-| Not connected, "Check the OBS WebSocket server settings." | Make sure OBS is open and its WebSocket server is on. Check the port and password. |
-| "Could not reach OBS. Check that OBS is open and its WebSocket server is on." | Same as above. |
-| OBS refused | OBS refused the request, and the state is unchanged. Check the password and try again. |
-| Unavailable, "Check OBS and its WebSocket settings." | Check OBS, then press **Check connection**. |
-| The line is empty | **Only say something while recording or streaming** is on and OBS is idle. Start recording or turn that switch off. |
+<details>
+<summary><b>"OBS Studio is not allowed"</b></summary>
 
-Next: [Discord Guide](Discord-Guide), [Twitch Guide](Twitch-Guide), [TikTok Live Guide](TikTok-Live-Guide).
+Allow OBS Studio in Privacy and safety.
+
+</details>
+
+<details>
+<summary><b>Not connected / "Could not reach OBS"</b></summary>
+
+Make sure OBS is open and its WebSocket server is on. Check the port and password, then press **Check connection**.
+
+</details>
+
+<details>
+<summary><b>OBS refused</b></summary>
+
+OBS refused the request and nothing changed. Check the password and try again.
+
+</details>
+
+<details>
+<summary><b>The line is empty</b></summary>
+
+**Only say something while recording or streaming** is on and OBS is idle. Start recording or turn that switch off.
+
+</details>
+
+## Related
+[Discord](Discord-Guide) · [Twitch](Twitch-Guide) · [TikTok Live](TikTok-Live-Guide) · [Reactions](Reactions-Guide) · [Voice and AI](Voice-and-AI-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide#obs)

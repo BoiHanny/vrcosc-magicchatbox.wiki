@@ -1,136 +1,200 @@
-# TikTok Live Guide
+# TikTok Live
 
-Show your TikTok follower count, and optionally your live room's viewers, likes, comments and gifts, in the VRChat chatbox.
+> **In short:** Shows your TikTok follower count in the VRChat chatbox. Optionally it also shows your live room (viewers, likes) plus short messages for follows, comments and gifts. The live part is experimental.
 
-## What it does
+| You need | Time | Account |
+|---|---|---|
+| Your TikTok name (follower count needs nothing else) | 2 minutes; 5 for the live room | None to sign in. No TikTok password is ever asked ([see Accounts and keys](Accounts-and-Keys-Guide#tiktok)) |
 
-TikTok has two parts that you can use together or on their own.
-
-- **Your follower count.** MagicChatbox checks your public TikTok profile and shows your followers. It can also say something when your count goes up.
-- **Your live room (optional LIVE connector).** While you are live on TikTok, the chatbox can show viewers and likes, plus short messages for follows, comments, gifts, fast likes and viewer milestones.
+![The TikTok Live page, Profile tab](images/app/t-tiktok-live--profile.webp)
 
 > [!WARNING]
-> The LIVE connector is experimental. TikTok does not officially offer this route and it may stop working without warning. No TikTok password is requested.
+> The LIVE connector is experimental. TikTok does not officially offer this route and it may stop working without warning.
 
-## Set it up
+## Quick start
 
-### Follower count
+**Follower count**
+1. **Integrations**, then the **TikTok Live** page, **Profile** tab. Turn on **TikTok on or off** and allow Internet Access in **Privacy and safety** if asked.
+2. Leave **Show my follower count in the chatbox** on.
+3. Type **Your TikTok name** (`@name`, a name, or a profile address).
+4. Press **Check now**.
+5. Done: the chatbox shows `TikTok @name | 1234 followers`. A dash means no successful check yet.
 
-1. Open **Integrations** and open the **TikTok Live** page.
-2. On the **Profile** tab, turn on **TikTok on or off**.
-3. Allow Internet Access in **Privacy and safety** if asked.
-4. Leave **Show my follower count in the chatbox** on.
-5. Type **Your TikTok name** (`@name`, a name, or a TikTok profile address).
-6. Press **Check now**. The follower line shows a dash until the first successful check.
+**Live room (optional)**
+1. **Live room** tab: turn on **Enable the optional LIVE connector**, then **I understand this may break at any time**.
+2. Type **Name of the live-room host** (blank uses your profile name).
+3. Start your TikTok live and press **Connect**.
 
-### Live room
+## What you can do with it
+- **Follower line** in the chatbox, refreshed every 30 minutes by default. [See Profile](#profile).
+- **Follower-gain message** when your count goes up (TikTok does not say who followed).
+- **LIVE summary:** viewers and likes. [See Chatbox](#chatbox).
+- **Event messages:** follows, comments, gifts, fast likes and viewer milestones. [See Events](#events).
+- **One line or two:** profile and LIVE parts together, in the order you pick.
+- **Shorter numbers:** 12300 becomes 12.3k.
+- **Your own wording** for every line with tokens.
 
-1. On the **Live room** tab, turn on **Enable the optional LIVE connector**.
-2. Read the warning, then turn on **I understand this may break at any time**.
-3. Type **Name of the live-room host** (`@host`). Leave it blank to use your profile name.
-4. Start your TikTok live, then press **Connect**.
-5. Use the **Chatbox** and **Events** tabs to choose what appears.
+## Settings, tab by tab
 
-## Settings
+<a id="profile"></a>
 
-
-![Options, TikTok Live](images/app/set-tiktok.webp)
-
-### Profile tab
+<details>
+<summary><b>Profile</b>: follower count</summary>
 
 | Setting | What it does | Default |
 |---|---|---|
-| TikTok on or off | Master switch. It also shows on the tile. It collects only with Internet Access and a Desktop, VR or REACTIONS route. | |
+| TikTok on or off | Master switch, also the tile. Collects only with Internet Access and a Desktop, VR or REACTIONS route. | Off |
 | Show my follower count in the chatbox | Adds your follower line. | On |
 | Your TikTok name | Whose profile to check. Blank uses the LIVE host name. | Empty |
 | Check now | Checks the public profile right away. | |
 | Check again every | Minutes between checks (15 to 720). | 30 |
-| How the follower line reads | The line template. | `TikTok @{profile} \| {followers} followers` |
-| Say something when I gain followers | Shows a message when a check finds more followers. TikTok does not identify who followed. | On |
-| How the follower-gain line reads | The message template. | `TikTok +{change} followers \| {followers} total` |
+| How the follower line reads | Line template. | `TikTok @{profile} \| {followers} followers` |
+| Say something when I gain followers | Message when a check finds more followers. | On |
+| How the follower-gain line reads | Message template. | `TikTok +{change} followers \| {followers} total` |
 | Keep the follower-gain message on screen for | Seconds (2 to 30). | 8 |
-| Show both on one line | Puts the profile and LIVE parts on one line. | On |
+| Show both on one line | Profile and LIVE parts on one line. | On |
 | Which one comes first | Profile, then LIVE, or LIVE, then profile. | Profile, then LIVE |
-| What goes between them | The separator. Type `\n` for a new line. An empty part drops its separator. | ` \| ` |
+| What goes between them | Separator. `\n` is a new line. An empty part drops its separator. | ` \| ` |
 
 A failed check keeps the last good count.
 
-Follower line tokens: `{profile}` `{display_name}` `{followers}` `{follower_count}` `{updated}`
+Follower line tokens: `{profile}` `{display_name}` `{followers}` `{follower_count}` `{updated}`. Follower-gain tokens: `{change}` `{followers}` `{follower_count}` `{profile}` `{display_name}` `{change_count}` `{updated}`.
 
-Follower-gain tokens: `{change}` `{followers}` `{follower_count}` `{profile}` `{display_name}` `{change_count}` `{updated}`
+</details>
 
-### Live room tab
+<details>
+<summary><b>Live room</b>: connect to your live</summary>
+
+![Options, TikTok Live, Live room](images/app/t-tiktok-live--live-room.webp)
 
 | Setting | What it does | Default |
 |---|---|---|
 | Connect / Disconnect | Starts or stops the live-room link. | |
-| Enable the optional LIVE connector | Turns on the LIVE route. It also needs the acknowledgement and Internet Access. | Off |
+| Enable the optional LIVE connector | Turns on the LIVE route. Also needs the acknowledgement and Internet Access. | Off |
 | I understand this may break at any time | The acknowledgement. | Off |
-| Name of the live-room host | The TikTok host to watch. Blank uses your profile name. | Empty |
+| Name of the live-room host | Host to watch. Blank uses your profile name. | Empty |
 | Give up after | Seconds to wait for a connection (5 to 60). | 15 |
 | Try again after | Seconds before a retry (3 to 60). | 6 |
-| Connect to the live room when MagicChatbox starts | Only applies when LIVE is enabled and acknowledged. | On |
+| Connect to the live room when MagicChatbox starts | Only when LIVE is enabled and acknowledged. | On |
 
-### Chatbox tab
+</details>
+
+<a id="chatbox"></a>
+
+<details>
+<summary><b>Chatbox</b>: what the LIVE line shows</summary>
 
 | Setting | What it does | Default |
 |---|---|---|
 | What to show | LIVE summary only, LIVE events then summary, or LIVE events only. | LIVE events, then summary |
-| Shorten large viewer and follower counts | For example, 12300 becomes 12.3k. | On |
-| Shorten the like count | For example, 15600 becomes 15.6k. | On |
-| How the LIVE summary reads | The summary template. | `LIVE @{host} \| {viewers} viewers \| {likes} likes` |
+| Shorten large viewer and follower counts | 12300 becomes 12.3k. | On |
+| Shorten the like count | 15600 becomes 15.6k. | On |
+| How the LIVE summary reads | Summary template. | `LIVE @{host} \| {viewers} viewers \| {likes} likes` |
 
-Summary tokens: `{live}` `{host}` `{viewers}` `{viewer_count}` `{likes}` `{like_count}` `{room}`
+Summary tokens: `{live}` `{host}` `{viewers}` `{viewer_count}` `{likes}` `{like_count}` `{room}`.
 
-### Events tab
+</details>
 
-Events briefly replace the TikTok part of the chatbox line. Then the display mode decides what comes back.
+<a id="events"></a>
+
+<details>
+<summary><b>Events</b>: follows, comments, gifts, likes, milestones</summary>
+
+Events briefly replace the TikTok part of the line; then **What to show** decides what comes back.
 
 | Setting | What it does | Default |
 |---|---|---|
 | How long each event stays | Seconds (2 to 30). | 6 |
-| Say when someone follows you | Follow message. Template `➕ {user} followed`. | On |
-| Show comments from the live room | Comment message. Template `💬 {user}: {message}`. | Off |
-| Say when someone sends a gift | Gift message. Template `🎁 {user} sent {gift} x{count}`. | On |
-| Say when the likes come in fast | Reports a burst from one viewer. Template `❤️ {user} +{count} likes`. | Off |
-| Minimum likes in one burst | Likes at once to count as a burst (5 to 5000). | 25 |
-| Say when the viewer count reaches another step | Milestone message. Template `👀 {viewers} viewers`. | Off |
+| Say when someone follows you | Template `➕ {user} followed`. | On |
+| Show comments from the live room | Template `💬 {user}: {message}`. | Off |
+| Say when someone sends a gift | Template `🎁 {user} sent {gift} x{count}`. | On |
+| Say when the likes come in fast | One viewer's burst. Template `❤️ {user} +{count} likes`. | Off |
+| Minimum likes in one burst | Likes at once to count (5 to 5000). | 25 |
+| Say when the viewer count reaches another step | Template `👀 {viewers} viewers`. | Off |
 | Every this many viewers | Viewers per step (10 to 10000). | 100 |
 | Keep the milestone on screen for | Seconds (2 to 30). | 4 |
 
 Event tokens: `{user}` `{unique_id}` `{message}` `{gift}` `{count}` `{amount}` `{total}` `{host}` `{viewers}` `{viewer_count}`. Each event uses only the tokens shown beside its template in the app.
 
+</details>
+
 ## What gets sent
+<details>
+<summary>Chatbox lines and network</summary>
 
-**Chatbox.** The follower line, the LIVE summary and event messages, for example:
+**Chatbox:** `TikTok @name | 1234 followers` and `LIVE @name | 120 viewers | 3.4k likes`, plus event messages.
 
-Example: `TikTok @name | 1234 followers`
-
-Example: `LIVE @name | 120 viewers | 3.4k likes`
-
-**Network.** The follower check reads your public TikTok profile. LIVE connects to TikTok's live servers and to a third-party signing service, `tiktok.eulerstream.com`. That service receives the live host name and this PC's IP address.
+**Network.** The follower check reads your public TikTok profile. LIVE connects to TikTok's live servers and to a third-party signing service, `tiktok.eulerstream.com`, which receives the live host name and this PC's IP address.
 
 > [!IMPORTANT]
-> Comments, follows and gifts can appear above your head in VRChat, where nearby people can read them. Viewers' usernames and comments go out through your templates. Follow and gift messages are on by default. Turn them off if you do not want that.
+> Comments, follows and gifts can appear above your head in VRChat, where nearby people can read them. Viewers' usernames and comments go out through your templates. Follow and gift messages are on by default; turn them off if you do not want that.
 
-## Tips
+</details>
 
-- Turn off **Show comments from the live room** (the default) unless you want comments shown in VRChat.
-- Raise **How long each event stays** if messages vanish too fast.
-- Use **What to show** set to **LIVE events only** for a minimal line.
+## Recipes
+
+<details>
+<summary><b>A minimal stream line</b></summary>
+
+1. **Chatbox** tab: set **What to show** to **LIVE events only**.
+2. **Profile** tab: turn off **Show my follower count in the chatbox**.
+3. Keep only the events you want on the **Events** tab.
+
+</details>
+
+<details>
+<summary><b>Celebrate a follower goal</b></summary>
+
+1. **Profile** tab: keep **Say something when I gain followers** on and raise **Keep the follower-gain message on screen for**.
+2. Add an avatar or sound response with a [Reaction](Reactions-Guide) when the count changes.
+
+</details>
+
+<details>
+<summary><b>Show chat comments in VRChat (carefully)</b></summary>
+
+1. **Events** tab: turn on **Show comments from the live room**.
+2. Raise **How long each event stays** so people can read it.
+3. Remember nearby people read these. Turn it off for public instances.
+
+</details>
 
 ## Troubleshooting
 
-| What you see | What to do |
-|---|---|
-| "Internet Access is not allowed. Allow it in Privacy and safety." | Allow Internet Access. |
-| "Turn TikTok on at the top of this page before checking its public profile." | Turn on **TikTok on or off**. |
-| "Enter a profile name, or enter the LIVE host name used as the fallback." | Fill in **Your TikTok name**. |
-| "Enter the host's TikTok name, or use your profile name as the fallback." | Fill in **Name of the live-room host**. |
-| "Enable the optional LIVE connector first." / "Acknowledge the LIVE warning before connecting." | Turn those on in the Live room tab. |
-| "LIVE is already connected." / "A LIVE connection attempt is already running." | Wait, or press **Disconnect** first. |
-| "Some saved values are outside the available range. They stay unchanged until you edit them." | Re-enter the value inside its range. |
-| The follower line shows a dash | No successful check yet. Press **Check now**. |
-| LIVE stops working | The connector is experimental and can break without notice. |
+<details>
+<summary><b>It says something is not allowed or not turned on</b></summary>
 
-Next: [Discord Guide](Discord-Guide), [Twitch Guide](Twitch-Guide), [OBS Guide](OBS-Guide).
+"Internet Access is not allowed. Allow it in Privacy and safety." Allow it. "Turn TikTok on at the top of this page before checking its public profile." Turn on **TikTok on or off**.
+
+</details>
+
+<details>
+<summary><b>It asks for a name</b></summary>
+
+"Enter a profile name, or enter the LIVE host name used as the fallback." Fill in **Your TikTok name**. "Enter the host's TikTok name, or use your profile name as the fallback." Fill in **Name of the live-room host**.
+
+</details>
+
+<details>
+<summary><b>LIVE will not connect</b></summary>
+
+"Enable the optional LIVE connector first." / "Acknowledge the LIVE warning before connecting." Turn both on in the Live room tab. "LIVE is already connected." / "A LIVE connection attempt is already running." Wait or press **Disconnect**. LIVE is experimental and can break without notice.
+
+</details>
+
+<details>
+<summary><b>The follower line shows a dash</b></summary>
+
+No successful check yet. Press **Check now**.
+
+</details>
+
+<details>
+<summary><b>"Some saved values are outside the available range."</b></summary>
+
+They stay unchanged until you edit them. Re-enter the value inside its range.
+
+</details>
+
+## Related
+[Discord](Discord-Guide) · [Twitch](Twitch-Guide) · [OBS](OBS-Guide) · [Reactions](Reactions-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide#tiktok)

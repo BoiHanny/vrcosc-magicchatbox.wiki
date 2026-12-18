@@ -1,112 +1,226 @@
 # Time and Weather
 
-Put your clock and the local forecast into your chatbox, so nobody has to ask what time it is for you or what it is like outside.
+> **In short:** Puts your clock and the local temperature into your chatbox, so nobody has to ask what time it is for you or what it is like outside. Both are plain chatbox text.
+
+| You need | Time | Account |
+|---|---|---|
+| Nothing for Time. For Weather, the **Internet Access** permission | 2 minutes | None |
 
 ![The Time tile on the Integrations page](images/app/int-time-live.webp)
 
-## What it does
-
-**Time** shows a clock in your chatbox. It is worked out on your PC. It needs no permission and talks to no server.
-
-**Weather** shows the temperature for a place you choose. It can also add what it feels like, humidity, wind and a short description of the sky. The forecast comes from open-meteo.com.
-
-Both live on the [Integrations page](Integrations-Guide) as separate tiles. Both are plain chatbox lines. Neither sends anything to your avatar.
-
-## Set it up
-
-### Time
-
-1. Open the **Integrations** page and find the **Time** tile.
-2. Switch the tile **ON**.
-3. Click **Settings** on the tile.
-4. Pick how the clock is written (see the table below).
-5. Check **What this will look like in the chatbox** to see the result.
-
-### Weather
-
-1. Find the **Weather** tile and switch it **ON**.
-2. Weather needs the **Internet Access** permission. If the tile shows a card that says Weather needs access, choose **Allow and turn on**. You can change this later under **Privacy and safety**.
-3. Click **Settings**. Under **Which place to report**, choose **Custom city**, **Coordinates** or **Internet connection**.
-4. For a city, type it in **City**. For coordinates, fill in **Latitude** and **Longitude**.
-5. Click **Check now** to test it. While it checks the button says **Checking…**.
+## Quick start
+1. Open **Integrations** and find the **Time** tile. Switch it **ON**.
+2. Find the **Weather** tile and switch it **ON**. If a card says Weather needs access, choose **Allow and turn on**.
+3. Click **Settings** on **Weather**. Under **Which place to report**, pick **Custom city** and type your city (or pick **Coordinates**).
+4. Click **Check now**. The button says **Checking…** while it works.
+5. Done: your clock and the temperature appear in the chatbox. Check the preview boxes in the settings to see the exact line.
 
 > [!TIP]
-> The tile can also show **Use my approximate location**. It looks up where you are once, from your internet connection (ipapi.co), until you pick a place yourself.
+> If the Weather tile shows **Use my approximate location**, one click uses your internet connection to guess a place until you pick one yourself.
 
-## Settings
+## What you can do with it
+- **12 or 24-hour clock**: `06:30 PM` or `18:30`. [See Time](#time).
+- **Show another time zone**: so a mixed-region instance sees `18:30 (CET+1)`. [See Time](#time).
+- **Put the clock first** in your chatbox with one button.
+- **Temperature for any place**: by city, by coordinates, or from your internet connection. [See Weather](#weather).
+- **Extra weather values**: feels-like, humidity, wind, a word for the sky, an icon.
+- **Any temperature scale**: Celsius, Fahrenheit, Kelvin, Rankine or Réaumur, plus a second one in brackets.
+- **Your own line**: write the weather line with placeholders.
+- **Calm failures**: choose what shows when the forecast cannot be fetched.
 
-![Options, Weather](images/app/set-weather.webp)
+## Settings, tab by tab
 
-![Options, Time](images/app/set-time.webp)
+Time and Weather each have one page without tabs. Each block of settings gets its own expander below.
 
 ### Time
 
-| Setting | What it does |
-| --- | --- |
-| Put 'my time' in front | Adds a small "my time" label before the clock. Off by default. |
-| Use the 24-hour clock | Shows 18:30 instead of 06:30 PM. Off by default. |
-| Use local clock wording | Uses your region's time separator and AM/PM wording. The 24-hour switch still picks the clock format. Off by default. |
-| Put time first (under **Chatbox position**) | Moves the whole row that holds Time to the top of your layout in the Composer. You can undo the move in the Composer. |
-| Follow daylight saving time | On by default. Off stays on standard time all year. It only matters while a different time zone is shown. |
-| Show a different time zone | Off by default, and the chatbox shows this PC's clock. When on, it shows the clock of the zone you pick, followed by the zone name and hour offset, like 18:30 (CET+1). |
-| Time zone | Which zone to show. The default is UTC. The chatbox shows this zone's clock, not your PC's. |
+<details>
+<summary><b>Time</b>: how the clock is written, where it sits, which zone</summary>
+
+![Options, Time](images/app/t-time.webp)
+
+The page has a **What this will look like in the chatbox** preview at the top.
+
+| Setting | What it does | Default |
+|---|---|---|
+| Time (switch) | The same switch as on the tile. | Off |
+| Put 'my time' in front | Adds a small "my time" label before the clock. | Off |
+| Use the 24-hour clock | `18:30` instead of `06:30 PM`. | Off |
+| Use local clock wording | Uses your region's time separator and AM/PM wording. The 24-hour switch still picks the clock format. | Off |
+| Match clock format | Appears when Windows uses a different clock than your choice. One click copies Windows' 12 or 24-hour choice. | Shown only when they differ |
+| Put time first (**Chatbox position**) | Moves the whole row that holds Time to the top of your layout in the Composer. If Time is not in your Composer timeline yet, it tells you to add it first. | Button |
+| Follow daylight saving time | Off stays on standard time all year. It only matters while another time zone is shown. | On |
+| Show a different time zone | When on, shows the clock of the zone you pick, then the zone name and hour offset: `18:30 (CET+1)`. When off, it is this PC's clock. | Off |
+| Time zone | Which zone to show. Needs **Show a different time zone** on. | Coordinated Universal Time (UTC) |
+
+</details>
 
 ### Weather
 
-| Setting | What it does |
-| --- | --- |
-| Which place to report | **Custom city**, **Coordinates** or **Internet connection**. The default is **Custom city**. |
-| City | The saved city. The default is London. It is also the fallback when internet location is not allowed. |
-| Latitude / Longitude | Used with **Coordinates**. Example: 51.5074 and -0.1278. |
-| Work out my place from my internet connection | Only with **Internet connection**. Looks up your location with ipapi.co. When off, the saved city is used. Off by default. |
-| Update every | How often the forecast is asked for, from 1 to 240 minutes. The default is 10. |
-| Check now | Checks right away using the location you set. |
-| One line or two | **One line** or **Two lines**. The default is one line. |
-| What the chatbox shows instead (**When the weather cannot be fetched**) | **Hide on error** (default), **Keep last value** or **Show N/A**. |
+<details>
+<summary><b>Where the forecast is taken</b>: city, coordinates or internet connection</summary>
 
-Under **Advanced**:
+![Options, Weather](images/app/t-weather.webp)
 
-| Setting | What it does |
-| --- | --- |
-| Which comes first | **Time first** (default) or **Weather first**. |
-| What goes between the clock and weather / between weather values | The text placed between the parts. |
-| Write your own line | Your own line, used exactly as written. The separators and order above are then ignored. Placeholders: `{time}`, `{tempWithUnit}`, `{condition}`, `{weather}`, `{temp}`, `{unit}`, `{humidity}`, `{wind}`, `{feels}`. |
-| Say what the sky is doing | Adds the condition in words. Off by default. |
-| Show a weather icon | Adds an icon. Off by default. |
-| Use my own icons and wording for each kind of weather | Lets you set your own icon and text per condition. Leave a field empty to keep the standard. |
-| Show one decimal place | Off by default. |
-| Temperature in | **Use global unit** (default), Celsius, Fahrenheit, Kelvin, Rankine or Réaumur. |
-| And also show, in brackets | A second scale after the first, or **Nothing, just the one scale** (default). |
-| Show humidity / Show wind speed / Show what it feels like | Each adds one value. All off by default. |
-| Wind speed in | **Use global, based on temperature** (default), **Kilometers per hour (km/h)** or **Miles per hour (mph)**. |
+| Setting | What it does | Default |
+|---|---|---|
+| Weather (switch) | The same switch as on the tile. | Off |
+| Which place to report | **Custom city**, **Coordinates** or **Internet connection**. | **Custom city** |
+| City | The saved city. It is hidden behind **Reveal and edit**, because it is stored encrypted for your Windows account. It is also the fallback when internet location is not allowed. | London |
+| Latitude / Longitude | Used with **Coordinates**. Example: 51.5074 and -0.1278. | Empty |
+| Work out my place from my internet connection | Only with **Internet connection**. Looks up your location (ipapi.co). When off, the saved city is used. | Off |
+
+</details>
+
+<details>
+<summary><b>Check the forecast</b>: how often, and test now</summary>
+
+| Setting | What it does | Default |
+|---|---|---|
+| Update every | How often the forecast is asked for, 1 to 240 minutes. | 10 |
+| Check now | Checks right away with the place you set. | Button |
+
+The forecast comes from open-meteo.com. A status line shows **Last sync** (it says **Never** until the first forecast arrives).
+
+</details>
+
+<details>
+<summary><b>The line</b>: one line or two</summary>
+
+| Setting | What it does | Default |
+|---|---|---|
+| One line or two | **One line** or **Two lines**. Time is a separate item: set its position in the Composer. | One line |
+
+</details>
+
+<details>
+<summary><b>When the weather cannot be fetched</b>: what the chatbox shows instead</summary>
+
+| Setting | What it does | Default |
+|---|---|---|
+| What the chatbox shows instead | **Hide on error**, **Keep last value** or **Show N/A**. | **Hide on error** |
+
+</details>
+
+<details>
+<summary><b>Advanced</b>: order, wording, scales, extra values</summary>
+
+| Setting | What it does | Default |
+|---|---|---|
+| Which comes first | **Time first** or **Weather first**. | Time first |
+| What goes between the clock and weather / between weather values | The text placed between the parts. | Blank (built-in) |
+| Write your own line | Your own line, used exactly as written. Separators and order are then ignored. Placeholders: `{time}`, `{tempWithUnit}`, `{condition}`, `{weather}`, `{temp}`, `{unit}`, `{humidity}`, `{wind}`, `{feels}`. Press Enter to apply, Escape to restore. | Empty |
+| Say what the sky is doing | Adds the condition in words. | Off |
+| Show a weather icon | Adds an icon. | Off |
+| Use my own icons and wording for each kind of weather | Set your own icon and text per condition. Empty keeps the standard. | Off |
+| Show one decimal place | One decimal on the temperature. | Off |
+| Temperature in | **Use global unit**, Celsius, Fahrenheit, Kelvin, Rankine or Réaumur. | Use global unit |
+| And also show, in brackets | A second scale after the first, or **Nothing, just the one scale**. | Nothing |
+| Show humidity / Show wind speed / Show what it feels like | Each adds one value. | All off |
+| Wind speed in | **Use global, based on temperature**, **Kilometers per hour (km/h)** or **Miles per hour (mph)**. | Use global |
+
+</details>
 
 ## What gets sent
+<details>
+<summary>Chatbox lines, and what leaves your PC</summary>
 
 Everything goes to your chatbox as text. Time and Weather send no avatar parameters.
 
-- **Time** sends the clock, for example `06:30 PM`, `18:30`, or `18:30 (CET+1)` with a zone. If you turn on the prefix, the label **My time** goes with it.
-- **Weather** sends the temperature, and optionally `Feels`, `Wind` (in km/h), `Hum` and the condition, depending on what you switched on.
+- **Time** sends the clock: `06:30 PM`, `18:30`, or `18:30 (CET+1)` with a zone. With the prefix on, **My time** goes with it.
+- **Weather** sends the temperature, and optionally `Feels`, `Wind` (km/h), `Hum` and the condition.
 
 Off your PC:
 
-- Time sends nothing.
-- Weather sends your city name, or coordinates, to open-meteo.com (geocoding-api.open-meteo.com and api.open-meteo.com) with every forecast request. With internet location, your public IP address goes to ipapi.co. Your saved city is stored encrypted for your Windows account.
+- Time sends nothing anywhere. It is worked out on your PC.
+- Weather sends your city name or coordinates to open-meteo.com (geocoding-api.open-meteo.com and api.open-meteo.com) with each forecast request. With internet location, your public IP address goes to ipapi.co. Your saved city is stored encrypted for your Windows account.
 
-## Tips
+</details>
 
-- Turn on **Show a different time zone** and pick your own zone. `21:41` tells an international instance little. `21:41 (CET+1)` tells them everything.
-- The chatbox line is shared by every integration (144 characters). Keep Weather short: temperature plus one extra is usually enough.
-- Use **Two lines** only if you have room.
+## Recipes
+
+<details>
+<summary><b>A clock for an international instance</b></summary>
+
+1. Open **Time** settings. Turn on **Show a different time zone** and pick your own zone under **Time zone**.
+2. Turn on **Use the 24-hour clock** so nobody guesses AM or PM.
+3. Click **Put time first**.
+4. Result: `21:41 (CET+1)` instead of a bare `21:41`.
+
+</details>
+
+<details>
+<summary><b>Clock and weather in one short line</b></summary>
+
+1. Turn on **Weather**, pick your city, keep **One line**.
+2. Under **Advanced**, leave **Which comes first** on **Time first**.
+3. Turn on **Show what it feels like** only if you have room. The chatbox line is shared by every integration (144 characters).
+4. Result: a line like the sample shown under **The line**.
+
+</details>
+
+<details>
+<summary><b>Weather that never leaves a gap</b></summary>
+
+1. Open **Weather** settings.
+2. Under **When the weather cannot be fetched**, choose **Keep last value**.
+3. Raise **Update every** to 30 if you want fewer requests.
+4. Result: if the internet drops, your last temperature stays instead of the line vanishing.
+
+</details>
+
+<details>
+<summary><b>Your own weather sentence</b></summary>
+
+1. Under **Advanced**, open **Write your own line**.
+2. Type for example `{time} {tempWithUnit}, {condition}` and press Enter.
+3. Result: exactly your sentence. Order and separators are ignored.
+
+</details>
 
 ## Troubleshooting
 
-| Problem | What to try |
-| --- | --- |
-| The clock shows my PC time, not the zone I picked | Turn on **Show a different time zone**. |
-| Weather does not appear | Check that Internet Access is allowed in **Privacy and safety** and that the Weather tile is ON. |
-| "Check your city name" | The city could not be found. Retype it or use **Coordinates**. |
-| "Weather is unavailable right now. Trying again." | The forecast could not be fetched. It retries. Pick **Keep last value** under **When the weather cannot be fetched** to avoid gaps. |
-| "Last sync: Never" | No forecast has arrived yet. Click **Check now**. |
-| The weather line is missing from the chatbox | The tile may be off for Desktop or VR. See [Reading the Integrations page](Integrations-Guide). |
+<details>
+<summary><b>The clock shows my PC time, not the zone I picked</b></summary>
 
-See also: [Integrations overview](Integrations-Guide), [PC stats](PC-Stats-Guide).
+Turn on **Show a different time zone**.
+
+</details>
+
+<details>
+<summary><b>Weather does not appear</b></summary>
+
+Check that **Internet Access** is allowed in **Privacy and safety** and that the Weather tile is ON. See [Privacy and permissions](Privacy-and-Permissions).
+
+</details>
+
+<details>
+<summary><b>"Check your city name"</b></summary>
+
+The city could not be found. Retype it or use **Coordinates**.
+
+</details>
+
+<details>
+<summary><b>"Weather is unavailable right now. Trying again."</b></summary>
+
+The forecast could not be fetched and it retries. Pick **Keep last value** under **When the weather cannot be fetched** to avoid gaps.
+
+</details>
+
+<details>
+<summary><b>"Last sync: Never"</b></summary>
+
+No forecast has arrived yet. Click **Check now**.
+
+</details>
+
+<details>
+<summary><b>The line is missing from the chatbox</b></summary>
+
+The tile may be off for Desktop or VR. See [Reading the Integrations page](Integrations-Guide).
+
+</details>
+
+## Related
+[Integrations](Integrations-Guide) · [Chatbox and Composer](Chatbox-Guide) · [PC stats](PC-Stats-Guide) · [Privacy and permissions](Privacy-and-Permissions)

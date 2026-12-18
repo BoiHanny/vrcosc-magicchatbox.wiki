@@ -4,16 +4,15 @@
 
 ---
 
-**Getting started**
+**Start**
 
 - [Getting Started](Getting-Started-Guide)
-- [Updates and Settings](Updates-and-Settings-Guide)
 - [Troubleshooting](Troubleshooting-Guide)
 - [FAQ](FAQ-Guide)
+- [Accounts and Keys](Accounts-and-Keys-Guide)
+- [Updates and Settings](Updates-and-Settings-Guide)
 
----
-
-**Your chatbox**
+**Chatbox**
 
 - [Chatbox](Chatbox-Guide)
 - [Status and Away](Status-and-Away-Guide)
@@ -21,21 +20,12 @@
 - [Counters](Counters-Guide)
 - [Scoreboard](Scoreboard-Guide)
 
----
-
-**Heart rate**
+**Avatar and automation**
 
 - [Heart Rate](Heart-Rate-Guide)
-
----
-
-**Automation and your avatar**
-
 - [Reactions](Reactions-Guide)
 - [Live Links](Live-Links-Guide)
 - [Avatar Link](Avatar-Link-Guide)
-
----
 
 **Music**
 
@@ -45,22 +35,19 @@
 - [Soundpad](Soundpad-Guide)
 - [Voicemod](Voicemod-Guide)
 
----
-
 **Info and VR**
 
 - [Integrations](Integrations-Guide)
 - [Time and Weather](Time-and-Weather-Guide)
-- [PC Stats and Network Speed](PC-Stats-Guide)
-- [VR Performance and VR Gear Battery](VR-Guide)
+- [PC Stats](PC-Stats-Guide)
+- [VR Performance](VR-Guide)
 - [Window Activity](Window-Activity-Guide)
 - [VRChat Radar](VRChat-Radar-Guide)
 - [osu!](Osu-Guide)
 
----
+**Streaming and voice**
 
-**Social and streaming**
-
+- [Voice and AI](Voice-and-AI-Guide)
 - [Discord](Discord-Guide)
 - [Twitch](Twitch-Guide)
 - [TikTok Live](TikTok-Live-Guide)
@@ -68,16 +55,5 @@
 
 ---
 
-**Voice and AI**
-
-- [Voice and AI](Voice-and-AI-Guide)
-
----
-
-**Classic app (0.9.x)**
-
 - [Classic app guides](Classic-Home)
-
----
-
 - [Discord server](https://discord.gg/ZaSFwBfhvG)

@@ -1,131 +1,170 @@
-# Getting Started Guide
+# Getting Started
 
-Download MagicChatbox, open it for the first time, turn on OSC in VRChat and see your first line in the chatbox.
+> **In short:** MagicChatbox is a Windows app that puts your status, music, time, heart rate and more into your VRChat chatbox. Download one file, accept the first-run choices, switch on OSC in VRChat, then switch on something to show. No headset needed.
 
-## What it does
+| You need | Time | Account |
+|---|---|---|
+| Windows PC and VRChat | About 5 minutes | None to start. Some integrations need their own account later (see [Accounts and keys](Accounts-and-Keys-Guide)) |
 
-MagicChatbox is a Windows app that puts text in your VRChat chatbox: your status, your music, your time, your heart rate, anything you switch on. It talks to VRChat over OSC, which is a message channel built into VRChat. You do not need a headset. It works on the desktop too.
+![The MagicChatbox main window: pages along the top, the Status list and the Live panel on the right](images/app/main-window.webp)
 
-This page covers the download, the first-run setup, the one VRChat setting you must switch on, and a tour of the main window.
+## Quick start
+1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox `.exe`. Keep it in a folder your Windows account can write to.
+2. Double-click it. If Windows shows **Windows protected your PC**, choose **More info**, then **Run anyway**.
+3. In the **Welcome to MagicChatbox** wizard, go through **Your privacy**, **Your VRChat** and **Your connection**.
+4. In VRChat: Action Menu, **Options**, **OSC**, switch on **Enabled**.
+5. Back in MagicChatbox press **Check connection**, then **Open MagicChatbox**.
+6. Turn on a status on the **Status** page, or an integration on the **Integrations** page.
+7. Done: the line shows in the **Preview** in the Live panel and above your head in VRChat.
 
-![The Live panel](images/app/live-panel.webp)
-
-## Set it up
-
-### 1. Download
-
-1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox `.exe` file.
-2. Put it in a folder of its own that your Windows account can write to. Updates replace the file in place, so pick a folder you will not delete by accident.
-3. Double-click the file to start it.
-
-> [!NOTE]
-> If the folder cannot be written to, the app refuses to update itself. No administrator permission is ever asked for.
-
-### 2. If Windows SmartScreen warns you
-
-Windows may show a **Windows protected your PC** box the first time. Choose **More info**, then **Run anyway**. If you want to be sure, right-click the file, open **Properties**, go to **Digital Signatures** and check that a signature is listed.
-
-### 3. First run
-
-On the first start the app shows **Welcome to MagicChatbox**. There are three steps: **Your privacy**, **Your VRChat** and **Your connection**.
-
-1. **Your privacy.** Read the choices under "Choose what MagicChatbox may use". Each one lets a feature work. Anything you leave unticked is blocked. Press **Accept & next**. This also accepts the Terms of Service and the Software License (you can open them from the same page).
-2. **Your VRChat.** Pick where VRChat runs:
-   - **VRChat PC version**: VRChat and MagicChatbox both run on this PC. Choose this for desktop, and for a headset playing PC VRChat (Quest Link, Air Link, Virtual Desktop or Steam Link).
-   - **VRChat Quest version (standalone)**: VRChat runs directly on your Quest. MagicChatbox still runs on your Windows PC and connects over your home network.
-3. **Your connection.** Follow "1. Open VRChat and turn on OSC" (next section), then press **Check connection**. The app tells you what it can see. You can press **Check again**, **Cancel check**, or **Skip setup** and finish later. No connection is needed to open the app.
-4. Press **Open MagicChatbox**.
-
-If you close the wizard without deciding, **Permissions left undecided** appears and the app asks again next time. You can also decide later in **Options**, then **Privacy and safety**.
-
-> [!TIP]
-> Your choice in step 2 is saved only when you press **Check connection**. **Skip setup** keeps what you saved before.
-
-### 4. Turn on OSC in VRChat
-
-This is the one step MagicChatbox cannot do for you.
-
-1. Open VRChat. If you play in VR, put the headset on.
-2. Open the Action Menu.
-3. Go to **Options**, then **OSC**, then switch on **Enabled**.
-
-With a standalone Quest, keep the headset awake while you check.
-
-### 5. See your first line
-
-1. Open the **Integrations** page.
-2. Switch on an integration, or turn on a status on the **Status** page.
-3. Look at the **Preview** in the Live panel. When the text shows there, it is going to VRChat. Open your VRChat view to see it above your head.
+## What you can do with it
+- **Status lines**: pick what you are doing and let the app rotate through your list ([Status and Away](Status-and-Away-Guide)).
+- **Integrations**: music, time, weather, PC stats, heart rate, window activity and more, each one switch ([Integrations](Integrations-Guide)).
+- **Chat bar**: type on the **Chatting** page and send a message to the chatbox.
+- **Quick message**: press Alt+X from any app, type, press **Enter**.
+- **Microphone button**: mutes and unmutes your VRChat microphone (Alt+V by default).
+- **Live panel**: always shows the exact line that is going out, with a character counter.
+- **Desktop and VR**: the app follows which mode you play in and shows the integrations set for it.
+- **Tray**: run quietly in the background ([Updates and Settings](Updates-and-Settings-Guide#general)).
 
 ## The main window
-
-Along the top (the header):
 
 | Part | What it does |
 |---|---|
 | Page tabs | **Integrations**, **Composer**, **Status**, **Reactions**, **Chatting** and **Options**. |
-| **Chatbox** switch | Turns chatbox text on or off. Off stops only the text sent to the VRChat chatbox. Reactions and integrations keep running. |
-| **Microphone** | Your VRChat microphone. OFF means muted. It presses VRChat's microphone key for you. |
-| Notifications bell | Opens the notifications pane (see [Updates and Settings Guide](Updates-and-Settings-Guide)). |
+| **Chatbox** switch | Turns chatbox text on or off. Off stops only the text. Reactions and integrations keep running. |
+| **Microphone** | Your VRChat microphone. OFF means muted. |
+| Notifications bell | Opens the notifications pane. |
 | **Help** | Help, the wiki and the community. |
 | **Panel** | Shows or hides the Live panel. Drag its edge to resize it. |
 
-An **Update available** badge appears in the header when a newer version is ready. Open **Options**, then **Updates** to review it.
+An **Update available** badge appears in the header when a newer version is ready (see [Updates and Settings](Updates-and-Settings-Guide#updates)).
 
-### The Live panel
+![The Live panel](images/app/live-panel.webp)
 
-The Live panel shows what is going to VRChat right now.
+The Live panel shows what is going to VRChat right now:
+- **Preview** is the line as it will be sent. The counter shows characters used (the screenshot shows 99/144).
+- The chip beside it, **Desktop** or **VR**, shows which mode the preview is for.
+- **Status set** picks the active status set. **Auto-cycle** rotates through it.
+- **Pause Chatbox** stops sending. **Resume sending** starts again.
+- **Nothing is being sent right now** means no status, integration or reaction is on. **Chatbox is off** means the header switch is off: press **Turn Chatbox on**.
+- The **VRChat connection** box at the bottom shows **Not running**, **Running, not connected**, **Connecting**, **Connected**, **Lost** or **Link off**, with one button for the next step (**Enable link**, **Connect**, **Try again** or **Reconnect**).
 
-- **Preview** is the line as it will be sent. A counter shows the characters used out of the chatbox limit (the screenshot shows 99/144).
-- A chip beside it shows the mode the preview is for: **Desktop** or **VR**. Integrations can be set for Desktop, VR or both, and MagicChatbox follows whether you play in VR or on the desktop.
-- **Status set** lets you pick which status set is active.
-- **Pause Chatbox** stops sending to the chatbox. **Resume sending** starts again.
-- **Nothing is being sent right now** means no status, integration or reaction is switched on.
-- **Chatbox is off** means the header switch is off. Press **Turn Chatbox on**.
-- **Setup guide** opens the connection steps.
+## Settings, tab by tab
 
-At the bottom is the **VRChat connection** box. It shows **Not running**, **Running, not connected**, **Connecting**, **Connected**, **Lost** or **Link off**, with one button for what to do next (**Enable link**, **Connect**, **Try again** or **Reconnect**). You can change its size in **Options**, **General**: **Full**, **Compact**, **Minimal** or **Hidden**.
+Getting started touches two Options pages. Both are explained in full in the [Updates and Settings Guide](Updates-and-Settings-Guide).
 
-### The chat bar
+<details>
+<summary><b>VRChat connection</b>: where VRChat runs and where the text is sent</summary>
 
-Open **Chatting**. The bar at the bottom reads **Send a chat message**. Type and press **Enter** (or **Send**) and the message goes to your VRChat chatbox for a few seconds and appears in your history. A counter shows how much of the limit you use. For a message from anywhere, press Alt+X for the quick message (see the [Updates and Settings Guide](Updates-and-Settings-Guide)).
+![Options, VRChat connection](images/app/t-vrchat-connection.webp)
 
-### Desktop and VR
+| Setting | What it does | Default |
+|---|---|---|
+| **VRChat is running on another device** | Turn on only if you launch VRChat directly on a Quest or on another PC. Leave off for PC VRChat, including Quest Link, Air Link, Virtual Desktop and Steam Link. | Off |
+| **Fallback address** (Advanced) | Where text goes when discovery finds nothing. | 127.0.0.1 |
+| **Fallback output port** (Advanced) | The port VRChat listens on. Whole number from 1024 to 65535. | 9000 |
+| **Let MagicChatbox mute and unmute your VRChat microphone** | Lets the mic button, the V key and speech reading change VRChat's microphone. | On |
 
-MagicChatbox decides whether you are in VR or on the desktop and shows the matching integrations. With **Use VRChat's VR mode to detect VR** on (the default), VRChat tells MagicChatbox which mode you are in. You can change this under **Options**, **General**.
+</details>
 
-## Settings
+<details>
+<summary><b>General</b>: language, tray and start-up</summary>
 
-![Options, VRChat connection: live connection checks](images/app/set-vrchat-connection.webp)
+![Options, General](images/app/t-app-preferences.webp)
 
-![The MagicChatbox main window: pages along the top, the Status list and the Live panel on the right](images/app/main-window.webp)
+| Setting | What it does | Default |
+|---|---|---|
+| **Language** | App language. Restart to apply. | English |
+| **Start hidden in the tray** | Opens by the clock instead of showing the window. | Off |
+| **Keep running when you close the window** | Closing hides to the tray instead of stopping chatbox output. | Off |
+| **Use VRChat's VR mode to detect VR** | VRChat tells the app if you play in VR or on the desktop. | On |
 
-| Setting | What it does |
-|---|---|
-| **Chatbox** switch (header) | Turns chatbox text on or off. |
-| **VRChat is running on another device** (Options, VRChat connection) | Turn on only if you launch VRChat directly on a Quest or on another PC. Leave off for PC VRChat. |
-| **Fallback address** and **Fallback output port** (VRChat connection, Advanced) | Where the chatbox text is sent when discovery finds nothing. Defaults are 127.0.0.1 and 9000. |
-| **Use VRChat's VR mode to detect VR** (General) | Lets VRChat report VR or desktop. On by default. |
+More in [Updates and Settings](Updates-and-Settings-Guide#general).
+
+</details>
+
+## First-run wizard, step by step
+
+<details>
+<summary><b>Your privacy</b>, <b>Your VRChat</b>, <b>Your connection</b></summary>
+
+1. **Your privacy.** Read "Choose what MagicChatbox may use". Each choice lets a feature work. Anything you leave unticked is blocked. **Accept & next** also accepts the Terms of Service and the Software License.
+2. **Your VRChat.** Pick **VRChat PC version** (desktop, or a headset playing PC VRChat) or **VRChat Quest version (standalone)**. With standalone, MagicChatbox still runs on your PC and connects over your home network.
+3. **Your connection.** Switch on OSC in VRChat, then press **Check connection**. You can press **Check again**, **Cancel check** or **Skip setup**; no connection is needed to open the app.
+4. **Open MagicChatbox.**
+
+If you close the wizard without deciding, **Permissions left undecided** appears and the app asks again next time. Decide later under **Options**, **Privacy and safety**. Your VRChat choice is saved only when you press **Check connection**.
+
+</details>
 
 ## What gets sent
 
-- **Chatbox text** goes to VRChat at `/chatbox/input`. The limit is 144 characters and 9 lines. Emoji count as more than one character, and text over the limit is cut.
-- **The typing indicator** goes to `/chatbox/typing`.
-- **Microphone presses** use VRChat's `/input/Voice` input.
-- **Avatar parameters** are written under `/avatar/parameters/` only when you use a feature that needs them.
+<details>
+<summary>Chatbox lines and avatar parameters</summary>
 
-VRChat drops chatbox messages that arrive too quickly, so MagicChatbox spaces them out for you.
+- Chatbox text goes to `/chatbox/input`. The limit is 144 characters and 9 lines. An emoji counts as more than one character, and text over the limit is cut.
+- The typing indicator goes to `/chatbox/typing`.
+- Microphone presses use `/input/Voice`.
+- Avatar parameters are written under `/avatar/parameters/` only when a feature you switch on needs them.
+- VRChat drops chatbox messages that arrive too quickly, so MagicChatbox spaces them out.
 
-## Tips
+</details>
 
-- Everything you accept in step 1 can be changed later in **Options**, **Privacy and safety**.
-- Some integrations need a permission first. The app tells you on the integration's page.
-- Use the **Preview** to check a line before you look for it in VRChat.
+## Recipes
+
+<details>
+<summary><b>Run quietly in the background during VR</b></summary>
+
+1. **Options**, **General**: switch on **Start MagicChatbox when SteamVR starts**.
+2. Switch on **Close it again when SteamVR closes** so it leaves with SteamVR.
+3. Switch on **Keep running when you close the window** so closing the window never stops output.
+4. Use Alt+V to mute and unmute and Alt+X to send a quick message without opening the window.
+
+</details>
+
+<details>
+<summary><b>Play VRChat on a standalone Quest, run MagicChatbox on your PC</b></summary>
+
+1. In VRChat on the Quest: Action Menu, **Options**, **OSC**, **Enabled**. Keep the headset awake.
+2. In MagicChatbox: **Options**, **VRChat connection**, switch on **VRChat is running on another device**.
+3. Put the PC and the Quest on the same home network (no guest Wi-Fi). No router setup needed.
+4. Press **Reconnect**, then switch on a status. Watch the connection box turn **Connected**.
+
+</details>
+
+<details>
+<summary><b>A first status that stays live</b></summary>
+
+1. Open the **Status** page.
+2. Type a line in the box at the bottom and press **Create**. Use **Value** to insert a live value such as the time or your heart rate.
+3. Press **Show now** on the line. The Preview updates at once.
+4. Turn on **Auto-cycle** in the Live panel to rotate through your set. See the [Status and Away Guide](Status-and-Away-Guide).
+
+</details>
 
 ## Troubleshooting
 
-- **Nothing shows in VRChat.** Check that **Enabled** is on under **OSC**, that the **Chatbox** switch in the header is on, and that the Preview is not empty. See the [Troubleshooting Guide](Troubleshooting-Guide).
-- **The wizard cannot find VRChat.** Open VRChat first, turn on OSC, then press **Check again**.
-- **Questions.** See the [FAQ Guide](FAQ-Guide).
+<details>
+<summary><b>Nothing shows in VRChat</b></summary>
 
-Next: [Updates and Settings Guide](Updates-and-Settings-Guide).
+Check that **Enabled** is on under **OSC** in VRChat, that the **Chatbox** switch in the header is on, and that the Preview is not empty. More in the [Troubleshooting Guide](Troubleshooting-Guide).
+
+</details>
+
+<details>
+<summary><b>The wizard cannot find VRChat</b></summary>
+
+Open VRChat first, turn on OSC, then press **Check again**.
+
+</details>
+
+<details>
+<summary><b>The app refuses to update itself</b></summary>
+
+The folder the file sits in cannot be written to. Move the file to a folder your account can write to. No administrator permission is ever asked.
+
+</details>
+
+## Related
+[Updates and Settings](Updates-and-Settings-Guide) · [Troubleshooting](Troubleshooting-Guide) · [FAQ](FAQ-Guide) · [Status and Away](Status-and-Away-Guide) · [Integrations](Integrations-Guide) · [Accounts and keys](Accounts-and-Keys-Guide)

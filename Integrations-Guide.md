@@ -1,89 +1,173 @@
 # Integrations
 
-Every integration in MagicChatbox 1.1 in one place: what it does, and where to read more.
+> **In short:** An integration feeds one thing into your chatbox: the song you play, your clock, your heart rate, the world you are in. The **Integrations** page shows one tile for each. Switch a tile **ON**, check the badge says **In chatbox**, and it appears in VRChat.
 
-![A tile on the Integrations page](images/app/int-weather-live.webp)
-
-## What it does
+| You need | Time | Account |
+|---|---|---|
+| Nothing for the page itself. Some tiles need an app or an account (see the table below) | 1 minute per tile | Depends on the tile |
 
 ![The Integrations page: each integration with its state, chips, Outputs, Settings and switch](images/app/integrations-page.webp)
 
-An integration feeds something into your chatbox: the song you play, your clock, your heart rate, the world you are in. The **Integrations** page shows one tile for each. You switch tiles on, choose where their text appears, and open their settings.
-
-All integrations share the same chatbox line (144 characters). If the line is too long, items lower in your layout are left out first.
+## Quick start
+1. Open **Integrations**.
+2. Find the tile you want (type in **Search integrations**, or use the **All**, **On**, **Needs setup** and **Hidden** filters).
+3. If it shows **Set up {name}**, **Connect {name}** or **{name} needs access**, do that first. For a permission, choose **Allow and turn on**.
+4. Flip the switch to **ON**.
+5. Look at the badge. **In chatbox** means it is in your line. **Not in layout · Add** means click it to add it.
+6. Done: the text shows in VRChat. Open **Settings** on the tile for more options.
 
 ## All integrations
 
-| Integration | What it does | Guide |
-| --- | --- | --- |
-| Status | Save messages in sets, cycle through them, and set an Away message. | [Status](Status-and-Away-Guide) |
-| Avatar link | Reads and writes your avatar's parameters in VRChat over OSC. It sends nothing to the chatbox. | [Avatar link](Avatar-Link-Guide) |
-| Voicemod | Choose a voice, play a sound or use microphone controls. | [Voicemod](Voicemod-Guide) |
-| Window activity | Shows the app in front and whether you are on Desktop or in VR. | [Window activity](Window-Activity-Guide) |
-| Twitch | Shows live status, viewer count and category. | [Twitch](Twitch-Guide) |
-| OBS | Shows stream, recording and scene activity. The panel has scene, recording, streaming and audio controls. | [OBS](OBS-Guide) |
-| TikTok | Shows profile followers, follower gains and optional live activity. | [TikTok](TikTok-Live-Guide) |
-| Discord | Shows who is talking in your Discord voice channel. Can also show VRChat activity on your Discord profile. | [Discord](Discord-Guide) |
-| Spotify | Shows the track, artist and chosen playback details. The panel has playback, progress, volume and the queue. | [Spotify](Spotify-Guide) |
-| osu! | Live scorecard for the song you play, using tosu. | [osu!](Osu-Guide) |
-| VRChat radar | Reads VRChat's log for your world, arrivals, departures and photos. | [VRChat radar](VRChat-Radar-Guide) |
-| Heart rate | Shows your pulse from Pulsoid. Can also send heart-rate values to your avatar over OSC. | [Heart rate](Heart-Rate-Guide) |
-| PC stats | Shows CPU, GPU, memory and other hardware readings. | [PC stats](PC-Stats-Guide) |
-| VR performance | Shows SteamVR frame time, reprojection and spare performance. Runs only in VR. | [VR performance](VR-Guide) |
-| VR gear battery | Shows headset, controller and tracker charge. Runs only in VR. | [VR gear battery](VR-Guide) |
-| Network speed | Shows upload and download rates, session peaks and totals. | [Network speed](PC-Stats-Guide) |
-| Weather | Shows temperature, feels-like, wind and humidity for your chosen location. | [Weather](Time-and-Weather-Guide) |
-| Time | Shows local time and time zone. | [Time](Time-and-Weather-Guide) |
-| Soundpad | Shows the Soundpad clip that is playing. | [Soundpad](Soundpad-Guide) |
-| Scoreboard | Pins chosen totals and rotates the rest through the chatbox. | [Scoreboard](Scoreboard-Guide) |
-| Media link | Uses media playing on your PC, from supported browsers and music apps. | [Media link](Music-and-Media-Guide) |
-| Lyrics | Shows the lyric of the song that is playing. It is a switch on the Spotify and Media link tiles. | [Lyrics](Lyrics-Guide) |
+| Integration | What it does | Account or app needed? | Guide |
+|---|---|---|---|
+| Status | Save messages in sets, cycle through them, and set an Away message. | No | [Status and Away](Status-and-Away-Guide) |
+| Avatar link | Reads and writes your avatar's parameters in VRChat over OSC. Sends nothing to the chatbox. | No | [Avatar link](Avatar-Link-Guide) |
+| Voicemod | Choose a voice, play a sound or use microphone controls. | Voicemod app and a key | [Voicemod](Voicemod-Guide) |
+| Window activity | Shows the app in front and whether you are on Desktop or in VR. | No | [Window activity](Window-Activity-Guide) |
+| Twitch | Shows live status, viewers and category. Can post to your chat. | Twitch ([keys](Accounts-and-Keys-Guide#twitch)) | [Twitch](Twitch-Guide) |
+| OBS | Shows stream, recording and scene. The panel has scene, recording, streaming and audio controls. | OBS Studio, no account ([setup](Accounts-and-Keys-Guide#obs)) | [OBS](OBS-Guide) |
+| TikTok | Shows your followers, gains and optional live activity. | Your TikTok name, no sign-in ([details](Accounts-and-Keys-Guide#tiktok)) | [TikTok](TikTok-Live-Guide) |
+| Discord | Shows who is talking in your voice channel. Can also show VRChat on your Discord profile. | Discord app and account ([keys](Accounts-and-Keys-Guide#discord)) | [Discord](Discord-Guide) |
+| Spotify | Shows the track and artist. The panel has playback, progress, volume and the queue. | Spotify and your own developer app ([keys](Accounts-and-Keys-Guide#spotify)) | [Spotify](Spotify-Guide) |
+| osu! | Live scorecard for the song you play, using tosu. | The tosu app | [osu!](Osu-Guide) |
+| VRChat radar | Reads VRChat's log for your world, arrivals, departures and photos. | No | [VRChat radar](VRChat-Radar-Guide) |
+| Heart rate | Shows your pulse from Pulsoid. Can send heart-rate values to your avatar. | Pulsoid ([keys](Accounts-and-Keys-Guide#pulsoid)) | [Heart rate](Heart-Rate-Guide) |
+| PC stats | Shows CPU, graphics card, memory and temperatures. | No | [PC stats](PC-Stats-Guide) |
+| VR performance | Shows SteamVR frame time, reprojection and spare performance. Runs only in VR. | No | [VR performance](VR-Guide) |
+| VR gear battery | Shows headset, controller and tracker charge. Runs only in VR. | No | [VR gear battery](VR-Guide) |
+| Network speed | Shows upload and download rates, peaks and totals. | No | [Network speed](PC-Stats-Guide) |
+| Weather | Shows temperature, feels-like, wind and humidity for your place. | No | [Weather](Time-and-Weather-Guide) |
+| Time | Shows local time and time zone. | No | [Time](Time-and-Weather-Guide) |
+| Soundpad | Shows the Soundpad clip that is playing. | The Soundpad app | [Soundpad](Soundpad-Guide) |
+| Scoreboard | Pins chosen totals and rotates the rest through the chatbox. | No | [Scoreboard](Scoreboard-Guide) |
+| Media link | Uses whatever Windows says is playing, from browsers and music apps. | No | [Media link](Music-and-Media-Guide) |
+| Lyrics | Shows the line being sung. It is a switch on the Spotify and Media link tiles. | No | [Lyrics](Lyrics-Guide) |
 
-## How the Integrations page shows state
+All integrations share one chatbox line (144 characters). If the line is too long, items lower in your layout are left out first.
 
-Each tile has a name, an **i** button for an explanation, a status line, and a switch.
+## What you can do with it
+- **Turn things on and off** with the tile switch. [See the switch](#how-a-tile-shows-its-state).
+- **Choose where the text appears** under **Outputs**: **Desktop chatbox** and **VR chatbox**.
+- **Hide tiles you never use.** **Hide** only removes the tile; it never switches the integration off.
+- **Search and filter** with **Search integrations** and the **All**, **On**, **Needs setup**, **Hidden** filters (each shows its count).
+- **Reorder** tiles and your chatbox line with **Arrange**. You can hide tiles in bulk and undo.
+- **Feed Reactions.** **Reactions** on a tile makes its readings available to statuses and reactions. See [Reactions](Reactions-Guide).
+- **Read what a tile does** with its **i** button.
 
-**The switch.** **ON** or **OFF** starts or stops the integration. **Hide** only removes the tile. It does not switch the integration off.
+## How a tile shows its state
 
-**The status line** says what the integration is doing. You may see **Off**, **Starting**, **Turning on**, **Stopping**, **Waiting to start**, **Waiting to stop**, **Request refused** with a reason, or **Couldn't save** if a change did not stick. A hidden tile says **Hidden · switched on** or **Hidden · switched off**. Many tiles show a live value instead, such as the current time.
+<details>
+<summary><b>The switch and the status line</b></summary>
 
-**The chatbox badge.**
+**ON** or **OFF** starts or stops the integration. The status line says what it is doing: **Off**, **Starting**, **Turning on**, **Stopping**, **Waiting to start**, **Waiting to stop**, **Request refused** with a reason, or **Couldn't save** if a change did not stick. A hidden tile says **Hidden · switched on** or **Hidden · switched off**. Many tiles show a live value instead, such as the current time.
+
+</details>
+
+<details>
+<summary><b>The chatbox badge</b></summary>
 
 | Badge | Meaning |
-| --- | --- |
+|---|---|
 | In chatbox | The integration has a place in your chatbox layout. |
 | Not in layout · Add | It is on, but not in your layout yet. Click it to add it. |
 | Off in VR / Off in Desktop | It is in your layout, but its text is switched off for the mode you are in. Use **Turn on for VR** or **Turn on for Desktop**. |
 | Works in VR only | The integration runs only in VR. |
 
-**Where its text appears.** Open **Outputs** on a tile for **Desktop chatbox** and **VR chatbox**. These choose when the text appears. They do not start or stop the integration. **Reactions** makes readings available to statuses and reactions, separate from the text lines.
+</details>
 
-**Chips and buttons.**
+<details>
+<summary><b>Chips and buttons</b></summary>
+
+![A tile with its chips: Media link with LYRICS and BRIEFLY](images/app/int-media-link-tile.webp)
 
 | Chip or button | Meaning |
-| --- | --- |
+|---|---|
 | VR ONLY | Available in VR mode. |
 | NEW | The tile arrived since you last looked. |
 | Set up {name} | The integration needs setup. |
 | Fix {name} | Something needs fixing. |
 | Connect Spotify, Connect Twitch, Connect OBS, Connect Discord, Connect Pulsoid, Add a Voicemod key | Sign in or add the key it needs. |
-| {name} needs access, with **Allow and turn on** and **Not now** | It needs a permission. **Allow and turn on** records the permission and starts it. **Not now** changes nothing. |
+| {name} needs access, with **Allow and turn on** and **Not now** | It needs a permission. **Allow and turn on** records it and starts the tile. **Not now** changes nothing. |
 | Open Privacy and safety | Go to the permission settings. |
 | Settings, Panel | Open its options or its live panel. |
 
-**Finding things.** Use **Search integrations**, or filter by **All**, **On**, **Needs setup** and **Hidden**. Each filter shows its count. **Arrange** lets you set the order of tiles and of your chatbox line, hide tiles in bulk, and undo. Hiding never changes a switch.
+</details>
 
-## Tips
+## Recipes
 
-- Permissions can be changed at any time under **Privacy and safety**.
-- Switch off tiles you do not use. They free up room on your chatbox line.
-- If a tile says it cannot run in your mode, nothing is wrong. Your saved choices are kept.
+<details>
+<summary><b>Show your music and the words, only in VR</b></summary>
+
+1. Switch **Media link** (or **Spotify**) to **ON**.
+2. On the same tile, switch the **LYRICS** chip on.
+3. Open **Outputs** and turn **Desktop chatbox** off, **VR chatbox** on.
+4. Check the badge says **In chatbox**. See [Lyrics](Lyrics-Guide).
+
+</details>
+
+<details>
+<summary><b>Keep the chatbox short with a tidy order</b></summary>
+
+1. Open **Arrange**.
+2. Drag the one or two items you care about most to the top.
+3. Hide the tiles you do not use.
+4. Items at the bottom are cut first when the line is full.
+
+</details>
+
+<details>
+<summary><b>Stream status plus a Discord call</b></summary>
+
+1. Switch on **Twitch** (or **OBS**) and **Discord**. Connect each if the tile asks you to.
+2. Set **Outputs** for each to **Desktop chatbox**.
+3. See [Twitch](Twitch-Guide), [OBS](OBS-Guide) and [Discord](Discord-Guide).
+
+</details>
+
+<details>
+<summary><b>React to a tile</b></summary>
+
+1. Leave **Reactions** on for the tile you want (for example **Heart rate**).
+2. Open [Reactions](Reactions-Guide) and make a rule that uses its reading.
+
+</details>
 
 ## Troubleshooting
 
-| Problem | What to try |
-| --- | --- |
-| A tile is on but nothing shows in the chatbox | Check the badge. It may say **Not in layout · Add** or **Off in VR** or **Off in Desktop**. |
-| A tile says it needs access | Choose **Allow and turn on**, or open **Privacy and safety**. |
-| A tile is missing | It may be hidden. Use the **Hidden** filter and **Unhide**. |
-| The line is too long | Items lower in your **Arrange** order are left out first. Reorder them or switch some off. |
+<details>
+<summary><b>A tile is on but nothing shows in the chatbox</b></summary>
+
+Check the badge. It may say **Not in layout · Add** or **Off in VR** or **Off in Desktop**. Fix that first.
+
+</details>
+
+<details>
+<summary><b>A tile says it needs access</b></summary>
+
+Choose **Allow and turn on**, or open **Privacy and safety**. You can change permissions at any time. See [Privacy and permissions](Privacy-and-Permissions).
+
+</details>
+
+<details>
+<summary><b>A tile is missing</b></summary>
+
+It may be hidden. Use the **Hidden** filter and **Unhide**.
+
+</details>
+
+<details>
+<summary><b>The line is too long</b></summary>
+
+Items lower in your **Arrange** order are left out first. Reorder them or switch some off.
+
+</details>
+
+<details>
+<summary><b>A tile says it cannot run in your mode</b></summary>
+
+Nothing is wrong. Some tiles run only in VR. Your saved choices are kept.
+
+</details>
+
+## Related
+[Getting started](Getting-Started-Guide) · [Reactions](Reactions-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide)

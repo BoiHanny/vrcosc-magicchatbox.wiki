@@ -1,89 +1,90 @@
-# Spotify Guide
+# Spotify
 
-Connect your own Spotify account to show what you are playing, with extras Windows does not know: liked songs, explicit marks, shuffle, repeat and the speaker.
+> **In short:** Shows what you play in Spotify in your chatbox, with extras Windows does not know: liked songs, explicit mark, shuffle, repeat and volume. You also get a Spotify panel with the cover and playback buttons.
 
-![The Spotify line in the chatbox](images/app/int-spotify-line.webp)
+| You need | Time | Account |
+|---|---|---|
+| Spotify, and a free Spotify developer app of your own (Premium needed for the playback buttons) | 10 minutes | [Spotify](Accounts-and-Keys-Guide#spotify) |
 
-## What it does
+![The Spotify line](images/app/int-spotify-line.webp)
 
-- Reads your Spotify playback and writes a line in your chatbox from a template you can edit.
-- Shows details only Spotify has: whether you liked the track, whether it is explicit, shuffle, repeat, volume and the device.
-- Gives you a Spotify panel inside MagicChatbox with the cover, progress, volume and playback buttons.
-- Lets you choose exactly which details may leave your PC.
+> No Premium, or no wish to sign in? Use **Media link** instead. It follows whatever Windows plays and needs no account. See [Music and Media](Music-and-Media-Guide).
 
-> [!NOTE]
-> The app says: "Spotify needs a Spotify Premium account and your own Client ID." No Premium? Use Media link instead. It follows whatever Windows is playing and needs no sign-in. See the [Music and Media Guide](Music-and-Media-Guide).
+## Quick start
+1. Open **Options**, **Spotify**, **Connect**. Allow **Internet Access** in **Privacy and safety** first.
+2. Under **Return address** press **Copy**. It is `http://127.0.0.1:7387/callback/`.
+3. In the Spotify Developer Dashboard create an app. Paste the address into **Redirect URIs** exactly as shown (keep `127.0.0.1` and the final slash), then **Add** and **Save**.
+4. Copy the app's **Client ID** (it is not a password). Paste it into **Client ID** in MagicChatbox.
+5. Press **Connect Spotify** and say yes in your browser.
+6. Press **Check connection**.
+7. Done: the page says **Connected** and **Verified**, and the line appears in your chatbox while you play.
 
-## Set it up
+If you do nothing, the sign-in stops waiting after two minutes and nothing changes. Spotify asks to read your playback and what is playing, change playback, and read and change your saved tracks. Tokens are stored encrypted for your Windows account.
 
-MagicChatbox does not ship with a Spotify login, so you make a free Spotify app of your own. The setup has three steps and appears on the **Connect** tab.
+## What you can do with it
+- **Edit the line**: a template with placeholders such as `{title}` and `{artist}`, or a ready-made preset. [See The line](#the-line)
+- **Choose what may leave your PC**: every detail has its own consent switch. [See What it may say](#what-it-may-say)
+- **Hide it with one switch** while streaming.
+- **Party mode**: a separate line that can name the next song in the queue.
+- **Progress bar**: times or a bar shared with Media link.
+- **Spotify panel**: cover, progress, volume, **Previous**, **Play**/**Pause**, **Next**, **Shuffle**, **Repeat**, **Like**, **Open in Spotify**, **Refresh**. Playback buttons need Premium.
+- **Lyrics** for the song: see [Lyrics](Lyrics-Guide).
 
-1. Open **Options** and then **Spotify**. Turn on the Spotify tile in **Integrations** if it is off.
-2. Allow **Internet Access** in **Privacy and safety**. The Spotify account connection is separate from this permission. If it is off, the page says "Internet access is off, so Spotify was not asked."
-3. Under **Return address**, press **Copy**. The address is `http://127.0.0.1:7387/callback/`.
-4. Open the Spotify Developer Dashboard and create an app. Paste the return address into **Redirect URIs** exactly as shown. Keep `127.0.0.1` and the slash at the end, then press **Add** and **Save**.
-5. Copy your app's **Client ID**. It is not a password.
-6. Back in MagicChatbox, paste it into **Client ID** and press **Connect Spotify**.
-7. Your browser opens. Say yes to the permission request.
-8. Return to MagicChatbox. The page shows **Connected** and "Your Spotify account is connected." If you do nothing, the connection stops waiting after two minutes and nothing changes.
-9. Press **Check connection** to confirm playback access. It reports **Verified** when it works.
-
-Spotify asks for permission to read your playback and what is playing, change playback, and read and change your saved tracks. The sign-in tokens are stored encrypted for your Windows account.
-
-## The Spotify panel
-
-Open the Spotify tile to see **Now playing**: cover, title, artist, progress, volume and these buttons. The playback buttons need Spotify Premium.
-
-- **Previous**, **Play** / **Pause**, **Next**
-- **Shuffle** and **Repeat** (repeat off, repeat all, repeat one)
-- **Like**, to like or unlike the track
-- **Open in Spotify** and **Refresh**
-- A volume slider. Volume changes when you release the slider.
-
-## Settings
-
-![Options, Spotify: the line](images/app/set-spotify-line.webp)
-
-![Options, Spotify: connect](images/app/set-spotify.webp)
-
-Find these under **Options** and then **Spotify**. The page has four tabs: **Connect**, **The line**, **What it may say** and **Panel and timing**. Changes save as you make them.
+## Settings, tab by tab
+Open **Options** then **Spotify**. Four tabs: **Connect**, **The line**, **What it may say**, **Panel and timing**. Changes save as you make them.
 
 ### Connect
+<details>
+<summary><b>Connect</b>: sign in, check, sign out</summary>
+
+![Options, Spotify, Connect](images/app/t-spotify--connect.webp)
 
 | Setting | What it does | Default |
 |---|---|---|
 | Client ID | The Client ID of your Spotify app. | Empty |
 | Connect Spotify | Starts the sign-in in your browser. | |
 | Check connection | Confirms Spotify playback access. | |
-| Disconnect Spotify | Signs out, forgets the saved key and turns off the Spotify line. Your Client ID is kept. It asks first. | |
+| Disconnect Spotify | Signs out, forgets the saved key and turns off the Spotify line. Your Client ID is kept. Asks first. | |
 | Connect again by itself when MagicChatbox starts | Reuses the key Spotify already gave, so you do not press Connect each time. | On |
+| Reset Spotify... | Restores Spotify settings. Sign-in, Client ID, keys and settings shared with Media link are kept. | |
+
+</details>
 
 ### The line
+<details>
+<summary><b>The line</b>: the template, icons and fallback texts</summary>
+
+![Options, Spotify, The line](images/app/t-spotify--the-line.webp)
 
 | Setting | What it does | Default |
 |---|---|---|
-| What to do (when Spotify and Media link are both on) | **Use Spotify and skip Media link**, or **Allow both**. | Use Spotify and skip Media link |
-| The line | Your template. Words in curly brackets change as the song plays. Everything else is sent as typed. | `{play_icon} {artist} - {title} {liked_icon} {explicit_icon}` |
-| Put in | Buttons that add `{title}`, `{artist}`, `{album}`, `{play_icon}`, `{progress}`, `{queue}` and `{separator}` to the line. | |
-| Or start from a ready-made line | Fills the line with a preset you can edit. | |
-| And when Party mode is on | The template used in Party mode. | `{play_icon} DJ: {title} - {artist} {queue}` |
-| Playing: {play_icon} | The icon for a playing song. | ▶ |
-| Paused: {play_icon} | The icon for a paused song. | ⏸ |
+| Music text card | Music layout, one or two lines, what happens when a line is full. Shared with Media link; see [Music and Media](Music-and-Media-Guide#basics). | |
+| What to do (Spotify and Media link both on) | **Use Spotify and skip Media link**, or **Allow both**. | Use Spotify and skip Media link |
+| The line | Your template. Words in curly brackets change as the song plays; the rest is sent as typed. | `{play_icon} {artist} - {title} {liked_icon} {explicit_icon}` |
+| Put in | Buttons that add `{title}`, `{artist}`, `{album}`, `{play_icon}`, `{progress}`, `{queue}`, `{separator}`. | |
+| Or start from a ready-made line | Fills the line with a preset: **Compact**, **Rich**, **MediaLink style**, **Compact Seekbar**, **Album**, **Controls**, **Party/DJ**, **Minimal**. The two with a bar need the progress bar mode. | |
+| And when Party mode is on | Template used in Party mode. | `{play_icon} DJ: {title} - {artist} {queue}` |
+| Playing: {play_icon} | Icon for a playing song. | ▶ |
+| Paused: {play_icon} | Icon for a paused song. | ⏸ |
 | Explicit: {explicit_icon} | The explicit mark. | 🅴 |
-| Liked / Not liked: {liked_icon} | The marks for liked and not liked. | ♥ and ♡ |
-| Between pieces: {separator} | The text between the pieces. | |
-| Say this when not connected | Takes the place of the song while Spotify is not connected. Blank says nothing. | Blank |
+| Liked / Not liked: {liked_icon} | Marks for liked and not liked. | ♥ and ♡ |
+| Between pieces: {separator} | Text between the pieces. | |
+| Say this when not connected | Replaces the song while not connected. Blank says nothing. | Blank |
 | ...when nothing is playing | Text for no playback. | Spotify: nothing playing |
 | ...when paused | Replaces the song details while paused. | Spotify paused |
-| ...when hiding what you play | Text used while privacy hiding is on. | Hidden |
+| ...when hiding what you play | Text while privacy hiding is on. | Hidden |
 
-The ready-made lines are **Compact**, **Rich**, **MediaLink style**, **Compact Seekbar**, **Album**, **Controls**, **Party/DJ** and **Minimal**. The two with a progress bar need the progress bar mode.
+All placeholders: `{title}`, `{artist}`, `{album}`, `{device}`, `{play_icon}`, `{explicit_icon}`, `{liked_icon}`, `{shuffle_icon}`, `{repeat_icon}`, `{progress}`, `{seekbar}`, `{elapsed}`, `{duration}`, `{remaining}`, `{queue}`.
 
-The **Music text** card on this tab is shared with Media link. It sets the music layout, one or two lines, and what happens when a line is full. See the [Music and Media Guide](Music-and-Media-Guide).
+</details>
 
 ### What it may say
+<details>
+<summary><b>What it may say</b>: consent per detail, hiding, progress</summary>
 
-The table has two columns. **May leave my PC** is the consent switch. **In my line** is whether the line uses it. For rows with two switches, both must be on. "No switch" means that column has no separate setting.
+![Options, Spotify, What it may say](images/app/t-spotify--what-it-may-say.webp)
+
+Two columns: **May leave my PC** (consent) and **In my line** (use). For rows with two switches both must be on. "No switch" means that column has none.
 
 | Row | May leave my PC | In my line |
 |---|---|---|
@@ -96,66 +97,132 @@ The table has two columns. **May leave my PC** is the consent switch. **In my li
 | How far through | No switch | Off |
 | Explicit mark, Whether you liked it, Shuffle mark, Repeat mark | No switch | On |
 
-The speaker is off by default because the device name can reveal where you are.
+The speaker is off by default because a device name can reveal where you are.
 
 | Setting | What it does | Default |
 |---|---|---|
-| Hide it all for now, and say the words above instead | Swaps the song name, artist, album and speaker for the hidden words. | Off |
+| Hide it all for now, and say the words above instead | Swaps song, artist, album and speaker for the hidden words. | Off |
 | Only show the song when it changes | Shows the line briefly after each song change. | Off |
-| Hide it again after | Seconds each new song stays on the line. | 25 seconds |
-| Use the Party mode line instead, for when you are the one picking the music | Uses the Party template and also asks Spotify what is coming up next, so `{queue}` can name it. | |
+| Hide it again after | Seconds a new song stays on the line. | 25 seconds |
+| Use the Party mode line instead, for when you are the one picking the music | Uses the Party template and also asks Spotify for the queue so `{queue}` can name the next song. | |
 | How to show it | **Nothing**, **The times, as plain text**, **Just the times, in small raised digits** or **A progress bar**. | Small raised digits |
-| Which progress bar | Spotify shares its progress bars with Media link. Needs the progress bar mode. | |
-| Use a shorter progress bar when the line runs out of room | Shrinks the times and bar before any song details are dropped. | On |
+| Which progress bar | Shared with Media link. Needs the progress bar mode. | |
+| Use a shorter progress bar when the line runs out of room | Shrinks times and bar before song details are dropped. | On |
+
+</details>
 
 ### Panel and timing
+<details>
+<summary><b>Panel and timing</b>: the in-app panel and how often to ask Spotify</summary>
 
-These change the panel inside the app. They do not change your chatbox.
+![Options, Spotify, Panel and timing](images/app/t-spotify--panel-and-timing.webp)
 
-| Setting | What it does |
-|---|---|
-| Show how far through | Shows the times and bar in the panel. |
-| Show which speaker or phone | Shows the device in the panel. |
-| Show the play and skip buttons | Shows the transport buttons. They need Premium. |
-| Show the volume slider | Shows the volume slider. It needs Premium. |
-| While something is playing, every | How often Spotify is asked while music plays. 2 to 120 seconds. Default 5. |
-| Otherwise, every | How often it asks when nothing plays. 5 to 600 seconds. Default 30. |
+These change the panel inside the app, not your chatbox.
 
-**Reset Spotify...** restores the Spotify settings. Your sign-in, Client ID, keys and settings shared with Media link are kept.
+| Setting | What it does | Default |
+|---|---|---|
+| Show how far through | Times and bar in the panel. | On |
+| Show which speaker or phone | Device in the panel. | On |
+| Show the play and skip buttons | Transport buttons. Need Premium. | On |
+| Show the volume slider | Volume slider. Needs Premium. Applies when you release it. | On |
+| While something is playing, every | How often Spotify is asked while music plays (2 to 120 seconds). | 5 seconds |
+| Otherwise, every | How often it asks when nothing plays (5 to 600 seconds). | 30 seconds |
+
+</details>
 
 ## What gets sent
+<details>
+<summary>Chatbox lines and avatar parameters</summary>
 
-**Chatbox.** Your template, filled in with the pieces you allowed. The placeholders you can use are `{title}`, `{artist}`, `{album}`, `{device}`, `{play_icon}`, `{explicit_icon}`, `{liked_icon}`, `{shuffle_icon}`, `{repeat_icon}`, `{progress}`, `{seekbar}`, `{elapsed}`, `{duration}`, `{remaining}` and `{queue}`.
+**Chatbox.** Your template filled with the pieces you allowed.
 
 **Avatar parameters.** None. Spotify only writes chatbox text.
 
-**To Spotify.** Sign-in requests, then reads of your playback, profile, queue, library and devices. When you press a button, playback commands, volume, shuffle and repeat, and track IDs for liking. While you sign in, MagicChatbox listens on this PC only (127.0.0.1, port 7387) for the answer your browser sends back.
+**To Spotify.** Sign-in requests, then reads of your playback, profile, queue, library and devices. When you press a button: playback commands, volume, shuffle, repeat, and track IDs for liking. While you sign in, MagicChatbox listens on this PC only (127.0.0.1, port 7387) for the answer your browser sends back.
 
-**Saved.** Your Client ID and your sign-in tokens, encrypted for your Windows account.
+**Saved.** Your Client ID and sign-in tokens, encrypted for your Windows account.
 
-## Tips
+</details>
 
-- Want a media-link look? Pick the **MediaLink style** preset.
-- Streaming to others? Use **Hide it all for now, and say the words above instead** to hide the song with one switch.
-- Fewer requests to Spotify: make the two check intervals longer.
-- The tile's **Desktop** and **VR** chips choose where its line appears.
+## Recipes
+<details>
+<summary><b>Stream-safe music in one switch</b></summary>
+
+1. On **What it may say**, set the hidden words under **The line** (**...when hiding what you play**), for example "Hidden".
+2. Turn on **Hide it all for now, and say the words above instead** when you go live.
+3. Done: nothing about the song leaves your PC until you switch it off.
+
+</details>
+
+<details>
+<summary><b>DJ line that names the next song</b></summary>
+
+1. On **The line**, pick the **Party/DJ** ready-made line.
+2. On **What it may say**, turn on **Use the Party mode line instead, for when you are the one picking the music**.
+3. Queue songs in Spotify.
+4. Done: the chatbox shows what plays and what comes next.
+
+</details>
+
+<details>
+<summary><b>Song, seek bar and lyrics</b></summary>
+
+1. On **What it may say**, set **How to show it** to **A progress bar** and pick one under **Which progress bar**.
+2. Open [Lyrics](Lyrics-Guide) and turn on **Follow Spotify**.
+3. Give the music and Lyrics items their own rows in Composer.
+4. Done: title, bar and the line being sung.
+
+</details>
 
 ## Troubleshooting
+<details>
+<summary><b>Enter your Spotify Client ID first.</b></summary>
 
-| What you see | What to do |
-|---|---|
-| Enter your Spotify Client ID first. | Paste your Client ID, then press **Connect Spotify**. |
-| Spotify rejected the redirect URI | Add the return address exactly as shown, with `127.0.0.1` and the slash at the end. Remove any older `localhost` entry. |
-| Spotify doesn't recognise this Client ID | Copy it again from your app in the Spotify Developer Dashboard. |
-| Your browser did not open | Open it and press **Connect Spotify** again. |
-| Spotify approval wasn't finished in time | Finish it in the tab that opened, then try again. |
-| Couldn't open the local callback | Another program may use port 7387. Close other copies of MagicChatbox and try again. |
-| Spotify's redirect failed the security check | Close other pending Spotify approval tabs and try again. |
-| You declined the Spotify permission request | Press **Connect Spotify** and accept it this time. |
-| Internet access is off | Allow **Internet Access** in **Privacy and safety**, then connect again. |
-| Spotify token expired. Reconnect Spotify. | Press **Connect Spotify** again. |
-| Playback needs Spotify Premium | The buttons need Premium. The line still works without them. |
-| No active Spotify device found. | Open Spotify on a device and start a song. |
-| Spotify rate limited this action. | Wait a moment. Sync pauses briefly and then retries. |
-| Spotify is temporarily unreachable. | MagicChatbox retries by itself shortly. |
-| Last known track, not a live reading. | Check the connection on the Connect tab. |
+Paste your Client ID, then press **Connect Spotify**.
+
+</details>
+
+<details>
+<summary><b>Spotify rejected the redirect URI / does not recognise this Client ID</b></summary>
+
+Add the return address exactly as shown, with `127.0.0.1` and the slash at the end, and remove any older `localhost` entry. Copy the Client ID again from your app in the dashboard.
+
+</details>
+
+<details>
+<summary><b>The browser did not open, approval timed out, or the callback could not open</b></summary>
+
+Press **Connect Spotify** again and finish in the tab that opens. If port 7387 is taken, close other copies of MagicChatbox. Close other pending Spotify approval tabs if you see the security check message.
+
+</details>
+
+<details>
+<summary><b>You declined the permission request, or Internet access is off</b></summary>
+
+Press **Connect Spotify** and accept. Allow **Internet Access** in **Privacy and safety**, then connect again.
+
+</details>
+
+<details>
+<summary><b>Spotify token expired. Reconnect Spotify.</b></summary>
+
+Press **Connect Spotify** again.
+
+</details>
+
+<details>
+<summary><b>Playback needs Spotify Premium / No active Spotify device found</b></summary>
+
+The buttons need Premium; the line works without them. Open Spotify on a device and start a song.
+
+</details>
+
+<details>
+<summary><b>Rate limited, unreachable, or "Last known track, not a live reading"</b></summary>
+
+Wait a moment: MagicChatbox retries by itself. Check the connection on the **Connect** tab. Longer check intervals mean fewer requests.
+
+</details>
+
+## Related
+[Music and Media](Music-and-Media-Guide) · [Lyrics](Lyrics-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#spotify) · [Privacy and permissions](Privacy-and-Permissions)
