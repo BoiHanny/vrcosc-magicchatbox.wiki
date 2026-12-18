@@ -15,7 +15,7 @@
 
 | Permission | Used by | What it allows |
 |---|---|---|
-| **Internet Access** | Spotify, Twitch, TikTok Live, Heart Rate, Lyrics lookup, Weather, Discord, voice and AI providers, webhooks | Making network requests to the services you use |
+| **Internet Access** | Spotify, Twitch, Heart Rate, Lyrics lookup, Weather, Discord, voice and AI providers, webhooks | Making network requests to the services you use |
 | **Media Session** | Media link, Lyrics | Reading what Windows reports as playing (title, artist, timing) |
 | **Window Activity** | Window activity | Reading the front window and the program that owns it |
 | **AFK Sensor** | Status and Away | Noticing that you have stopped using the PC |
@@ -42,7 +42,7 @@ Most permissions read local sensors, local files or programs on your PC, and wha
 | **Update download** | When you update. Installing and restarting always needs your action | This project's own GitHub releases. The file is checked against its published checksum and signature before it is installed |
 | **Lyrics lookup** | While lyrics follow Spotify or Media link and **Internet Access** is allowed | LRCLIB (lrclib.net) receives the track title and artist, and the album and length when known. It also sees your IP address. Without Internet Access only your own .lrc files are used |
 | **Voice and AI** | Only when you pick that provider for that job | The provider you chose (for example OpenAI, DeepL, Deepgram, ElevenLabs, Azure Speech, AssemblyAI, Gemini, Grok or Anthropic) receives what that job needs: the text, or the microphone audio or audio file you send it. Its own terms apply. Ollama and LM Studio run on this PC |
-| **Services you connect** | Spotify, Twitch, TikTok Live, Discord, Pulsoid and the others, when you turn them on with Internet Access allowed | That service, under its own terms |
+| **Services you connect** | Spotify, Twitch, Discord, Pulsoid and the others, when you turn them on with Internet Access allowed | That service, under its own terms |
 | **Your own webhooks** | When a reaction you set up fires | The web address you typed |
 
 Internet Access does not mean everything is shared. Each feature only contacts its own service.
