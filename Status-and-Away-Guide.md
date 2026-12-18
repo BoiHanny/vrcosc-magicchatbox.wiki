@@ -79,6 +79,10 @@ Type `\n` for a new line. **Save to a file** and **Load from a file** share a wa
 
 ## Settings: Status
 
+![Options, Away](images/app/set-away.webp)
+
+![Options, Status](images/app/set-status.webp)
+
 These are on the Status options page.
 
 | Setting | What it does |

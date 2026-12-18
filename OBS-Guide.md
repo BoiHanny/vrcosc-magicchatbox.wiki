@@ -25,6 +25,8 @@ If OBS runs on the same PC and uses the default port, you do not need to change 
 
 ## Settings
 
+![Options, OBS](images/app/set-obs.webp)
+
 | Setting | What it does | Default |
 |---|---|---|
 | OBS Studio on or off | Master switch. It also controls the tile. Off means nothing from OBS reaches the chatbox. | Off |

@@ -225,6 +225,8 @@ If avatar access is off, "reactions that use your avatar wait. Everything else w
 
 ## Settings
 
+![The Reactions page with one reaction](images/app/reactions-page.webp)
+
 | Setting | What it does |
 |---|---|
 | Privacy: **Let reactions start from what I say** | Lets the "I say a phrase" event start reactions. |

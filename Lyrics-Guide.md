@@ -32,6 +32,10 @@ MagicChatbox checks your own folder first, then asks LRCLIB, a free lyrics datab
 
 ## Settings
 
+![Options, Lyrics: sources](images/app/set-lyrics-sources.webp)
+
+![Options, Lyrics: how it looks](images/app/set-lyrics-look.webp)
+
 Find these under **Options** and then **Lyrics**. The page has three tabs: **Players and timing**, **How it looks** and **Sources**. Changes save as you make them.
 
 ### Players and timing

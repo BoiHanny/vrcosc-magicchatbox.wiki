@@ -6,6 +6,8 @@ Every integration in MagicChatbox 1.1 in one place: what it does, and where to r
 
 ## What it does
 
+![The Integrations page: each integration with its state, chips, Outputs, Settings and switch](images/app/integrations-page.webp)
+
 An integration feeds something into your chatbox: the song you play, your clock, your heart rate, the world you are in. The **Integrations** page shows one tile for each. You switch tiles on, choose where their text appears, and open their settings.
 
 All integrations share the same chatbox line (144 characters). If the line is too long, items lower in your layout are left out first.

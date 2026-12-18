@@ -42,6 +42,10 @@ Open the Spotify tile to see **Now playing**: cover, title, artist, progress, vo
 
 ## Settings
 
+![Options, Spotify: the line](images/app/set-spotify-line.webp)
+
+![Options, Spotify: connect](images/app/set-spotify.webp)
+
 Find these under **Options** and then **Spotify**. The page has four tabs: **Connect**, **The line**, **What it may say** and **Panel and timing**. Changes save as you make them.
 
 ### Connect

@@ -4,6 +4,12 @@ Keep MagicChatbox up to date, and find the settings for language, the tray, shor
 
 ## What it does
 
+![Options, Backup and recovery](images/app/set-backup.webp)
+
+![Options, Appearance: the app looks](images/app/set-appearance.webp)
+
+![Options, General: language, chatting, window and tray](images/app/set-general.webp)
+
 Everything on this page lives in **Options**. The pages in the list are **General**, **VRChat connection**, **Appearance**, **Hotkeys**, **Privacy and safety**, **Backup and recovery** and **Updates**, plus the pages for the chatbox and the integrations.
 
 Press **Ctrl+F** in Options (or use **Search settings**) to find a setting by name. Try a word like `language`, `tray`, `update` or `hotkeys`.

@@ -35,6 +35,10 @@ Both live on the [Integrations page](Integrations-Guide) as separate tiles. Both
 
 ## Settings
 
+![Options, Weather](images/app/set-weather.webp)
+
+![Options, Time](images/app/set-time.webp)
+
 ### Time
 
 | Setting | What it does |

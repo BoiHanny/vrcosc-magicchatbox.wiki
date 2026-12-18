@@ -26,6 +26,8 @@ On the tile, **APP IN VR** includes the app name while you are in VR.
 
 ## Settings
 
+![Options, Window activity](images/app/set-window-activity.webp)
+
 ### What people see
 
 | Setting | What it does |

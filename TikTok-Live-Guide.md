@@ -33,6 +33,9 @@ TikTok has two parts that you can use together or on their own.
 
 ## Settings
 
+
+![Options, TikTok Live](images/app/set-tiktok.webp)
+
 ### Profile tab
 
 | Setting | What it does | Default |

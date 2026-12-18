@@ -35,6 +35,8 @@ Open the tile for three areas. Use the chips on the tile to turn **Voice**, **So
 
 ## Settings
 
+![Options, Voicemod](images/app/set-voicemod.webp)
+
 Find these under **Options** and then **Voicemod**. Changes save as you make them.
 
 | Setting | What it does | Default |

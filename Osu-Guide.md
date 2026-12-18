@@ -22,6 +22,8 @@ MagicChatbox reconnects when tosu or osu! starts later. While it waits the tile 
 
 ## Settings
 
+![Options, osu!: style](images/app/set-osu-style.webp)
+
 ### Connect
 
 | Setting | What it does |

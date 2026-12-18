@@ -37,6 +37,8 @@ Open the tile to see the **Sources** list. Every player that reports to Windows 
 
 ## Settings
 
+![Options, Media link: progress bar](images/app/set-media-progress.webp)
+
 Find these under **Options** and then **Media link**. The page has two tabs, **Basics** and **Progress bar**. Changes save as you make them.
 
 ### Basics

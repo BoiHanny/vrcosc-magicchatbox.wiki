@@ -44,6 +44,8 @@ If the Scoreboard does not fit next to the rest of your chatbox, later figures w
 
 ## Settings
 
+![Options, Scoreboard](images/app/set-scoreboard.webp)
+
 | Setting | What it does |
 |---|---|
 | Show in chatbox | Shows the lineup in your chatbox. Same as the tile switch. |

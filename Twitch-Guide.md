@@ -31,6 +31,10 @@ Your Client ID and access key are saved encrypted for your Windows account and a
 
 ## Settings
 
+![Options, Twitch: chatbox line](images/app/set-twitch-line.webp)
+
+![Options, Twitch: connect](images/app/set-twitch.webp)
+
 ### Connect tab
 
 | Setting | What it does |

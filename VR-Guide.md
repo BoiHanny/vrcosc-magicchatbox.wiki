@@ -34,6 +34,10 @@ You can set your choices before you start SteamVR. They are kept.
 
 ## Settings
 
+![Options, VR gear battery](images/app/set-vr-battery.webp)
+
+![Options, VR performance](images/app/set-vr-performance.webp)
+
 ### VR performance
 
 | Setting | What it does |

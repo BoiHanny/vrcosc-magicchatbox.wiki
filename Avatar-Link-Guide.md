@@ -39,6 +39,8 @@ If VRChat is on another PC on your home network, turn on the switch for connecti
 
 ## Settings
 
+![Options, Avatar access](images/app/set-avatar-access.webp)
+
 ### Avatar access
 
 | Setting | What it does |

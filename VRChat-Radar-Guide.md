@@ -28,6 +28,8 @@ It can also flash a parameter on your avatar when you take a photo.
 
 ## Settings
 
+![Options, VRChat radar: lines](images/app/set-radar-lines.webp)
+
 ### Start
 
 | Setting | What it does |

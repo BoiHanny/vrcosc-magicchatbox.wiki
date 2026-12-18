@@ -96,6 +96,10 @@ In the **Hidden words and worlds** options, **Words to hide** turns a word on yo
 
 ## Settings
 
+![Options, Chatbox editor](images/app/set-chatbox-editor.webp)
+
+![Options, Chatting](images/app/set-chatting.webp)
+
 These are on the **Chatting** options page.
 
 | Setting | What it does |

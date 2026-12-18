@@ -167,6 +167,14 @@ For typed or dictated messages, use the send options in Chat instead (**Translat
 
 ## Settings
 
+![Options, Soundboard](images/app/set-soundboard.webp)
+
+![Options, Accounts and downloads](images/app/set-voice-accounts.webp)
+
+![Options, Voice: what happens when I speak](images/app/set-voice.webp)
+
+![Voice, Quick setup: Live captions, Speak aloud or Speak to type](images/app/voice-quick-setup.webp)
+
 | Setting | What it does |
 |---|---|
 | Microphone | The microphone MagicChatbox listens to. **Refresh audio devices** reloads the list. |

@@ -31,6 +31,10 @@ Both send plain text to your chatbox. Neither sends avatar parameters. They read
 
 ## Settings
 
+![Options, Network speed](images/app/set-network.webp)
+
+![Options, PC stats](images/app/set-pc-stats.webp)
+
 ### PC stats: The line
 
 | Setting | What it does |

@@ -96,6 +96,10 @@ MagicChatbox decides whether you are in VR or on the desktop and shows the match
 
 ## Settings
 
+![Options, VRChat connection: live connection checks](images/app/set-vrchat-connection.webp)
+
+![The MagicChatbox main window: pages along the top, the Status list and the Live panel on the right](images/app/main-window.webp)
+
 | Setting | What it does |
 |---|---|
 | **Chatbox** switch (header) | Turns chatbox text on or off. |

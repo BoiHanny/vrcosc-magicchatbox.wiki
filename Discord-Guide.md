@@ -39,6 +39,10 @@ While you sign in, MagicChatbox listens on your own PC only, at `http://localhos
 
 ## Settings
 
+![Options, Discord: profile](images/app/set-discord-profile.webp)
+
+![Options, Discord](images/app/set-discord.webp)
+
 ### Connect tab
 
 | Setting | What it does |

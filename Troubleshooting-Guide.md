@@ -41,6 +41,8 @@ If you changed the box view, it may show only a dot (**Minimal**) or nothing (**
 
 ## Settings
 
+![Options, VRChat connection: live connection checks](images/app/set-vrchat-connection.webp)
+
 | Setting | Where | What to check |
 |---|---|---|
 | **VRChat is running on another device** | Options, VRChat connection | Leave it **off** for PC VRChat, including Quest Link, Air Link and Virtual Desktop. Turn it on only if you launch VRChat directly on a Quest or on another PC. |
