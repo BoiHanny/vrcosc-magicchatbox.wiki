@@ -1,6 +1,6 @@
 # Window Activity
 
-> **In short:** Tells your chatbox which app is in front, for example `On desktop ⁱⁿ Firefox`, without giving away what is inside it. You decide about titles, private apps and rewrite rules.
+> **In short:** Tells your chatbox which app is in front, for example `On desktop ⁱⁿ Firefox`, and, only if you turn titles on, what that window is called. You decide about titles, private apps and rewrite rules.
 
 | You need | Time | Account |
 |---|---|---|
@@ -16,7 +16,7 @@
 5. Done: the chatbox shows `On desktop ⁱⁿ <app>`, and private apps show `🔒 App`.
 
 > [!NOTE]
-> Window titles can reveal file names and who you chat with. Check what the line shows before going into a busy instance. On the tile, **APP IN VR** includes the app name while you are in VR.
+> Window titles can reveal file names and who you chat with. Check what the line shows before going into a busy instance. On the tile, **APP IN VR** includes the app name while you are in VR. Titles of private browser windows (InPrivate, Incognito and similar) are hidden by default; this comes in the next update. Before it, mark your browsers **Private**.
 
 ## What you can do with it
 - **Friendly app names**: Discord, not its file name. [See What people see](#what-people-see).

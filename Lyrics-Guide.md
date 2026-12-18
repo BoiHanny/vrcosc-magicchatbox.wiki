@@ -9,9 +9,9 @@
 ![The Lyrics look](images/app/int-lyrics-look.webp)
 
 ## Quick start
-1. Open **Options**, **Lyrics**, **Players and timing**. Under **Which players to follow** turn on **Follow Spotify**, **Follow Media link**, or both.
+1. Open **Options**, **Lyrics**, **Players and timing**. Under **Which players to follow** check that **Follow Spotify**, **Follow Media link**, or both are on. After the next update they are on by default; before it, turn them on yourself.
 2. Spotify needs to be connected first ([Spotify](Spotify-Guide)). Media link needs **Media Session** allowed in **Privacy and safety** ([Music and Media](Music-and-Media-Guide)).
-3. Allow **Internet Access** in **Privacy and safety** to look songs up online. Without it only your own .lrc files work.
+3. Allow **Internet Access** in **Privacy and safety** to look songs up online. Without it no online lookup happens and only your own .lrc files work. A lookup sends the track title and artist, and the album and length when known, to LRCLIB.
 4. Under **Show the words while I am on**, choose **Desktop**, **VR** or both.
 5. Play a song. Done: the page shows **Now singing**; while it searches it says "Looking for the words…".
 
@@ -36,8 +36,8 @@ Open **Options** then **Lyrics**. Three tabs. Changes save as you make them.
 
 | Setting | What it does | Default |
 |---|---|---|
-| Follow Spotify | Follows the track Spotify reports, with its own timing. Same switch as on the Spotify tile. | Off until you turn it on |
-| Follow Media link | Follows whatever Windows is playing. Same switch as on the Media link tile. | Off until you turn it on |
+| Follow Spotify | Follows the track Spotify reports, with its own timing. Same switch as on the Spotify tile. | On (after the next update; before that, off until you turn it on) |
+| Follow Media link | Follows whatever Windows is playing. Same switch as on the Media link tile. | On (after the next update; before that, off until you turn it on) |
 | Show the words while I am on | **Desktop** and **VR** chips: where the words show. | |
 | Keep lyrics available for reactions while hidden | Keeps lyrics collecting for reactions while the words are not shown. | |
 | −500 ms, −100 ms, +100 ms, +500 ms | Nudge timing. − moves words earlier, + later. The page shows the current offset or "in sync". | In sync |
@@ -134,7 +134,7 @@ Long lines scroll across the space left. The preview at the top shows your setti
 <details>
 <summary><b>Lyrics is off, or follows Spotify only</b></summary>
 
-Turn on **Follow Spotify** or **Follow Media link**. For other players, also turn on the lyrics chip on the Media link tile.
+Check that **Follow Spotify** or **Follow Media link** is on (they are on by default after the next update). Online lookups also need **Internet Access**. For other players, also turn on the lyrics chip on the Media link tile.
 
 </details>
 
