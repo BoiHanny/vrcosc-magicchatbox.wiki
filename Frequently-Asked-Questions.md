@@ -96,11 +96,12 @@
 <br>
 
 - Only use **More info → Run anyway** after the signature is valid and the checksum matches.
+- The signing key lives on a hardware key, not on a file on a server. We are accountable for our apps: the company that issued our certificate can revoke it if we break its rules or ship something malicious, and Windows can then stop trusting those versions. Details: [Why closed source and security](Why-Closed-Source-and-Security).
 
 <br>
 
 > [!NOTE]  
-> MagicChatbox 1.1 is **closed-source** software, distributed as a built program under the [Software License Agreement](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). Only the old 0.9.x archive is source-available, under its original licence.
+> MagicChatbox 1.1 is **closed-source** software, distributed as a built program under the [Software License Agreement](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). Only the old 0.9.x archive is source-available, under its original licence, and you can build on that old code within its conditions. Why closed: anyone can copy an app and hand it out as their own, and we want to be the ones who answer for what carries our name. [Read more](Why-Closed-Source-and-Security).
 
 <br>
 

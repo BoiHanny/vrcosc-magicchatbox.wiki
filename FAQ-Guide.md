@@ -41,7 +41,7 @@ The single MagicChatbox `.exe` from the [Releases page](https://github.com/BoiHa
 <details>
 <summary><b>Why does Windows warn me when I start it?</b></summary>
 
-Windows SmartScreen can show **Windows protected your PC** for apps it has not seen many times. Choose **More info**, then **Run anyway**. You can check the file's signature in **Properties**, **Digital Signatures**.
+Windows SmartScreen can show **Windows protected your PC** for apps it has not seen many times. Choose **More info**, then **Run anyway**. Every new release is signed by MagicChatbox, so check the file's signature in **Properties**, **Digital Signatures**. [Why closed source, and how to trust a download](Why-Closed-Source-and-Security).
 
 </details>
 

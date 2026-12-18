@@ -11,6 +11,7 @@
 - [FAQ](FAQ-Guide)
 - [Accounts and Keys](Accounts-and-Keys-Guide)
 - [Updates and Settings](Updates-and-Settings-Guide)
+- [Why closed source and security](Why-Closed-Source-and-Security)
 
 **Chatbox**
 

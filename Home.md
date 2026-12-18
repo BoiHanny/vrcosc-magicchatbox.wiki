@@ -12,6 +12,8 @@ Guides for **MagicChatbox 1.1**, the Windows app that writes your VRChat chatbox
 
 Full steps, about five minutes: [Getting Started](Getting-Started-Guide#quick-start). Nothing showing? [Troubleshooting](Troubleshooting-Guide).
 
+Anyone can copy an app. MagicChatbox 1.1 is closed source so the one with our name on it is really ours, and every release is signed with our own certificate, so Windows shows **MagicChatbox** as the publisher. [Why, and how to check it](Why-Closed-Source-and-Security)
+
 ## I want to...
 
 - [Show my song](Music-and-Media-Guide#quick-start)
@@ -39,7 +41,7 @@ Full steps, about five minutes: [Getting Started](Getting-Started-Guide#quick-st
 
 | Area | Guides |
 | --- | --- |
-| Getting started | [Getting Started](Getting-Started-Guide), [Updates and Settings](Updates-and-Settings-Guide), [Troubleshooting](Troubleshooting-Guide), [FAQ](FAQ-Guide), [Accounts and Keys](Accounts-and-Keys-Guide), [Privacy and Permissions](Privacy-and-Permissions) |
+| Getting started | [Getting Started](Getting-Started-Guide), [Updates and Settings](Updates-and-Settings-Guide), [Troubleshooting](Troubleshooting-Guide), [FAQ](FAQ-Guide), [Accounts and Keys](Accounts-and-Keys-Guide), [Privacy and Permissions](Privacy-and-Permissions), [Why closed source and security](Why-Closed-Source-and-Security) |
 | Your chatbox | [Chatbox](Chatbox-Guide), [Status and Away](Status-and-Away-Guide), [Themes and Looks](Themes-and-Looks-Guide), [Counters](Counters-Guide), [Scoreboard](Scoreboard-Guide) |
 | Heart rate | [Heart Rate](Heart-Rate-Guide) |
 | Automation and avatar | [Reactions](Reactions-Guide), [Live Links](Live-Links-Guide), [Avatar Link](Avatar-Link-Guide) |
