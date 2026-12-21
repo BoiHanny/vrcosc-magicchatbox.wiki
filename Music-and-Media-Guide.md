@@ -1,5 +1,7 @@
 # Music and Media
 
+[Home](Home) › [All guides](Guide-Directory) › Music and audio
+
 > **In short:** Shows the song playing on your PC in your chatbox, with the artist and a progress bar. It reads whatever Windows says is playing, so it works with most players and browser tabs.
 
 | You need | Time | Account |
@@ -185,3 +187,7 @@ It did not fit its row. Give the music item its own row in Composer.
 
 ## Related
 [Spotify](Spotify-Guide) · [Lyrics](Lyrics-Guide) · [Soundpad](Soundpad-Guide) · [Integrations](Integrations-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+[← Home](Home)  ·  **[Spotify](Spotify-Guide) →**

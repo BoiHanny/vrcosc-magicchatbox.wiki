@@ -1,5 +1,7 @@
 # osu!
 
+[Home](Home) › [All guides](Guide-Directory) › Tools
+
 > **In short:** Shows your current map and live score in the chatbox while you play osu!, in one of eight styles. MagicChatbox reads the game through tosu, a free helper app.
 
 | You need | Time | Account |
@@ -160,3 +162,7 @@ Check **Local tosu port** matches the port tosu uses.
 
 ## Related
 [Music and Media](Music-and-Media-Guide) · [Integrations](Integrations-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [LiveSplit](LiveSplit-Guide)  ·  **[Window Activity](Window-Activity-Guide) →**

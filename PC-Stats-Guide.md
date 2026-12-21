@@ -1,19 +1,18 @@
-# PC Stats and Network Speed
+# System Stats · PC and network
 
-> **In short:** Shows how hard your PC is working (CPU, graphics card, memory, temperatures) and how busy your internet connection is, as plain text in your chatbox.
+[Home](Home) › [All guides](Guide-Directory) › Orb and VR
 
-| You need | Time | Account |
-|---|---|---|
-| The **Hardware Monitor** permission (PC stats) and **Network Statistics** permission (Network speed) | 3 minutes | None |
-
-![The PC stats page showing a sample line](images/app/int-pcstats-line.webp)
+Check CPU, GPU, memory and temperatures on your Orb. Add network speed if you want to monitor a stream. You decide which readings go to your chatbox.
 
 ## Quick start
-1. Open **Integrations**. On the **PC stats** tile, switch **ON**. If it asks for access, choose **Allow and turn on**.
-2. Open the tile's panel and choose which of **CPU**, **GPU**, **VRAM** and **RAM** go into the chatbox. If none is chosen, nothing shows.
-3. Do the same on the **Network speed** tile (allow **Network Statistics**). By default you get download speed and how much of your connection is in use.
-4. Click **Settings** on each tile and watch the preview at the top.
-5. Done: a line such as `CPU 18% | GPU 42% | RAM 8 GB` appears in the chatbox. The preview uses sample numbers; your line uses your own.
+
+1. Open **Integrations → System Stats** and enable the integration. If it is hidden, find it under **Hidden** first.
+2. Select **PC stats** and allow **Hardware Monitor** to read the sensors. Start with CPU, GPU and RAM. Add VRAM or temperatures if your hardware reports them.
+3. For upload and download speeds, enable **Network speed** and allow **Network Statistics**. You can leave this source off.
+4. Choose **Orb** for a private readout. To share the line, enable **Desktop** or **VR** under chatbox outputs and check your Composer layout.
+5. Open **Settings** for the selected source. Check the sample line before enabling rotation. For headset readings, see [VR performance and battery](VR-Guide).
+
+[![System Stats PC settings with the permission prompt and a sample chatbox line](images/app/system-pc.png)](images/app/system-pc.png)
 
 ## What you can do with it
 - **CPU, GPU, VRAM and RAM** in one short line. [See The line](#pc-stats).
@@ -211,3 +210,7 @@ The chatbox line is shared by every integration. Pick fewer readings, use a shor
 
 ## Related
 [Integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [VR performance](VR-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [VR performance and battery](VR-Guide)  ·  **[Choose another guide →](Guide-Directory)**

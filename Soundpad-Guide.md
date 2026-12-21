@@ -1,5 +1,7 @@
 # Soundpad
 
+[Home](Home) › [All guides](Guide-Directory) › Music and audio
+
 > **In short:** Shows the name of the sound you play in Soundpad in your chatbox, and gives you playback buttons for Soundpad inside MagicChatbox. Nothing to configure beyond one permission.
 
 | You need | Time | Account |
@@ -113,3 +115,7 @@ Turn the tile off and on again.
 
 ## Related
 [Voicemod](Voicemod-Guide) · [Music and Media](Music-and-Media-Guide) · [Integrations](Integrations-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Lyrics](Lyrics-Guide)  ·  **[Voicemod](Voicemod-Guide) →**

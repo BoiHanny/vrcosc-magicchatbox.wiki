@@ -1,5 +1,7 @@
 # Spotify
 
+[Home](Home) › [All guides](Guide-Directory) › Music and audio
+
 > **In short:** Shows what you play in Spotify in your chatbox, with extras Windows does not know: liked songs, explicit mark, shuffle, repeat and volume. You also get a Spotify panel with the cover and playback buttons.
 
 | You need | Time | Account |
@@ -226,3 +228,7 @@ Wait a moment: MagicChatbox retries by itself. Check the connection on the **Con
 
 ## Related
 [Music and Media](Music-and-Media-Guide) · [Lyrics](Lyrics-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#spotify) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Music and Media](Music-and-Media-Guide)  ·  **[Lyrics](Lyrics-Guide) →**

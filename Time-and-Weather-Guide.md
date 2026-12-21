@@ -1,5 +1,7 @@
 # Time and Weather
 
+[Home](Home) › [All guides](Guide-Directory) › Tools
+
 > **In short:** Puts your clock and the local temperature into your chatbox, so nobody has to ask what time it is for you or what it is like outside. Both are plain chatbox text.
 
 | You need | Time | Account |
@@ -224,3 +226,7 @@ The tile may be off for Desktop or VR. See [Reading the Integrations page](Integ
 
 ## Related
 [Integrations](Integrations-Guide) · [Chatbox and Composer](Chatbox-Guide) · [PC stats](PC-Stats-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+[← Home](Home)  ·  **[Calendar Countdown](Calendar-Countdown-Guide) →**

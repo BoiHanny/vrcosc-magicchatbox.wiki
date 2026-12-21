@@ -1,5 +1,7 @@
 # Avatar Link and VRChat connection
 
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
 > **In short:** Avatar Link lets MagicChatbox read the avatar you wear in VRChat and, if you allow it, move things on it. It powers boop counters, jump counts, glowing avatars and avatar buttons. The chatbox text and your microphone button do **not** need it, only the VRChat connection.
 
 | You need | Time | Account |
@@ -274,3 +276,7 @@ Open the live rows and follow the single button on the row that needs a fix.
 
 ## Related
 [Reactions](Reactions-Guide) · [Live links](Live-Links-Guide) · [Counters](Counters-Guide) · [Heart rate](Heart-Rate-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Troubleshooting](Troubleshooting-Guide)
+
+---
+
+[← Home](Home)  ·  **[Reactions](Reactions-Guide) →**

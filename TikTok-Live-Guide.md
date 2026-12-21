@@ -1,12 +1,14 @@
 # TikTok Live
 
+[Home](Home) › [All guides](Guide-Directory) › Voice and streaming
+
 > **In short:** Shows your TikTok follower count in the VRChat chatbox. Optionally it also shows your live room (viewers, likes) plus short messages for follows, comments and gifts. The live part is experimental.
 
 | You need | Time | Account |
 |---|---|---|
 | Your TikTok name (follower count needs nothing else) | 2 minutes; 5 for the live room | None to sign in. No TikTok password is ever asked ([see Accounts and keys](Accounts-and-Keys-Guide#tiktok)) |
 
-![The TikTok Live page, Profile tab](images/app/t-tiktok-live--profile.webp)
+![The TikTok Live page, Profile tab](images/app/settings-tiktok-live.png)
 
 > [!WARNING]
 > The LIVE connector is experimental. TikTok does not officially offer this route and it may stop working without warning.
@@ -198,3 +200,7 @@ They stay unchanged until you edit them. Re-enter the value inside its range.
 
 ## Related
 [Discord](Discord-Guide) · [Twitch](Twitch-Guide) · [OBS](OBS-Guide) · [Reactions](Reactions-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide#tiktok)
+
+---
+
+← [YouTube Live](YouTube-Live-Guide)  ·  **[VTube Studio](VTube-Studio-Guide) →**

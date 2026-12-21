@@ -1,5 +1,7 @@
 # Lyrics
 
+[Home](Home) › [All guides](Guide-Directory) › Music and audio
+
 > **In short:** Shows the line being sung, in time with the song, in your chatbox. It follows Spotify, Media link or both, and looks the words up for you.
 
 | You need | Time | Account |
@@ -175,3 +177,7 @@ Press **−100 ms** or **+100 ms** until it feels right. **Reset timing** clears
 
 ## Related
 [Spotify](Spotify-Guide) · [Music and Media](Music-and-Media-Guide) · [Reactions](Reactions-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Spotify](Spotify-Guide)  ·  **[Soundpad](Soundpad-Guide) →**

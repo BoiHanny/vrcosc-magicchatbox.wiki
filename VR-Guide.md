@@ -1,21 +1,21 @@
 # VR Performance and VR Gear Battery
 
+[Home](Home) › [All guides](Guide-Directory) › Orb and VR
+
 > **In short:** Shows how smoothly your headset runs (frame rate, dropped frames) and how much charge your headset, controllers and trackers have left, as text in your chatbox. Both run only in VR, through SteamVR.
 
 | You need | Time | Account |
 |---|---|---|
 | SteamVR running, plus the **VR Performance** and **VR Tracker Battery** permissions | 3 minutes | None |
 
-![The VR performance page](images/app/t-vr-performance.webp)
-
 ## Quick start
-1. Start SteamVR, enter VR and switch on your controllers and trackers.
-2. On **Integrations**, switch the **VR performance** tile **ON**. If asked, choose **Allow and turn on**.
-3. Click **Settings**. Under **What to show**, tick the numbers you want. The default is **Frame rate** and **Frames faked to keep up %**.
-4. Switch the **VR gear battery** tile **ON**, allow access, click **Settings**, then **Look for devices**.
-5. Done: your chatbox shows something like `90 fps | 2%` and `Headset 82% | Left controller 14%`.
 
-You can set your choices before starting SteamVR. They are kept. Outside VR a tile says it works in VR only; its **VR ONLY** chip shows that.
+1. Start SteamVR and wake the devices you want to check.
+2. Open **Integrations → System Stats** and turn it on. Choose **VR performance** for frame timing or **VR gear battery** for charge levels. Allow the corresponding permission for each source you choose.
+3. Open the performance settings and select **Frame rate** under **What to show**. For battery readings, open the gear settings and choose **Look for devices**.
+4. Turn on the **Orb** output to see readings privately. Choose **VR** under chatbox outputs only if you want to share them in VRChat.
+
+You can prepare the layout before starting SteamVR. Live readings need a running session and devices that report them.
 
 ## What you can do with it
 - **Frame rate and refresh rate**. [See VR performance](#vr-performance).
@@ -217,3 +217,7 @@ It may be switched off or not reporting a battery. Turn on **Include gear that i
 
 ## Related
 [Integrations](Integrations-Guide) · [PC stats](PC-Stats-Guide) · [VRChat radar](VRChat-Radar-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Wrist Orb](SteamVR-Wrist-Orb-Guide)  ·  **[PC and network](PC-Stats-Guide) →**

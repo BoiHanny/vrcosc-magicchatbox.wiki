@@ -12,7 +12,7 @@ We are not the only ones thinking this way. Projects have closed their code for 
 
 So the real question is not "can I read the code?" It is: are the people behind this really putting in the effort to build something you can trust? **We are accountable for what we roll out.** The rest of this page is how.
 
-MagicChatbox 1.1 ships as a built program under the [Software License Agreement](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/License.md). The licence does not allow taking the program apart, except where the law gives you that right. What we do instead: the [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md) say what the app reads, sends and keeps, and the setup shows a permission list you can change at any time.
+MagicChatbox 1.1 ships as a built program under the [Software License Agreement](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/License.md). The licence does not allow taking the program apart, except where the law gives you that right. What we do instead: the [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/Security.md) say what the app reads, sends and keeps, and the setup shows a permission list you can change at any time.
 
 ## How we build
 

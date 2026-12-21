@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="44" viewBox="0 0 185 56">
+ <rect x=".5" y=".5" width="184" height="55" rx="13" fill="#171927" stroke="#42445b"/>
+ <circle cx="27" cy="28" r="18" fill="#ffbf80" opacity=".14"/>
+ <path transform="translate(15 16)" d="M5 9h14v2a7 7 0 0 1-14 0zM9 4v5m6-5v5m-3 9v4" stroke="#ffbf80" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="49" y="33" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">Integrations</text>
+ <path d="M166 24l4 4-4 4" fill="none" stroke="#ffbf80" stroke-width="2" stroke-linecap="round"/>
+</svg>

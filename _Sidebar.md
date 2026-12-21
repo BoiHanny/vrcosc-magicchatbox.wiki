@@ -1,60 +1,29 @@
-### **MagicChatbox Wiki**
+### [MagicChatbox](Home)
 
-[Home](Home)
+[Get started](Getting-Started-Guide) · [All guides](Guide-Directory)
 
----
+**Everyday controls**
 
-**Start**
+- [Chatbox and Composer](Chatbox-Guide)
+- [Voice & AI](Voice-and-AI-Guide)
+- [Desktop Orb](Desktop-Orb-Guide)
+- [Wrist Orb and gaze](SteamVR-Wrist-Orb-Guide)
+- [Status and away](Status-and-Away-Guide)
 
-- [Getting Started](Getting-Started-Guide)
+**Connect and customize**
+
+- [All integrations](Integrations-Guide)
+- [Music and lyrics](Music-and-Media-Guide)
+- [Heart rate](Heart-Rate-Guide)
+- [Avatar Link](Avatar-Link-Guide)
+- [Reactions](Reactions-Guide)
+- [System Stats](PC-Stats-Guide)
+- [Captions and OBS](OBS-Guide)
+
+**Get help**
+
 - [Troubleshooting](Troubleshooting-Guide)
 - [FAQ](FAQ-Guide)
-- [Accounts and Keys](Accounts-and-Keys-Guide)
-- [Updates and Settings](Updates-and-Settings-Guide)
-- [Why closed source and security](Why-Closed-Source-and-Security)
-
-**Chatbox**
-
-- [Chatbox](Chatbox-Guide)
-- [Status and Away](Status-and-Away-Guide)
-- [Themes and Looks](Themes-and-Looks-Guide)
-- [Counters](Counters-Guide)
-- [Scoreboard](Scoreboard-Guide)
-
-**Avatar and automation**
-
-- [Heart Rate](Heart-Rate-Guide)
-- [Reactions](Reactions-Guide)
-- [Live Links](Live-Links-Guide)
-- [Avatar Link](Avatar-Link-Guide)
-
-**Music**
-
-- [Music and Media](Music-and-Media-Guide)
-- [Spotify](Spotify-Guide)
-- [Lyrics](Lyrics-Guide)
-- [Soundpad](Soundpad-Guide)
-- [Voicemod](Voicemod-Guide)
-
-**Info and VR**
-
-- [Integrations](Integrations-Guide)
-- [Time and Weather](Time-and-Weather-Guide)
-- [PC Stats](PC-Stats-Guide)
-- [VR Performance](VR-Guide)
-- [Window Activity](Window-Activity-Guide)
-- [VRChat Radar](VRChat-Radar-Guide)
-- [osu!](Osu-Guide)
-
-**Streaming and voice**
-
-- [Voice and AI](Voice-and-AI-Guide)
-- [Discord](Discord-Guide)
-- [Twitch](Twitch-Guide)
-- [TikTok Live](TikTok-Live-Guide)
-- [OBS](OBS-Guide)
-
----
-
-- [Classic app guides](Classic-Home)
-- [Discord server](https://discord.gg/ZaSFwBfhvG)
+- [Privacy](Privacy-and-Permissions)
+- [Community](https://magicchatbox.com/community.html)
+- [Classic guides](Classic-Home)

@@ -1,5 +1,7 @@
 # Twitch
 
+[Home](Home) › [All guides](Guide-Directory) › Voice and streaming
+
 > **In short:** Shows your stream status (live marker, game, viewers, followers, title) in the VRChat chatbox, and lets you post announcements and shoutouts to your Twitch chat. Twitch setup is manual: your own Twitch app and an access key.
 
 | You need | Time | Account |
@@ -35,7 +37,7 @@ Your Client ID and access key are saved encrypted for your Windows account and n
 <details>
 <summary><b>Connect</b>: channel, Client ID and access key</summary>
 
-![Options, Twitch, Connect](images/app/t-twitch--connect.webp)
+[![Twitch settings in MagicChatbox](images/app/settings-twitch.png)](images/app/settings-twitch.png)
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -183,3 +185,7 @@ Check **Twitch on or off**, that you are actually live, and the Twitch tile.
 
 ## Related
 [Discord](Discord-Guide) · [OBS](OBS-Guide) · [TikTok Live](TikTok-Live-Guide) · [Reactions](Reactions-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#twitch)
+
+---
+
+← [OBS](OBS-Guide)  ·  **[Streamer.bot](Streamer-bot-Guide) →**

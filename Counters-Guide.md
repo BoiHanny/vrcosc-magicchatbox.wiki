@@ -3,6 +3,8 @@
 
 # Counters Guide
 
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
 > **In short:** A counter keeps a running total of something, like boops, songs or jumps. You make the counter, then connect a **reaction** that adds to it. Show the total in your status, in a reaction line or on the [Scoreboard](Scoreboard-Guide).
 
 | You need | Time | Account |
@@ -188,3 +190,7 @@ Choose **Retry sharing values**.
 
 ## Related
 [Scoreboard](Scoreboard-Guide) · [Reactions](Reactions-Guide) · [Live links](Live-Links-Guide) · [Status and Away](Status-and-Away-Guide) · [Avatar link](Avatar-Link-Guide) · [Chatbox Guide](Chatbox-Guide)
+
+---
+
+← [Live Links](Live-Links-Guide)  ·  **[Scoreboard](Scoreboard-Guide) →**

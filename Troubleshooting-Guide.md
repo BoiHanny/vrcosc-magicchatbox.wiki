@@ -1,5 +1,7 @@
 # Troubleshooting
 
+[Home](Home) › [All guides](Guide-Directory) › Help
+
 > **In short:** Look at the **Preview** in the Live panel. Preview empty: the problem is on MagicChatbox's side, switch something on. Preview shows your line but VRChat does not: the problem is the link, so check OSC in VRChat and the **VRChat connection** box.
 
 | You need | Time | Account |
@@ -201,3 +203,7 @@ Languages other than English are machine-made and may read oddly. Switch to **En
 
 ## Related
 [Getting Started](Getting-Started-Guide) · [Updates and Settings](Updates-and-Settings-Guide) · [FAQ](FAQ-Guide) · [Avatar Link](Avatar-Link-Guide) · [Status and Away](Status-and-Away-Guide) · [Accounts and keys](Accounts-and-Keys-Guide)
+
+---
+
+← [Settings](Updates-and-Settings-Guide)  ·  **[FAQ](FAQ-Guide) →**

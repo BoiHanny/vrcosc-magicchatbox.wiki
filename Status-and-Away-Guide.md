@@ -3,6 +3,8 @@
 
 # Status and Away Guide
 
+[Home](Home) › [All guides](Guide-Directory) › First steps
+
 > **In short:** **Status** is a line of your own text in the chatbox. Save several, rotate through them, and let live values (song, time, heart rate) sit inside. **Away** swaps your status for an away message when you stop using the keyboard and mouse, or when VRChat says you are AFK.
 
 | You need | Time | Account |
@@ -222,3 +224,7 @@ Move the mouse or press a key. If you set it with **Say I am away regardless**, 
 
 ## Related
 [Chatbox Guide](Chatbox-Guide) · [Themes and Looks](Themes-and-Looks-Guide) · [Counters](Counters-Guide) · [Reactions](Reactions-Guide) · [Spotify](Spotify-Guide)
+
+---
+
+← [Chatbox](Chatbox-Guide)  ·  **[Themes and Looks](Themes-and-Looks-Guide) →**

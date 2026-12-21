@@ -1,5 +1,7 @@
 # OBS
 
+[Home](Home) › [All guides](Guide-Directory) › Voice and streaming
+
 > **In short:** Shows your OBS streaming or recording status (live, REC, scene, timer) in the VRChat chatbox, and lets reactions control OBS (switch scenes, mute a mic, start recording). It talks to OBS Studio's built-in WebSocket server.
 
 | You need | Time | Account |
@@ -7,6 +9,12 @@
 | OBS Studio with its WebSocket server on | 5 minutes | None ([see Accounts and keys](Accounts-and-Keys-Guide#obs)) |
 
 ![The OBS page](images/app/int-obs-page.webp)
+
+## Put your voice on stream
+
+For captions alone, choose the floating caption window under **Live speech** and add it as a **Window Capture** source in OBS. You can try this without connecting the OBS controls. [Choose a theme and test the result](Voice-and-AI-Guide#choose-a-look-for-obs).
+
+[![Caption appearance with a preview of the translated line](images/app/captions-appearance.png)](images/app/captions-appearance.png)
 
 ## Quick start
 1. In OBS Studio open **WebSocket Server Settings** and turn the server on. Note the **Server Port** and password.
@@ -34,7 +42,7 @@ One page, no tabs.
 <details>
 <summary><b>The OBS page</b>: connection, control and what the line says</summary>
 
-![Options, OBS](images/app/t-obs.webp)
+[![OBS settings in MagicChatbox](images/app/settings-obs.png)](images/app/settings-obs.png)
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -129,3 +137,7 @@ OBS refused the request and nothing changed. Check the password and try again.
 
 ## Related
 [Discord](Discord-Guide) · [Twitch](Twitch-Guide) · [TikTok Live](TikTok-Live-Guide) · [Reactions](Reactions-Guide) · [Voice and AI](Voice-and-AI-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide#obs)
+
+---
+
+← [Voice & AI](Voice-and-AI-Guide)  ·  **[Twitch](Twitch-Guide) →**

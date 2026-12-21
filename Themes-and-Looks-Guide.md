@@ -3,6 +3,8 @@
 
 # Themes and Looks Guide
 
+[Home](Home) › [All guides](Guide-Directory) › First steps
+
 > **In short:** A **theme** dresses your chatbox with a frame, decorations and effects without changing what it says. **Looks** (the Appearance page) change how the MagicChatbox window itself is coloured and sized. Pick one in two clicks, make your own when you want more.
 
 | You need | Time | Account |
@@ -242,3 +244,7 @@ The message was full and parts were dropped. Open **Fits** in the Composer. Pick
 
 ## Related
 [Chatbox Guide](Chatbox-Guide) · [Status and Away](Status-and-Away-Guide) · [Scoreboard](Scoreboard-Guide) · [Spotify](Spotify-Guide) · [Updates and settings](Updates-and-Settings-Guide)
+
+---
+
+← [Status and away](Status-and-Away-Guide)  ·  **[Integrations](Integrations-Guide) →**

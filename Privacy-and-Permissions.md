@@ -1,6 +1,6 @@
 # Privacy and Permissions
 
-> **In short:** MagicChatbox 1.1 does nothing that reaches outside itself until you allow the permission it needs. You pick them when you set up, and you can change any of them at any time under **Options**, **Privacy and safety**. The full wording is in the [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md).
+> **Preview 5** · Choose what optional features can access under **Options → Privacy and safety**. The account and update checks work differently. [Terms of Service](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/Security.md) · [Software license](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/License.md) · [Third-party notices](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/THIRD-PARTY-NOTICES.md)
 
 > [!NOTE]
 > Still on the Classic app (0.9.x)? The old page is kept at the bottom of this one, under [Classic 0.9.x](#classic-09x).
@@ -31,14 +31,18 @@
 
 Some other integrations (VTube Studio, Home Assistant, Windows app audio) ask for their own permission the first time you turn them on, and show it on **Privacy and safety** next to the rest.
 
+## Orb and wrist controls
+
+The [desktop Orb](Desktop-Orb-Guide) and [SteamVR wrist panel](SteamVR-Wrist-Orb-Guide) use the permissions of each feature you open. Eye tracking is a separate choice. Gaze stays on your PC and is never logged, saved or sent. You can use a controller without enabling eye tracking. If you share your desktop, check which panels and captions are in the capture.
+
 ## What leaves your PC
 
 Most permissions read local sensors, local files or programs on your PC, and what they read stays there. These are the things that do go out.
 
 | What | When | Where it goes |
 |---|---|---|
-| **Account check** | After you accept the Terms and while VRChat is running. Part of the Terms, not a permission, so it runs whatever you allow | The ID of the VRChat account you are using goes to MagicChatbox's account service to check whether the account is banned. No display name, no log text, no settings |
-| **Update check** | When MagicChatbox starts, about every six hours while it runs and when you press **Check for updates**, while the start-up check is on (it is by default). Part of the Terms, works with Internet Access off | GitHub's list of this project's releases. No account or personal data, and not the version you run. GitHub sees your IP address, as any website does |
+| **Account check** | After accepting the terms, while VRChat is running and Internet Access is on. Normally every 15 minutes. Turning off Internet Access pauses it. | Reads up to the first 64 KiB of the newest VRChat log locally. Only the account ID and app version go to the MagicChatbox account service. |
+| **Update check** | When you press **Check for updates**. Automatic checks run at launch and about every six hours unless disabled. Works even with Internet Access off. | GitHub sees your IP address and the app name when the app requests the release list. No account ID or installed version is sent. |
 | **Update download** | When you update. Installing and restarting always needs your action | This project's own GitHub releases. The file is checked against its published checksum and signature before it is installed |
 | **Lyrics lookup** | While lyrics follow Spotify or Media link and **Internet Access** is allowed | LRCLIB (lrclib.net) receives the track title and artist, and the album and length when known. It also sees your IP address. Without Internet Access only your own .lrc files are used |
 | **Voice and AI** | Only when you pick that provider for that job | The provider you chose (for example OpenAI, DeepL, Deepgram, ElevenLabs, Azure Speech, AssemblyAI, Gemini, Grok or Anthropic) receives what that job needs: the text, or the microphone audio or audio file you send it. Its own terms apply. Ollama and LM Studio run on this PC |

@@ -1,5 +1,7 @@
 # Discord
 
+[Home](Home) › [All guides](Guide-Directory) › Tools
+
 > **In short:** Shows who is in your Discord voice call (and who is talking) in your VRChat chatbox, and shows your VRChat world on your Discord profile. Your avatar can also react when you mute or someone speaks. Use one part or all of them.
 
 | You need | Time | Account |
@@ -220,3 +222,7 @@ Discord must already be running when MagicChatbox starts. For a stuck sign-in pr
 
 ## Related
 [Twitch](Twitch-Guide) · [OBS](OBS-Guide) · [TikTok Live](TikTok-Live-Guide) · [Reactions](Reactions-Guide) · [Chatbox](Chatbox-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#discord)
+
+---
+
+← [VRChat Radar](VRChat-Radar-Guide)  ·  **[Choose another guide →](Guide-Directory)**

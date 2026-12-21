@@ -1,5 +1,7 @@
 # Voicemod
 
+[Home](Home) › [All guides](Guide-Directory) › Music and audio
+
 > **In short:** Pick Voicemod voices, play soundboard clips and bleep your mic from MagicChatbox, and show the clip or voice in your chatbox.
 
 | You need | Time | Account |
@@ -38,7 +40,7 @@ Voicemod has one Options page (no tabs), so each card gets its own expander. Cha
 <details>
 <summary><b>Connection</b>: switch, reconnect, where it shows, modules</summary>
 
-![Options, Voicemod](images/app/t-voicemod.webp)
+[![Voicemod settings in MagicChatbox](images/app/settings-voicemod.png)](images/app/settings-voicemod.png)
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -177,3 +179,7 @@ Clear the search or press **Refresh catalogue**. Turn on **Soundboard**, **Voice
 
 ## Related
 [Soundpad](Soundpad-Guide) · [Voice and AI](Voice-and-AI-Guide) · [Reactions](Reactions-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#voicemod)
+
+---
+
+← [Soundpad](Soundpad-Guide)  ·  **[App audio](Windows-App-Audio-Guide) →**

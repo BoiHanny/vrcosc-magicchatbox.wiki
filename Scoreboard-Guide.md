@@ -3,6 +3,8 @@
 
 # Scoreboard Guide
 
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
 > **In short:** The Scoreboard turns your [counter](Counters-Guide) totals, like jumps or boops, into a lineup of figures that people near you read in the chatbox above your head. The lineup rotates a few figures at a time.
 
 | You need | Time | Account |
@@ -182,3 +184,7 @@ Check **Show in chatbox** and the main **Chatbox** switch are on.
 
 ## Related
 [Counters](Counters-Guide) · [Reactions](Reactions-Guide) · [Avatar link](Avatar-Link-Guide) · [Chatbox Guide](Chatbox-Guide) · [Themes and Looks](Themes-and-Looks-Guide)
+
+---
+
+← [Counters](Counters-Guide)  ·  **[Heart Rate](Heart-Rate-Guide) →**

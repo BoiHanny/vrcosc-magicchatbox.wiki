@@ -1,16 +1,18 @@
 # Getting Started
 
+[Home](Home) › [All guides](Guide-Directory) › First steps
+
 > **In short:** MagicChatbox is a Windows app that puts your status, music, time, heart rate and more into your VRChat chatbox. Download one file, accept the first-run choices, switch on OSC in VRChat, then switch on something to show. No headset needed.
 
 | You need | Time | Account |
 |---|---|---|
 | Windows PC and VRChat | About 5 minutes | None to start. Some integrations need their own account later (see [Accounts and keys](Accounts-and-Keys-Guide)) |
 
-![The MagicChatbox main window: pages along the top, the Status list and the Live panel on the right](images/app/main-window.webp)
+[![Easy Composer with a music and status example in the Live panel](images/app/composer-simple.png)](images/app/composer-simple.png)
 
 ## Quick start
 1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox `.exe`. Keep it in a folder your Windows account can write to.
-2. Double-click it. If Windows shows **Windows protected your PC**, choose **More info**, then **Run anyway**.
+2. Double-click it. If Windows shows a warning, [check the publisher](Why-Closed-Source-and-Security) before continuing.
 3. In the **Welcome to MagicChatbox** wizard, go through **Your privacy**, **Your VRChat** and **Your connection**.
 4. In VRChat: Action Menu, **Options**, **OSC**, switch on **Enabled**.
 5. Back in MagicChatbox press **Check connection**, then **Open MagicChatbox**.
@@ -31,19 +33,19 @@
 
 | Part | What it does |
 |---|---|
-| Page tabs | **Integrations**, **Composer**, **Status**, **Reactions**, **Chatting** and **Options**. |
+| Page tabs | **Integrations**, **Composer**, **Status**, **Reactions**, **Chat & Voice** and **Options**. |
 | **Chatbox** switch | Turns chatbox text on or off. Off stops only the text. Reactions and integrations keep running. |
 | **Microphone** | Your VRChat microphone. OFF means muted. |
-| Notifications bell | Opens the notifications pane. |
+| **Orb** | [Keep a floating shortcut](Desktop-Orb-Guide) when you minimize or close the main window. |
 | **Help** | Help, the wiki and the community. |
 | **Panel** | Shows or hides the Live panel. Drag its edge to resize it. |
 
 An **Update available** badge appears in the header when a newer version is ready (see [Updates and Settings](Updates-and-Settings-Guide#updates)).
 
-![The Live panel](images/app/live-panel.webp)
+
 
 The Live panel shows what is going to VRChat right now:
-- **Preview** is the line as it will be sent. The counter shows characters used (the screenshot shows 99/144).
+- **Preview** is the line as it will be sent. The counter shows characters used.
 - The chip beside it, **Desktop** or **VR**, shows which mode the preview is for.
 - **Status set** picks the active status set. **Auto-cycle** rotates through it.
 - **Pause Chatbox** stops sending. **Resume sending** starts again.
@@ -168,3 +170,7 @@ The folder the file sits in cannot be written to. Move the file to a folder your
 
 ## Related
 [Updates and Settings](Updates-and-Settings-Guide) · [Troubleshooting](Troubleshooting-Guide) · [FAQ](FAQ-Guide) · [Status and Away](Status-and-Away-Guide) · [Integrations](Integrations-Guide) · [Accounts and keys](Accounts-and-Keys-Guide)
+
+---
+
+[← Home](Home)  ·  **[Chatbox](Chatbox-Guide) →**

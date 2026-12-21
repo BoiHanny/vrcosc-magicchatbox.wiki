@@ -1,20 +1,24 @@
 # Integrations
 
-> **In short:** An integration feeds one thing into your chatbox: the song you play, your clock, your heart rate, the world you are in. The **Integrations** page shows one tile for each. Switch a tile **ON**, check the badge says **In chatbox**, and it appears in VRChat.
+[Home](Home) › [All guides](Guide-Directory) › First steps
+
+Find a service, show its tile and decide what it can do. Some integrations display text, others control a tool or supply events for Reactions. Showing a tile does not start it.
 
 | You need | Time | Account |
 |---|---|---|
 | Nothing for the page itself. Some tiles need an app or an account (see the table below) | 1 minute per tile | Depends on the tile |
 
-![The Integrations page: each integration with its state, chips, Outputs, Settings and switch](images/app/integrations-page.webp)
+![The Integrations page: each integration with its state, chips, Outputs, Settings and switch](images/app/integrations-current.png)
 
 ## Quick start
 1. Open **Integrations**.
 2. Find the tile you want (type in **Search integrations**, or use the **All**, **On**, **Needs setup** and **Hidden** filters).
 3. If it shows **Set up {name}**, **Connect {name}** or **{name} needs access**, do that first. For a permission, choose **Allow and turn on**.
 4. Flip the switch to **ON**.
-5. Look at the badge. **In chatbox** means it is in your line. **Not in layout · Add** means click it to add it.
-6. Done: the text shows in VRChat. Open **Settings** on the tile for more options.
+5. Open **Outputs**. Choose **Desktop** or **VR** to share a line in the chatbox. Choose **Orb** for a private card or **Reactions** for automation where supported.
+6. If a chatbox line is missing, check the selected mode and [Composer layout](Chatbox-Guide). An integration can run without sending anything to VRChat.
+
+The nine experimental tools, including YouTube Live and Stream Deck, require Preview 5 or later. Look under **Hidden** to choose which ones appear.
 
 ## All integrations
 
@@ -24,6 +28,15 @@
 | Avatar link | Reads and writes your avatar's parameters in VRChat over OSC. Sends nothing to the chatbox. | No | [Avatar link](Avatar-Link-Guide) |
 | Voicemod | Choose a voice, play a sound or use microphone controls. | Voicemod app and a key | [Voicemod](Voicemod-Guide) |
 | Window activity | Shows the app in front and whether you are on Desktop or in VR. | No | [Window activity](Window-Activity-Guide) |
+| Streamer.bot | Trigger a named action on the same PC or listen for selected stream events. | Streamer.bot | [Setup](Streamer-bot-Guide) |
+| VTube Studio | Use a reaction to trigger a hotkey on the model you have loaded. | VTube Studio | [Setup](VTube-Studio-Guide) |
+| Home Assistant | Activate an approved scene or follow the state of a single toggle helper. | Your server | [Setup](Home-Assistant-Guide) |
+| Calendar countdown | Count down to your next event using an exported calendar file. | Local .ics file | [Setup](Calendar-Countdown-Guide) |
+| LiveSplit | Show elapsed time, timer state and the current split while you play. | LiveSplit | [Setup](LiveSplit-Guide) |
+| MIDI controls | Map a pad, pedal or knob to a reaction. | MIDI input | [Setup](MIDI-Controls-Guide) |
+| Windows app audio | Lower the volume of one approved playback app without changing the master volume. | Playing Windows app | [Setup](Windows-App-Audio-Guide) |
+| YouTube Live | Use selected public livestream events in Reactions. | YouTube Data API key | [Setup](YouTube-Live-Guide) |
+| Stream Deck | See whether the chatbox is on from a Stream Deck key. | Stream Deck plugin | [Setup](Stream-Deck-Guide) |
 | Twitch | Shows live status, viewers and category. Can post to your chat. | Twitch ([keys](Accounts-and-Keys-Guide#twitch)) | [Twitch](Twitch-Guide) |
 | OBS | Shows stream, recording and scene. The panel has scene, recording, streaming and audio controls. | OBS Studio, no account ([setup](Accounts-and-Keys-Guide#obs)) | [OBS](OBS-Guide) |
 | TikTok | Shows your followers, gains and optional live activity. | Your TikTok name, no sign-in ([details](Accounts-and-Keys-Guide#tiktok)) | [TikTok](TikTok-Live-Guide) |
@@ -32,10 +45,7 @@
 | osu! | Live scorecard for the song you play, using tosu. | The tosu app | [osu!](Osu-Guide) |
 | VRChat radar | Reads VRChat's log for your world, arrivals, departures and photos. | No | [VRChat radar](VRChat-Radar-Guide) |
 | Heart rate | Shows your pulse from Pulsoid. Can send heart-rate values to your avatar. | Pulsoid ([keys](Accounts-and-Keys-Guide#pulsoid)) | [Heart rate](Heart-Rate-Guide) |
-| PC stats | Shows CPU, graphics card, memory and temperatures. | No | [PC stats](PC-Stats-Guide) |
-| VR performance | Shows SteamVR frame time, reprojection and spare performance. Runs only in VR. | No | [VR performance](VR-Guide) |
-| VR gear battery | Shows headset, controller and tracker charge. Runs only in VR. | No | [VR gear battery](VR-Guide) |
-| Network speed | Shows upload and download rates, peaks and totals. | No | [Network speed](PC-Stats-Guide) |
+| System Stats | Choose PC readings, network speeds, SteamVR performance and device batteries. | SteamVR for VR data | [PC and network](PC-Stats-Guide) · [VR and battery](VR-Guide) |
 | Weather | Shows temperature, feels-like, wind and humidity for your place. | No | [Weather](Time-and-Weather-Guide) |
 | Time | Shows local time and time zone. | No | [Time](Time-and-Weather-Guide) |
 | Soundpad | Shows the Soundpad clip that is playing. | The Soundpad app | [Soundpad](Soundpad-Guide) |
@@ -171,3 +181,7 @@ Nothing is wrong. Some tiles run only in VR. Your saved choices are kept.
 
 ## Related
 [Getting started](Getting-Started-Guide) · [Reactions](Reactions-Guide) · [Privacy and permissions](Privacy-and-Permissions) · [Accounts and keys](Accounts-and-Keys-Guide)
+
+---
+
+← [Themes and Looks](Themes-and-Looks-Guide)  ·  **[Choose another guide →](Guide-Directory)**

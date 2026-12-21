@@ -1,5 +1,7 @@
 # Reactions
 
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
 > **In short:** A reaction is a rule: **when** something happens, **then** MagicChatbox does something for you. A boop counts a counter, a song change says its title, a shortcut mutes OBS. You build it in five steps and can test it before it ever runs.
 
 | You need | Time | Account |
@@ -515,3 +517,7 @@ It is kept as saved and held. Replace the unreadable parts before saving.
 
 ## Related
 [Live links](Live-Links-Guide) · [Avatar link](Avatar-Link-Guide) · [Counters](Counters-Guide) · [OBS](OBS-Guide) · [Heart rate](Heart-Rate-Guide) · [Music and media](Music-and-Media-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Avatar Link](Avatar-Link-Guide)  ·  **[Live Links](Live-Links-Guide) →**

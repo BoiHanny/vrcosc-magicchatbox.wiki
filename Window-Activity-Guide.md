@@ -1,5 +1,7 @@
 # Window Activity
 
+[Home](Home) › [All guides](Guide-Directory) › Tools
+
 > **In short:** Tells your chatbox which app is in front, for example `On desktop ⁱⁿ Firefox`, and, only if you turn titles on, what that window is called. You decide about titles, private apps and rewrite rules.
 
 | You need | Time | Account |
@@ -197,3 +199,7 @@ Turn on **Look up friendlier app names** or use **Call it instead**.
 
 ## Related
 [Integrations](Integrations-Guide) · [Status and Away](Status-and-Away-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [osu!](Osu-Guide)  ·  **[VRChat Radar](VRChat-Radar-Guide) →**

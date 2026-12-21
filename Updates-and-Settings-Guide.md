@@ -1,5 +1,7 @@
 # Updates and Settings
 
+[Home](Home) › [All guides](Guide-Directory) › Help
+
 > **In short:** Everything about the app itself lives in **Options**: updates, language, tray, VRChat connection, looks, shortcuts, permissions and backups. Updates are never installed without your say-so, and **Back up now** takes five seconds before you change a lot.
 
 | You need | Time | Account |
@@ -370,3 +372,7 @@ The screen says why and offers **Open data folder**, **Open logs** and **Try aga
 
 ## Related
 [Getting Started](Getting-Started-Guide) · [Troubleshooting](Troubleshooting-Guide) · [FAQ](FAQ-Guide) · [Themes and Looks](Themes-and-Looks-Guide) · [Reactions](Reactions-Guide) · [Accounts and keys](Accounts-and-Keys-Guide)
+
+---
+
+← [Accounts and keys](Accounts-and-Keys-Guide)  ·  **[Troubleshooting](Troubleshooting-Guide) →**

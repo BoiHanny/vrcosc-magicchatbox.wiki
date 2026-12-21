@@ -3,13 +3,15 @@
 
 # Chatbox Guide
 
+[Home](Home) › [All guides](Guide-Directory) › First steps
+
 > **In short:** Everything above your head in VRChat is one chatbox message that MagicChatbox builds for you: your integrations, your status and anything you type. You choose what goes in on the **Composer** timeline, and you send your own words from the **chat bar**.
 
 | You need | Time | Account |
 |---|---|---|
-| VRChat with OSC turned on | 2 minutes | None (OpenAI only if you use Translate, Restyle or OpenAI suggestions) |
+| VRChat with OSC turned on | 2 minutes | None for chat. [Voice and AI](Voice-and-AI-Guide#choose-your-providers) includes local and online options. |
 
-![The composer timeline with two lanes](images/app/core-composer-lanes.webp)
+[![Easy Composer with the Live panel showing a track, a dance night status, heart rate and frame rate](images/app/composer-simple.png)](images/app/composer-simple.png)
 
 ## Quick start
 1. In VRChat open the Action Menu, **Options**, **OSC**, and set it to **Enabled**.
@@ -41,7 +43,7 @@ Three places hold chatbox settings. In the app: **Options**, **Chatting**, and *
 <details>
 <summary><b>Chatting options</b>: how your typed messages go out</summary>
 
-![Options, Chatting](images/app/t-chatting.webp)
+![Chat & Voice with the microphone and live captions button below the draft](images/app/voice-chat.png)
 
 The page has five cards. Changes save as you make them.
 
@@ -136,7 +138,7 @@ VRChat takes about one chatbox update per second. Animations share the 60 update
 <details>
 <summary><b>The chat bar</b>: sending, editing, modes</summary>
 
-![The chat bar](images/app/core-chat-bar.webp)
+![Dictating into a chat draft](images/app/voice-dictate.png)
 
 | Control | What it does |
 |---|---|
@@ -285,3 +287,7 @@ Raise **Count it as finished after**.
 
 ## Related
 [Status and Away](Status-and-Away-Guide) · [Themes and Looks](Themes-and-Looks-Guide) · [Scoreboard](Scoreboard-Guide) · [Counters](Counters-Guide) · [Voice and AI](Voice-and-AI-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#openai)
+
+---
+
+← [Getting Started](Getting-Started-Guide)  ·  **[Status and away](Status-and-Away-Guide) →**

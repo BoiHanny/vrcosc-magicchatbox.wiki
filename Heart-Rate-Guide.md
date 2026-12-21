@@ -1,6 +1,10 @@
 # Heart Rate
 
-> **In short:** Shows your live heart rate in the chatbox and sends it to your avatar. Zones, calories, your last hour and a tracker battery reading come free with it.
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
+See your pulse change from the first warm-up to the last track. Pulsoid brings readings from a compatible sensor into MagicChatbox. Choose what friends see in your chatbox and whether to send it to your avatar.
+
+[![Pulsoid](images/app/pulsoid.png) Visit Pulsoid ↗](https://pulsoid.net/)
 
 | You need | Time | Account |
 |---|---|---|
@@ -44,7 +48,9 @@ The quick view. In the screenshot above the header has **To avatar**, **Desktop*
 <details>
 <summary><b>Connect</b>: sign in to Pulsoid</summary>
 
-![Options, Heart rate, Connect](images/app/t-heart-rate--connect.webp)
+For a VR dance night, check your pulse in Pulsoid first. Connect in MagicChatbox and pick a simple number or a mini graph for your chatbox. Streaming the set? Add your Pulsoid widget as a browser source in OBS.
+
+[![Heart Rate settings in MagicChatbox](images/app/settings-heart-rate.png)](images/app/settings-heart-rate.png)
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -424,3 +430,7 @@ Turn on VRChat Radar.
 
 ## Related
 [Reactions](Reactions-Guide) · [Live links](Live-Links-Guide) · [Accounts and keys](Accounts-and-Keys-Guide#pulsoid)
+
+---
+
+← [Scoreboard](Scoreboard-Guide)  ·  **[Choose another guide →](Guide-Directory)**

@@ -12,7 +12,7 @@
 
 ## Policy On Prohibited Behavior
 
-We are dedicated to maintaining a respectful and safe environment for all MagicChatbox users. Our [Terms of Service (TOS)](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/master/Security.md) ensure that all interactions remain civil and free of harmful language.
+We are dedicated to maintaining a respectful and safe environment for all MagicChatbox users. Our [Terms of Service (TOS)](https://github.com/BoiHanny/vrcosc-magicchatbox/blob/Pre-Master/Security.md) ensure that all interactions remain civil and free of harmful language.
 
 > [!CAUTION]
 > ### Guidelines for Acceptable Use

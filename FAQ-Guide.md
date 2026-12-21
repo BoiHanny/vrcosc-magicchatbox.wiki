@@ -1,5 +1,7 @@
 # FAQ
 
+[Home](Home) › [All guides](Guide-Directory) › Help
+
 > **In short:** Short answers about downloading, OSC, the chatbox, updates, backups, privacy and shortcuts. Open a question to read its answer. Nothing showing? Look at the **Preview** in the Live panel first.
 
 | You need | Time | Account |
@@ -319,3 +321,7 @@ Start at the [Troubleshooting Guide](Troubleshooting-Guide). Nothing showing in 
 
 ## Related
 [Getting Started](Getting-Started-Guide) · [Updates and Settings](Updates-and-Settings-Guide) · [Troubleshooting](Troubleshooting-Guide) · [Accounts and keys](Accounts-and-Keys-Guide)
+
+---
+
+← [Troubleshooting](Troubleshooting-Guide)  ·  **[Choose another guide →](Guide-Directory)**

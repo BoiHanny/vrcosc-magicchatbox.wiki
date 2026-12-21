@@ -1,5 +1,7 @@
 # Live Links
 
+[Home](Home) › [All guides](Guide-Directory) › Avatar and events
+
 > **In short:** A live link keeps one value following another for as long as it is on: your voice level drives an avatar glow, your heart rate drives a blush, "OBS is recording" drives a red light. You pick what to watch, what to change and how it moves. Nothing is sent as text.
 
 | You need | Time | Account |
@@ -258,3 +260,7 @@ Use 0 to 1 instead of 1 to 0, and use **Flip it** to reverse.
 
 ## Related
 [Reactions](Reactions-Guide) · [Avatar link](Avatar-Link-Guide) · [Heart rate](Heart-Rate-Guide) · [OBS](OBS-Guide) · [Counters](Counters-Guide)
+
+---
+
+← [Reactions](Reactions-Guide)  ·  **[Counters](Counters-Guide) →**

@@ -1,5 +1,7 @@
 # Accounts and Keys Guide
 
+[Home](Home) › [All guides](Guide-Directory) › Help
+
 > **In short:** Most of MagicChatbox needs no account at all. A few features need an account or a key from another company. Find your goal in the table, open that one expander and follow the steps. Keys are saved encrypted for your Windows account and never shown again.
 
 ## Which do I need?
@@ -21,7 +23,7 @@
 | Show weather | Nothing ([Weather](#weather)) | Free |
 | Show my osu! song | The tosu app ([osu!](#osu)) | Free |
 
-![Options, Accounts and downloads, Cloud accounts](images/app/t-voice-provider-accounts--cloud-accounts.webp)
+![Online accounts with provider filters for each voice step](images/app/voice-accounts.png)
 
 ## Quick start
 
@@ -33,7 +35,7 @@
 
 ## Where keys go
 
-- **AI and speech keys** (OpenAI, Anthropic Claude, Google Gemini, xAI Grok, Deepgram, DeepL, Azure Speech, ElevenLabs, AssemblyAI, LM Studio): **Options > Voice and AI > Accounts and downloads > Cloud accounts**. Each provider has its own card with a **Paste API key** button. The **Show accounts for** filter (All, Speech to text, Text to speech, Translation, AI processing) narrows the list.
+- **Voice and AI** — Search settings for **Online accounts**. Filter by **Hear me**, **Improve**, **Translate** or **Speak**. Select **Connect** on the provider card. Return to [Voice](Voice-and-AI-Guide) to choose it for the matching step.
 - **Everything else** is set on that feature's own Options page (Spotify, Twitch, Heart rate, Discord, OBS, Voicemod).
 
 > [!NOTE]
@@ -55,7 +57,7 @@
 3. Open <https://platform.openai.com/settings/organization/api-keys>.
 4. Create a standard secret key (not an Admin key) and copy it at once.
 
-**Paste it:** **Options > Voice and AI > Accounts and downloads > Cloud accounts**, card **OpenAI account**. Press **Connect with OpenAI**, then fill **Organization ID** (**Paste your Organization ID**) and **API key** (**Paste your API key**) and press **Connect OpenAI**. The card also has **Terms of use** and **My usage** links that open in your browser.
+Open **Online accounts → OpenAI → Connect**. Paste the key into the connection form. After connecting, select **OpenAI** in the matching step on the **Voice** page.
 
 **Gotcha:** connecting sends one small test request to OpenAI, which can be billed.
 
@@ -77,7 +79,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 3. Press **Create key**, name it and create it.
 4. Copy the full key at once. The console shows it only once.
 
-**Paste it:** **Cloud accounts**, card **Anthropic Claude**, button **Paste API key**. Then choose Anthropic as the AI processor on the **AI processing** tab.
+Open **Online accounts → Anthropic Claude → Connect**. Paste the key into the connection form. After connecting, select **Anthropic Claude** in the matching step on the **Voice** page.
 
 **Gotcha:** if **Create key** is missing or greyed out, your role or your organization may not allow creating keys.
 
@@ -98,7 +100,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 2. Open <https://aistudio.google.com/api-keys> (Google's guide: <https://ai.google.dev/gemini-api/docs/api-key>).
 3. Press **Create API key** and copy it.
 
-**Paste it:** **Cloud accounts**, card **Google Gemini**, button **Paste API key**.
+Open **Online accounts → Google Gemini → Connect**. Paste the key into the connection form. After connecting, select **Google Gemini** in the matching step on the **Voice** page.
 
 **Gotcha:** a brand-new key can answer HTTP 401 for about a minute. Wait and try again.
 
@@ -120,7 +122,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 3. Open <https://console.x.ai/team/default/api-keys> and generate a key.
 4. Copy it at once.
 
-**Paste it:** **Cloud accounts**, card **Grok by xAI**, button **Paste API key**. For a Grok voice that is not in the list, type its voice ID under **Other voice ID (advanced)**: letters, numbers, `-` or `_`, up to 128 characters.
+Open **Online accounts → Grok by xAI → Connect**. Paste the key into the connection form. After connecting, select **Grok by xAI** in the matching step on the **Voice** page.
 
 **Gotcha:** the account needs credits before the first call works.
 
@@ -141,7 +143,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 2. In the dashboard, open **Workspace > Manage > API Keys** (path from AssemblyAI's FAQ; the menu may differ).
 3. Press **Create New API Key** and copy it.
 
-**Paste it:** **Cloud accounts**, card **AssemblyAI**, button **Paste API key**. Then pick **AssemblyAI data region** (Global, US or EU) under Voice setup.
+Open **Online accounts → AssemblyAI → Connect**. Paste the key into the connection form. After connecting, select **AssemblyAI** in the matching step on the **Voice** page.
 
 **Gotcha:** when the balance reaches zero without auto-pay, AssemblyAI pauses access until you add credit. MagicChatbox shows "Add credit in the AssemblyAI dashboard".
 
@@ -161,7 +163,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 1. Create an account at <https://console.deepgram.com/signup>.
 2. In the Console, create an API key and copy it at once.
 
-**Paste it:** **Cloud accounts**, card **Deepgram**, button **Paste API key**.
+Open **Online accounts → Deepgram → Connect**. Paste the key into the connection form. After connecting, select **Deepgram** in the matching step on the **Voice** page.
 
 **Gotcha:** speech and text go to `api.deepgram.com` only while you pick Deepgram.
 
@@ -183,7 +185,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 3. Open the resource's **Keys and Endpoint** page.
 4. Copy one key and note the region (the place the resource lives, for example `westeurope`).
 
-**Paste it:** **Cloud accounts**, card **Azure Speech**: type the **Speech resource region**, then press **Paste API key**.
+Open **Online accounts → Azure Speech → Connect**. Enter the key and region from the same Speech resource. After connecting, select **Azure Speech** in the matching step on the **Voice** page.
 
 **Gotcha:** the region must be the one where the resource was created. A mismatch makes the check fail.
 
@@ -204,7 +206,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 2. Open <https://elevenlabs.io/app/developers/api-keys>.
 3. Create a key and copy it at once.
 
-**Paste it:** **Cloud accounts**, card **ElevenLabs**, button **Paste API key**. Then pick a voice from the list or paste a voice ID in the speech settings.
+Open **Online accounts → ElevenLabs → Connect**. Paste the key into the connection form. After connecting, select **ElevenLabs** in the matching step on the **Voice** page.
 
 **Gotcha:** on the free plan, ElevenLabs' pricing page says Voice Library voices cannot be used through the API. Use a voice from your own library.
 
@@ -225,7 +227,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 2. Open <https://www.deepl.com/your-account/keys> (the **API Keys** tab).
 3. Create a key and copy it. Free keys end in `:fx`.
 
-**Paste it:** **Cloud accounts**, card **DeepL**, button **Paste API key**. Then choose DeepL under **Translate with** on the **Translation** tab.
+Open **Online accounts → DeepL → Connect**. Paste the key into the connection form. After connecting, select **DeepL** in the matching step on the **Voice** page.
 
 **Gotcha:** MagicChatbox sends keys ending in `:fx` to `api-free.deepl.com` and other keys to `api.deepl.com`, so a key must match its plan.
 
@@ -242,10 +244,10 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 **Free or paid:** free to run. Nothing is sent online while you use them.
 
 **Get it**
-1. For speech and translation models: **Options > Voice and AI > Accounts and downloads > Local models**, press **Download model** (the size is shown) or **Use local files...**.
+1. Search for **Local models**. Choose the task, language and size, then select **Download** or **Use local files**.
 2. For Ollama: install it from its site and start it. MagicChatbox talks to `http://127.0.0.1:11434/` by default.
-3. For LM Studio: install it, load a model and start its local server. MagicChatbox's LM Studio default is `http://127.0.0.1:1234/v1/`. LM Studio has a card in **Cloud accounts** where you can paste a token, but only if your server asks for one.
-4. Then pick the local provider on the **AI processing** tab (**Ollama on this PC** or **LM Studio on this PC**).
+3. For LM Studio: install it, load a model and start its local server. MagicChatbox's LM Studio default is `http://127.0.0.1:1234/v1/`. LM Studio has a card in **Online accounts** where you can paste a token, but only if your server asks for one.
+4. Open **Voice → Improve** and select **Ollama** or **LM Studio**. Choose a model that your local server has loaded.
 
 **Gotcha:** switching off Ollama's cloud features in Ollama also removes its cloud models and web search. Check Ollama's own FAQ (<https://docs.ollama.com/faq>).
 
@@ -263,7 +265,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Get it:** get the address and key from the service's own docs.
 
-**Paste it:** on the **AI processing** tab, type the address into **Chat address (optional)** (the field shows `https://api.openai.com/v1` as an example) and paste the key. Or press **Use a compatible server**.
+Open **Online accounts → OpenAI-compatible service → Connect**. Enter the service address and credentials requested in the connection form. After connecting, select **OpenAI-compatible service** in the matching step on the **Voice** page.
 
 **Gotcha:** leave the address empty to use OpenAI itself. With an address set, your message and key go to that address, not to OpenAI.
 
@@ -481,9 +483,9 @@ Used by: [Time and Weather](Time-and-Weather-Guide).
 <summary><b>Speak your own words in a cloud voice</b></summary>
 
 1. Pick a voice provider in the table (for example [ElevenLabs](#elevenlabs)) and get its key.
-2. Open **Options > Voice and AI > Accounts and downloads > Cloud accounts**.
-3. Press **Paste API key** on that card.
-4. Choose the provider as your speech engine in Voice setup.
+2. Search settings for **Online accounts** and filter by **Speak**.
+3. Select **Connect** on the provider card and enter the requested details.
+4. On **Voice**, turn on **Speak** and choose the provider and a voice.
 5. Preview a voice. If it fails, check the key and your Internet Access permission.
 
 </details>
@@ -492,8 +494,8 @@ Used by: [Time and Weather](Time-and-Weather-Guide).
 <summary><b>Translate what you say before it reaches the chatbox</b></summary>
 
 1. Get a [DeepL](#deepl) key, or use an AI key from [OpenAI](#openai) or [Google Gemini](#google-gemini).
-2. Paste it in **Cloud accounts**.
-3. On the **Translation** tab choose your translator under **Translate with**.
+2. Find the provider in **Online accounts**, select **Connect** and enter the key.
+3. In **Voice → Translate**, choose **DeepL** or select **Use my AI step** after configuring **Improve**. Choose the target language.
 4. Start listening (see [Voice and AI](Voice-and-AI-Guide)).
 
 </details>
@@ -546,3 +548,7 @@ That is on purpose. Keys are saved encrypted for your Windows account and never 
 ## Related
 
 [Voice and AI](Voice-and-AI-Guide) · [Spotify](Spotify-Guide) · [Twitch](Twitch-Guide) · [Heart Rate](Heart-Rate-Guide) · [OBS](OBS-Guide) · [Discord](Discord-Guide) · [Privacy and Permissions](Privacy-and-Permissions) · [Integrations](Integrations-Guide)
+
+---
+
+[← Home](Home)  ·  **[Settings](Updates-and-Settings-Guide) →**

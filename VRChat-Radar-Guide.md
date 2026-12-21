@@ -1,5 +1,7 @@
 # VRChat Radar
 
+[Home](Home) › [All guides](Guide-Directory) › Tools
+
 > **In short:** Shows your world, how many people are there, who arrives or leaves and when you take a photo, in your chatbox, by reading VRChat's own log. It can also flash a parameter on your avatar when you take a photo.
 
 | You need | Time | Account |
@@ -204,3 +206,7 @@ Switch **Which line to show** to **Only speak up when people come and go**, or *
 
 ## Related
 [Integrations](Integrations-Guide) · [Avatar Link](Avatar-Link-Guide) · [Counters](Counters-Guide) · [Privacy and permissions](Privacy-and-Permissions)
+
+---
+
+← [Window Activity](Window-Activity-Guide)  ·  **[Discord](Discord-Guide) →**
