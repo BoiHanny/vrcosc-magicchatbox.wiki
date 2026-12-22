@@ -132,6 +132,8 @@ These change the panel inside the app, not your chatbox.
 
 </details>
 
+Spotify comes back by itself after an outage. If your sign-in has expired, you are asked to sign in again. While Spotify is in privacy mode or a private session, the song and its lyrics are hidden from others. This is only complete when you play in the Spotify desktop app, not in a browser.
+
 ## What gets sent
 <details>
 <summary>Chatbox lines and avatar parameters</summary>

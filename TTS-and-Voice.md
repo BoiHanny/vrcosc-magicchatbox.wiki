@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+> This page is for the **Classic app (0.9.x)**. This page is about MagicChatbox 0.9. For 1.1, see [Voice and AI](Voice-and-AI-Guide). OpenAI ends its voice models on 6 January 2027.
 
 # **TTS & Voice**
 ## Speak your messages out loud, and dictate them with your voice.

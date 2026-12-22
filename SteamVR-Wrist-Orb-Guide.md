@@ -8,7 +8,7 @@ The wrist Orb runs in SteamVR on your PC. You can use it with controllers alone.
 
 ## Open the panel with a controller
 
-1. Start MagicChatbox and SteamVR. Allow **SteamVR wrist Orb** during setup, or enable the wrist panel and VR controls in Options.
+1. Start MagicChatbox and SteamVR. New profiles start with the SteamVR Orb switched on in first setup. Otherwise enable the wrist panel and VR controls in Options.
 2. In **Wrist panel**, choose the wrist you want to wear it on. Start with **Open from the orb**.
 3. Turn that wrist towards your face as if checking a watch. Point at the Orb with the other controller and squeeze its trigger. On your right wrist, use the left controller.
 4. Point at a button to highlight it, then press the trigger. Try switching between **Voice** and **Control** before using a send button.
@@ -61,6 +61,8 @@ Open **Control → gear → Placement**. Pick a spot that suits how you play.
 
 ## Adjust the fit
 
+The wrist panel is flat. On your PC, **Options → Wrist panel** groups its settings into **Show it**, **Place**, **Look**, **Control**, **Extras** and **More**. **Posture** and **Panel sharpness** are under **More → Size and sharpness**. For lyrics floating by the panel, see [Lyrics](Lyrics-Guide#lyrics-in-vr-and-by-the-desktop-orb).
+
 Open the gear in **Control**, then select the page title between the arrows. Pick **Placement** to change how the panel sits, **Grab and move** to adjust the grip controls or **Look and size** to change sharpness and transparency.
 
 [![Nine wrist settings pages including Placement, Visibility and Eye alignment](images/app/watch-jump.png)](images/app/watch-jump.png)
@@ -70,6 +72,8 @@ If it sits over your hand, check the selected wrist and adjust its position in t
 [![Look and size with panel sharpness, floating layers, Glass and the transparency slider](images/app/watch-picture.png)](images/app/watch-picture.png)
 
 ## Eye tracking
+
+Eye tracking is not decided during setup. If your headset has eye tracking, the wrist panel asks **Want to use your eyes?** Nothing uses your eyes until you say **Yes**. Until then the panel only checks whether your headset has eye tracking. Your gaze is never saved or sent.
 
 1. Enable and calibrate eye tracking on the headset. Your connection also needs to pass eye input to SteamVR.
 2. Allow **Eye gaze** in Privacy and choose **Eyes** in the panel settings. This permission is optional. MagicChatbox does not save, log or send gaze data.

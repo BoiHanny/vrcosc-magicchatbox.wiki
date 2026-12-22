@@ -104,7 +104,7 @@ Step 2 of 3 and optional. The values stay hidden until you press **Reveal and ed
 | **Save changes** | Keeps the profile. | - |
 | **Forget profile…** | Removes the whole profile; units, zones, connections and permissions are kept. | - |
 | **Skip for now** | Leaves it empty. | - |
-| **Today / 7 days / 30 days / All time** | Shows your counted average, lowest, highest, time tracked and calories on this PC. | Today |
+| **Today / 7 days / 30 days / All time** | Shows your counted average, lowest, highest, time tracked and calories, counted since MagicChatbox started. Nothing is saved. | Today |
 
 Calories count from when MagicChatbox started, are rounded down and never go below 0. They are an estimate.
 
@@ -225,7 +225,7 @@ Details: `{heart}`, `{bpm}`, `{unit}`, `{trend}`, `{word}`, `{zonebar}`, `{zone}
 
 ![Options, Heart rate, On your avatar](images/app/t-heart-rate--on-your-avatar.webp)
 
-Separate from the chatbox line. Needs Avatar Link and avatar-write permission. The card says **Ready**, or **Nothing is being sent** with the reason; **Review avatar access** takes you to fix it.
+Separate from the chatbox line. When the band stops, the heart rate is taken off your avatar. Needs Avatar Link and avatar-write permission. The card says **Ready**, or **Nothing is being sent** with the reason; **Review avatar access** takes you to fix it.
 
 | Setting | What it does | Default |
 |---|---|---|

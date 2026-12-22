@@ -305,7 +305,7 @@ See [Counters](Counters-Guide).
 | **Warn me on this computer** | **Message** | The same, coloured as a warning |
 | **Tell me something is wrong** | **Message** | The loudest of the three |
 | **Mark a moment** | **Label (optional)** | Saves a timestamp on this computer. Empty label saves "Moment" |
-| **Webhook** | **HTTP method** (POST, GET, PUT, PATCH, DELETE), **URL**, **Request body**, **Headers (JSON)** | Sends an HTTP request to a service you control. Use `{secret.name}` for a saved credential and `{event.after:json}` or `{event.after:url}` to insert values safely |
+| **Webhook** | **HTTP method** (POST, GET, PUT, PATCH, DELETE), **URL**, **Request body**, **Headers (JSON)** | Sends an HTTP request to a service you control. A reaction with only a webhook step sends too, also if you had it switched on before Preview 6. Use `{secret.name}` for a saved credential and `{event.after:json}` or `{event.after:url}` to insert values safely |
 
 </details>
 

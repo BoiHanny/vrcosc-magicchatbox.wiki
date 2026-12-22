@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is for the **Classic app (0.9.x)**. Using MagicChatbox 1.1? See the [new app guides](Home).
+> This page is for the **Classic app (0.9.x)**. This page is about MagicChatbox 0.9. For 1.1, see [Lyrics](Lyrics-Guide).
 
 # **Lyrics**
 ## Show the line that is playing right now, in time with the music.

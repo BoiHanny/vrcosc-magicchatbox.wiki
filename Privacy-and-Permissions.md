@@ -33,7 +33,7 @@ Some other integrations (VTube Studio, Home Assistant, Windows app audio) ask fo
 
 ## Orb and wrist controls
 
-The [desktop Orb](Desktop-Orb-Guide) and [SteamVR wrist panel](SteamVR-Wrist-Orb-Guide) use the permissions of each feature you open. Eye tracking is a separate choice. Gaze stays on your PC and is never logged, saved or sent. You can use a controller without enabling eye tracking. If you share your desktop, check which panels and captions are in the capture.
+The [desktop Orb](Desktop-Orb-Guide) and [SteamVR wrist panel](SteamVR-Wrist-Orb-Guide) use the permissions of each feature you open. Eye tracking is a separate choice: nothing is decided during setup, and if your headset has eye tracking the wrist panel asks you first. Gaze stays on your PC and is never logged, saved or sent. You can use a controller without enabling eye tracking. If you share your desktop, check which panels and captions are in the capture.
 
 ## What leaves your PC
 

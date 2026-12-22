@@ -22,7 +22,7 @@ MagicChatbox reads the model’s hotkey names and IDs. A connection token is sav
 
 ## If it does not work
 
-If the list is empty, assign a hotkey to the model first. Refresh after changing models.
+If the list is empty, assign a hotkey to the model first. Refresh after changing models. VTube Studio reconnects by itself; while it is not connected, the hotkey is not sent.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 

@@ -15,7 +15,7 @@
 
 ## Quick start
 1. In VRChat open the Action Menu, **Options**, **OSC**, and set it to **Enabled**.
-2. In MagicChatbox turn the **Chatbox** switch on. Off stops only the text sent to the chatbox; integrations and reactions keep running.
+2. In MagicChatbox turn the **Chatbox** switch on. Off stops the chatbox text, avatar values and microphone presses sent to VRChat; integrations and reactions keep running.
 3. Open the **Composer**. Add what you want from the **Add to the message** strip. Use **+ Your text** for a line of your own.
 4. Read the size line above the timeline, for example "Worst case: fits. 67 of 144 characters, 2 of 9 rows".
 5. Click the box that says **Send a chat message**, type, and press **Enter**.
@@ -176,7 +176,7 @@ You choose which steps a lane allows. The **Fits** button shows what was shorten
 <details>
 <summary><b>Hide words and worlds</b></summary>
 
-Under **Options**, **Privacy and safety**, the **Hidden words and worlds** tab holds two lists. **Words to hide** turns a listed word into `***` before it reaches VRChat; match **Whole word**, **Part of a word** or **Pattern**. **Worlds where the chatbox is off** stops any chatbox text in the worlds you add. Both lists stay on your PC.
+Under **Options**, **Privacy and safety**, the **Hidden words and worlds** tab holds two lists. **Words to hide** turns a listed word into `***` before it reaches VRChat; match **Whole word**, **Part of a word** or **Pattern**. **Worlds where the chatbox is off** stops any chatbox text in the worlds you add. If you use this list and your world is not known, nothing is sent and you see why. MagicChatbox needs VRChat on this PC and **VRChat Log Reader** allowed in Privacy. Both lists stay on your PC.
 
 </details>
 

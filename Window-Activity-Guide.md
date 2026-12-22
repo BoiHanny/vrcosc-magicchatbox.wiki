@@ -18,7 +18,7 @@
 5. Done: the chatbox shows `On desktop ⁱⁿ <app>`, and private apps show `🔒 App`.
 
 > [!NOTE]
-> Window titles can reveal file names and who you chat with. Check what the line shows before going into a busy instance. On the tile, **APP IN VR** includes the app name while you are in VR. Titles of private browser windows (InPrivate, Incognito and similar) are hidden by default; this comes in the next update. Before it, mark your browsers **Private**.
+> Window titles can reveal file names and who you chat with. Check what the line shows before going into a busy instance. On the tile, **APP IN VR** includes the app name while you are in VR. Page titles only show for normal Microsoft Edge windows. Private Edge windows and all other browsers, such as Chrome and Firefox, show only the app name, because MagicChatbox cannot tell if their window is private.
 
 ## What you can do with it
 - **Friendly app names**: Discord, not its file name. [See What people see](#what-people-see).
@@ -86,6 +86,8 @@ Live examples are shown, such as **On desktop, with an app called Firefox:**.
 | Hide or cut parts of window titles | Turns on your own rules. | Off |
 | Add a rule | Adds a rule for every app. Each has **Rule on**, **What the rule does** and **Words to match**. Choices: **Hide the whole title**, **Only show titles that match**, **Cut out the matching words**. | None |
 | Show nothing at all for apps marked private | Hides a private app completely instead of showing your stand-in name. | Off |
+
+Words that you cut stay cut, also when a rewrite rule changes the title. If the rewrite would bring them back, only the app name is shown. If a rule takes too long to finish, the title is hidden.
 
 </details>
 

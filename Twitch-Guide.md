@@ -107,6 +107,8 @@ These go to your Twitch chat, not the chatbox.
 
 </details>
 
+Twitch comes back by itself after an outage. If your access key is no longer accepted, connect Twitch again.
+
 ## What gets sent
 <details>
 <summary>Chatbox line and network</summary>

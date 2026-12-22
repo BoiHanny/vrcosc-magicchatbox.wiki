@@ -120,6 +120,8 @@ Event tokens: `{user}` `{unique_id}` `{message}` `{gift}` `{count}` `{amount}` `
 
 </details>
 
+TikTok comes back by itself after an outage or a short pause that TikTok asks for.
+
 ## What gets sent
 <details>
 <summary>Chatbox lines and network</summary>

@@ -196,7 +196,7 @@ Open **Options**, **Updates** (no screenshot here).
 
 1. Press **Check for updates**. The page shows **Installed version**, **Latest on GitHub** and the last check.
 2. Optional: **Read release notes** opens the change list in your browser.
-3. Press **Update and restart** (also shown as **Update now**). MagicChatbox saves your changes, downloads and checks the new version, restarts, and goes back to the old file by itself if the new one does not start.
+3. Press **Update and restart** (also shown as **Update now**). MagicChatbox saves your changes, downloads and checks the new version, restarts, and goes back to the old file by itself if the new one does not start. A slow download may take up to an hour. An update that could not start is not offered again by itself.
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -210,6 +210,8 @@ Open **Options**, **Updates** (no screenshot here).
 | **Reset Updates…** | Resets stable channel, test channel and startup check. Sign-ins, backup retention and other preferences are kept. | n/a |
 
 A **Show developer options** switch at the bottom reveals developer-only switches. Nothing changes unless you turn one on.
+
+Settings that cannot be read are kept, not replaced, and you get a notice. If MagicChatbox cannot restore a backup, you can choose **Cancel the restore and start** and keep the data you have.
 
 <details>
 <summary><b>What the update check sends</b></summary>

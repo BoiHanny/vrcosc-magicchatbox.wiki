@@ -14,7 +14,7 @@ In **Integrations**, open **Hidden** if Windows app audio is missing. Show its t
 
 1. Start playback in the app you want to control. Scan for apps and choose one with a single active playback session.
 2. Approve that app. The volume test halves its volume for three seconds, so try it before going live.
-3. Choose the volume action in Reactions. Check your target after restarting the playback app.
+3. Choose the volume action in Reactions. Check your target after restarting the playback app. After that app was updated or moved, you may need to approve it again.
 
 ## What gets shared
 

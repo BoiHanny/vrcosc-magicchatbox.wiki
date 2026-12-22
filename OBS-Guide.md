@@ -66,6 +66,8 @@ One page, no tabs.
 
 </details>
 
+With OBS Studio Mode on, a scene switch waits in preview.
+
 ## What gets sent
 <details>
 <summary>Chatbox line and what goes to OBS</summary>

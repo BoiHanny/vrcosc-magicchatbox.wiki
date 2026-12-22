@@ -22,7 +22,7 @@ The local connection reads the timer and split name. Controls can change a real 
 
 ## If it does not work
 
-If there is no split name, check that a splits file is loaded and the timer has started.
+Split names and times are shown in a cleaner form. If there is no split name, check that a splits file is loaded and the timer has started.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 

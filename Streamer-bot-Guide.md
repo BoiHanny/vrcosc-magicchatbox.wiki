@@ -22,7 +22,7 @@ The connection is local. Review what the approved action does in Streamer.bot, i
 
 ## If it does not work
 
-If the server connects but a cue stays quiet, check the exact name and the allowed actions.
+If the server connects but a cue stays quiet, check the exact name and the allowed actions. The status also tells you when Streamer.bot cannot be reached, needs the correct password, refused the event connection or lacks some event types.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 

@@ -1,6 +1,6 @@
 # MagicChatbox for Windows
 
-These guides cover the Windows app through Preview 5. The Orb, System Stats and experimental integrations require Preview 5 or later.
+These guides cover the Windows app through Preview 6. The Orb, System Stats and experimental integrations require Preview 5 or later.
 
 New here? [Set up your first VRChat message](Getting-Started-Guide#quick-start) in about five minutes. You can start on desktop without a headset.
 

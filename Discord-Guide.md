@@ -148,7 +148,7 @@ The nine voice presets: Detailed, Compact, Minimal, Speaker Count, Count Only, M
 | `/avatar/parameters/DiscordVCCount` | Float | same |
 | `/avatar/parameters/DiscordSpeaking` | Bool | same |
 
-They go back to false or 0 when the module resets.
+Mute and deafen reach the avatar at once. They go back to false or 0 when the module resets.
 
 **Privacy.** Channel and speaker names can appear in your chatbox, where people in your instance can read them. Rich Presence sends your two profile lines to Discord.
 

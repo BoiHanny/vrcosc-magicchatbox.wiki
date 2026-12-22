@@ -12,7 +12,7 @@ In **Integrations**, open **Hidden** if Home Assistant is missing. Show its tile
 
 [![Home Assistant settings in MagicChatbox](images/app/settings-home-assistant.png)](images/app/settings-home-assistant.png)
 
-1. Allow Home Assistant, enter your server address and connect using a token from your own server.
+1. Allow Home Assistant, enter your server address and connect using a token from your own server. If you change the address, the saved access token, approved entity IDs and helper choices are removed.
 2. Approve only the scenes or helpers you need. Start with a lighting scene or a test helper.
 3. Choose an approved target in Reactions. To show a state, select the helper and enable its output separately.
 
@@ -22,7 +22,7 @@ Your server receives requests for the selected targets. Keep the token private a
 
 ## If it does not work
 
-If a reaction has no target, check the approved list and reconnect if the server address changed.
+Home Assistant reconnects by itself and gets up to 20 seconds to finish an action. An action that was sent but not answered may still be running: check it in Home Assistant, or wait up to 30 seconds before you run it again. If the token is rejected, create a new one and paste it. If a reaction has no target, check the approved list.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 

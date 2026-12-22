@@ -13,7 +13,7 @@
 ## Quick start
 1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox `.exe`. Keep it in a folder your Windows account can write to.
 2. Double-click it. If Windows shows a warning, [check the publisher](Why-Closed-Source-and-Security) before continuing.
-3. In the **Welcome to MagicChatbox** wizard, go through **Your privacy**, **Your VRChat** and **Your connection**.
+3. In the **Welcome to MagicChatbox** wizard, go through **Your privacy**, **Your VRChat** and **Your connection**. New profiles start with the Desktop Orb and the SteamVR Orb switched on in first setup. Eye tracking is not decided there: if your headset has it, the wrist panel asks you. If you never finished first setup, you see these choices again.
 4. In VRChat: Action Menu, **Options**, **OSC**, switch on **Enabled**.
 5. Back in MagicChatbox press **Check connection**, then **Open MagicChatbox**.
 6. Turn on a status on the **Status** page, or an integration on the **Integrations** page.
@@ -34,7 +34,7 @@
 | Part | What it does |
 |---|---|
 | Page tabs | **Integrations**, **Composer**, **Status**, **Reactions**, **Chat & Voice** and **Options**. |
-| **Chatbox** switch | Turns chatbox text on or off. Off stops only the text. Reactions and integrations keep running. |
+| **Chatbox** switch | Turns chatbox text on or off. Off also stops avatar values and microphone presses to VRChat. Reactions and integrations keep running. |
 | **Microphone** | Your VRChat microphone. OFF means muted. |
 | **Orb** | [Keep a floating shortcut](Desktop-Orb-Guide) when you minimize or close the main window. |
 | **Help** | Help, the wiki and the community. |

@@ -43,6 +43,10 @@ For a longer conversation, click once and choose **Voice**. You can start or sto
 
 ![Voice controls while listening on the Orb](images/app/voice-orb.png)
 
+## Lyrics by the Orb
+
+While a song plays, the line being sung floats above or below the Orb. Clicks go through it. Set it under **Options → Orb**, **Lyrics by the orb**. See [Lyrics](Lyrics-Guide#lyrics-in-vr-and-by-the-desktop-orb).
+
 ## Show stats without sending them
 
 In **Integrations**, open **System Stats**. Turn on the readings you want, then choose **Orb** in the output controls. Leave **Desktop** and **VR** chatbox output off if the numbers are just for you. **Reactions** is a separate choice.

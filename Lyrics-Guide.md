@@ -11,9 +11,9 @@
 ![The Lyrics look](images/app/int-lyrics-look.webp)
 
 ## Quick start
-1. Open **Options**, **Lyrics**, **Players and timing**. Under **Which players to follow** check that **Follow Spotify**, **Follow Media link**, or both are on. After the next update they are on by default; before it, turn them on yourself.
+1. Open **Options**, **Lyrics**, **Players and timing**. Under **Which players to follow** check that **Follow Spotify**, **Follow Media link**, or both are on. Lyrics is on by default for both players. Updating to Preview 6 switches Lyrics on once, also if you had switched it off. Switch it off again and it stays off.
 2. Spotify needs to be connected first ([Spotify](Spotify-Guide)). Media link needs **Media Session** allowed in **Privacy and safety** ([Music and Media](Music-and-Media-Guide)).
-3. Allow **Internet Access** in **Privacy and safety** to look songs up online. Without it no online lookup happens and only your own .lrc files work. A lookup sends the track title and artist, and the album and length when known, to LRCLIB.
+3. Allow **Internet Access** in **Privacy and safety** to look songs up online. Lyrics never allows a player or internet access for you. Without it no online lookup happens and only your own .lrc files work. A lookup sends the track title and artist, and the album and length when known, to LRCLIB.
 4. Under **Show the words while I am on**, choose **Desktop**, **VR** or both.
 5. Play a song. Done: the page shows **Now singing**; while it searches it says "Looking for the words…".
 
@@ -27,6 +27,15 @@
 - **Your own .lrc files** first, then LRCLIB. [See Sources](#sources)
 - **Strictness**: choose more songs or fewer wrong guesses.
 
+## Lyrics in VR and by the desktop Orb
+
+The line being sung can also float above the wrist panel in VR and beside the Orb on your desktop. The text grows to fit long lines and has no box behind it. Clicks go through the lyrics by the desktop Orb.
+
+- **Desktop:** **Options → Orb**, **Lyrics by the orb**: **Show lyrics by the orb** (on), **Place** (**Automatic**, **Above**, **Below**), **Text size** (**Small**, **Normal**, **Large**) and **Background** (**None**, **Light**, **Soft**, **Solid**; default **None**). It needs the Lyrics feature on.
+- **VR:** **Options → Wrist panel**: **Show lyrics with the panel** (on), **Place** (**Above**, **Right**, **Left**), **Text size** and **Box behind the text** (off).
+
+When there are no words, MagicChatbox says why. Lyrics is also added to your Composer layout for desktop and VR. While Spotify is in privacy mode or a private session, the song and its lyrics are hidden from others. This is only complete when you play in the Spotify desktop app, not in a browser.
+
 ## Settings, tab by tab
 Open **Options** then **Lyrics**. Three tabs. Changes save as you make them.
 
@@ -38,11 +47,11 @@ Open **Options** then **Lyrics**. Three tabs. Changes save as you make them.
 
 | Setting | What it does | Default |
 |---|---|---|
-| Follow Spotify | Follows the track Spotify reports, with its own timing. Same switch as on the Spotify tile. | On (after the next update; before that, off until you turn it on) |
-| Follow Media link | Follows whatever Windows is playing. Same switch as on the Media link tile. | On (after the next update; before that, off until you turn it on) |
+| Follow Spotify | Follows the track Spotify reports, with its own timing. Same switch as on the Spotify tile. | On |
+| Follow Media link | Follows whatever Windows is playing. Same switch as on the Media link tile. | On |
 | Show the words while I am on | **Desktop** and **VR** chips: where the words show. | |
 | Keep lyrics available for reactions while hidden | Keeps lyrics collecting for reactions while the words are not shown. | |
-| −500 ms, −100 ms, +100 ms, +500 ms | Nudge timing. − moves words earlier, + later. The page shows the current offset or "in sync". | In sync |
+| −500 ms, −100 ms, +100 ms, +500 ms | Nudge timing. + shows words earlier, − shows them later. The page shows the current offset or "in sync". | In sync |
 | Reset timing | Clears the offset. | |
 | Break after silence | Silence this long counts as an instrumental break (1 to 120 seconds). | 8 seconds |
 | Keep the last line for | How long the last line stays before the ♪ marker takes over (1 to 60 seconds). | 6 seconds |
@@ -136,7 +145,7 @@ Long lines scroll across the space left. The preview at the top shows your setti
 <details>
 <summary><b>Lyrics is off, or follows Spotify only</b></summary>
 
-Check that **Follow Spotify** or **Follow Media link** is on (they are on by default after the next update). Online lookups also need **Internet Access**. For other players, also turn on the lyrics chip on the Media link tile.
+Check that **Follow Spotify** or **Follow Media link** is on. Online lookups also need **Internet Access**. For other players, also turn on the lyrics chip on the Media link tile.
 
 </details>
 

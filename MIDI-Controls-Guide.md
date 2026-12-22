@@ -22,7 +22,7 @@ The app reads the selected MIDI input. Review what each reaction will do before 
 
 ## If it does not work
 
-If a pad fires twice, check for overlapping mappings. If it never fires, check the input and channel.
+If nothing happens, check that a mapping matches the control you use, and check the input and channel. If the controller cannot be opened, check that it is plugged in and close other programs that may be using it. MagicChatbox keeps trying.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 

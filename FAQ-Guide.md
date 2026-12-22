@@ -101,7 +101,7 @@ VRChat drops chatbox messages that arrive too quickly. Also check the **Chatbox*
 <details>
 <summary><b>What does the Chatbox switch turn off?</b></summary>
 
-Only the text sent to the VRChat chatbox. Reactions and integrations keep running.
+The chatbox text, avatar values and microphone presses sent to VRChat. Reactions and integrations keep running.
 
 </details>
 

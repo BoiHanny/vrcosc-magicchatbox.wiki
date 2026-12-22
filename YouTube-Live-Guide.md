@@ -18,11 +18,11 @@ In **Integrations**, open **Hidden** if YouTube Live is missing. Show its tile a
 
 ## What gets shared
 
-Google receives the key and identifiers needed to request live chat events. Never show the key on stream.
+Google receives the key and identifiers needed to request live chat events. Never show the key on stream. The settings page links the **YouTube Terms of Service** and the **Google Privacy Policy**.
 
 ## If it does not work
 
-A connection can stay quiet until a selected event happens. Check live chat and your API quota.
+A connection can stay quiet until a selected event happens. If the video is not live yet, press **Check again** when the stream starts. If the YouTube daily limit is reached, MagicChatbox shows when it checks again.
 
 [All integrations](Integrations-Guide) · [Reactions](Reactions-Guide) · [Community help](https://magicchatbox.com/community.html)
 
