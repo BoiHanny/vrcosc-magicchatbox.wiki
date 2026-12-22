@@ -43,9 +43,9 @@ Open **Chat & Voice → Send to**. Each row has two switches. **Typed** controls
 
 ## Dictate one message
 
-Turn off **Live typing** before trying this. A dictation takes over the microphone: running captions pause and continue after it. If your voice settings changed meanwhile, they stay off and say so. While the voice assistant runs, dictation is off. You can change both in the audio settings on the **Voice** page: **When I dictate while captions are on** and **When I dictate while the voice assistant is on**.
+Turn off **Live typing** before trying this. A dictation takes over the microphone: running captions pause and continue after it. If your voice settings changed meanwhile, they stay off and say so. While the voice assistant runs, dictation is off. You can change both under **Your audio → More audio options** on the **Voice** page: **When I dictate while captions are on** and **When I dictate while the voice assistant is on**.
 
-**Listen on the wrist and the Orb** sends your words when you stop talking (**Send right away**). To check them first, set it to **Put in my message first** in the audio settings. The dictation shortcut and the Chat button always fill your message.
+**Listen on the wrist and the Orb** sends your words when you stop talking (**Send right away**). To check them first, set it to **Put in my message first** in **More audio options**. The dictation shortcut and the Chat button always fill your message.
 
 [![Dictating a message about meeting by the DJ booth in Chat and Voice](images/app/voice-dictate.png)](images/app/voice-dictate.png)
 
@@ -80,7 +80,7 @@ If the meter moves but captions stay empty, check the recognition language and t
 
 ## Languages, prompts and voices
 
-**Automatic unmute** is off until you turn it on: **Mute and unmute my VRChat mic for me** in the audio settings. It only opens a mute that MagicChatbox made itself. Your own mute always stays, and while you are muted, spoken text and clips do not play and you see why. Your VRChat microphone must be set to toggle, not push to talk.
+**Automatic unmute** is off until you turn it on: **Mute and unmute my VRChat mic for me**, under **More** in the **Speak** step on the **Voice** page. It only opens a mute that MagicChatbox made itself. Your own mute always stays, and while you are muted, spoken text and clips do not play and you see why. Your VRChat microphone must be set to toggle, not push to talk.
 
 **OpenAI voices:** OpenAI ends its voice models on 6 January 2027. When OpenAI stops them, MagicChatbox moves your voice to a Windows voice and tells you once. If you saved a Grok key, that note also has a **Use Grok** button. You can choose another voice before then.
 
@@ -156,7 +156,7 @@ Check the active setup at the top. Start listening, look under **You said** to c
 |---|---|
 | No meter movement | Check the selected input, hardware mute and Windows microphone access. Repeat **Test microphone**. |
 | Words are cut short | Move the threshold towards **Hears quiet** and lengthen the pause that ends a sentence. |
-| MagicChatbox sounds too quiet | In the speech settings, **MagicChatbox volume in Windows**: press **Set to 100%**. It applies to all your playback devices. MagicChatbox does not change this volume by itself. |
+| MagicChatbox sounds too quiet | On the **Microphone and routing** page, under **Where it goes**, find **MagicChatbox volume in Windows** and press **Set to 100%**. It applies to all your playback devices. MagicChatbox does not change this volume by itself. |
 | A template needs attention | Check the highlighted step, installed model, account and **Offline only** setting. |
 | The text is correct but silent | Check **Speak it**, the selected voice, volume and **Where**. Test **My ears** first. |
 | A typed message goes somewhere unexpected | Check the **Typed** column and the one-message arrow beside Send. |

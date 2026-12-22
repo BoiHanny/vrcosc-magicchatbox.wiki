@@ -61,7 +61,7 @@ Open **Control → gear → Placement**. Pick a spot that suits how you play.
 
 ## Adjust the fit
 
-The wrist panel is flat. On your PC, **Options → Wrist panel** groups its settings into **Show it**, **Place**, **Look**, **Control**, **Extras** and **More**. **Posture** and **Panel sharpness** are under **More → Size and sharpness**. For lyrics floating by the panel, see [Lyrics](Lyrics-Guide#lyrics-in-vr-and-by-the-desktop-orb).
+The wrist panel is flat. On your PC, **Options → Wrist panel** groups its settings into **Show it**, **Place**, **Look**, **Control**, **Extras**, **Floating lyrics** and **More**. **Posture** and **Panel sharpness** are under **More → Size and sharpness**. For lyrics floating by the panel, see [Lyrics](Lyrics-Guide#lyrics-in-vr-and-by-the-desktop-orb).
 
 Open the gear in **Control**, then select the page title between the arrows. Pick **Placement** to change how the panel sits, **Grab and move** to adjust the grip controls or **Look and size** to change sharpness and transparency.
 
