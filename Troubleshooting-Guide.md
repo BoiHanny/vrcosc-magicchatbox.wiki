@@ -8,7 +8,7 @@
 |---|---|---|
 | The app open and VRChat running | 2 to 5 minutes | None |
 
-![The Live panel: Preview, status set and away](images/app/live-panel.webp)
+[![The Live panel on the right shows the chatbox preview, status set, Away and voice controls.](images/app/composer-simple.png)](images/app/composer-simple.png)
 
 ## Quick start
 1. **VRChat**: Action Menu, **Options**, **OSC**, **Enabled** is on. Already on? Switch it off and on again.

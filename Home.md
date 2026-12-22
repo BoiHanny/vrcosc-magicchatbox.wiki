@@ -16,7 +16,7 @@ Start with [one dictated message](Voice-and-AI-Guide#dictate-one-message). Check
 
 ### Keep the game in view
 
-[Float the Orb over your desktop](Desktop-Orb-Guide) to reach music and voice controls. In SteamVR, [turn your wrist to open the panel](SteamVR-Wrist-Orb-Guide). Start with a controller and add [eye tracking](SteamVR-Wrist-Orb-Guide#eye-tracking) if you like.
+[Float the Orb over your desktop](Desktop-Orb-Guide) to reach music and voice controls. In SteamVR, [wear the Orb on your wrist, pin it in view or place it in your room](SteamVR-Wrist-Orb-Guide#choose-where-the-orb-lives). Start with a controller and add [eye tracking](SteamVR-Wrist-Orb-Guide#eye-tracking) if you like.
 
 ### Host a dance night
 
