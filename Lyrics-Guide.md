@@ -31,6 +31,8 @@
 
 The line being sung can also float above the wrist panel in VR and beside the Orb on your desktop. The text grows to fit long lines and has no box behind it. Clicks go through the lyrics by the desktop Orb.
 
+[![Two lines of floating lyrics: the line being sung in large white text and the next line smaller below it](images/app/lyrics-floating.png)](images/app/lyrics-floating.png)
+
 - **Desktop:** **Options → Orb**, **Lyrics by the orb**: **Show lyrics by the orb** (on), **Place** (**Automatic**, **Above**, **Below**), **Text size** (**Small**, **Normal**, **Large**) and **Background** (**None**, **Light**, **Soft**, **Solid**; default **None**). It needs the Lyrics feature on.
 - **VR:** **Options → Wrist panel**: **Show lyrics with the panel** (on), **Place** (**Above**, **Right**, **Left**), **Text size** and **Box behind the text** (off).
 

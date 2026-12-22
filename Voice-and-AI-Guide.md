@@ -164,6 +164,8 @@ Check the active setup at the top. Start listening, look under **You said** to c
 
 For a saved audio file, use **Transcribe a recording** to make text or subtitles. For short clips, open **Soundboard**.
 
+[![Soundboard with sample clips: board tabs, search, master volume, Stop all, and tiles with shortcut keys and favourite stars](images/app/soundboard.png)](images/app/soundboard.png)
+
 ---
 
 [← Home](Home)  ·  **[OBS](OBS-Guide) →**
