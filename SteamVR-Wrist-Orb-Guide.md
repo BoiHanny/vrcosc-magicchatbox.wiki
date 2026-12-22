@@ -16,6 +16,8 @@ The wrist Orb runs in SteamVR on your PC. You can use it with controllers alone.
 
 ![Media controls and bottom navigation in the wrist panel](images/app/orb-media.png)
 
+The wide switch below the panel changes modes. Choose **Control → All** to find cards. Use **Open** to try one or **Add** to pin it. The arrows beside the page title move within the card. The arrows on the bottom row move through your shortcuts.
+
 ## Talk from the Orb
 
 Choose **Voice** to start or stop listening, check the last phrase, type a reply or replay a recent line. Set up your microphone, spoken language and destinations in [Voice & AI](Voice-and-AI-Guide) first.
@@ -24,7 +26,13 @@ Choose **Voice** to start or stop listening, check the last phrase, type a reply
 
 ## Adjust the fit
 
+Open the gear in **Control**, then select the page title between the arrows. Pick **Placement** to change how the panel sits, **Grab and move** to adjust the grip controls or **Look and size** to change sharpness and transparency.
+
+[![Nine wrist settings pages including Placement, Visibility and Eye alignment](images/app/watch-jump.png)](images/app/watch-jump.png)
+
 If it sits over your hand, check the selected wrist and adjust its position in the wrist panel settings. Reset the position to start over. Try the seated or lying-down setting if the usual wrist motion is awkward. If text looks fuzzy, increase the render resolution one step and check how it feels during play.
+
+[![Look and size with panel sharpness, floating layers, Glass and the transparency slider](images/app/watch-picture.png)](images/app/watch-picture.png)
 
 ## Eye tracking
 
@@ -32,6 +40,10 @@ If it sits over your hand, check the selected wrist and adjust its position in t
 2. Allow **Eye gaze** in Privacy and choose **Eyes** in the panel settings. This permission is optional. MagicChatbox does not save, log or send gaze data.
 3. Run **Check eye tracking** while wearing the headset. It checks for input for 30 seconds. The result describes availability without recording where you looked.
 4. Turn your wrist towards you and look at the Orb. Look at a control to highlight it and use the opposite trigger to select it. **Press by looking** is a separate option for supported controls.
+
+If the highlight lands beside the button, open **Eye alignment**. Look at the centre dot in each target and squeeze the trigger. Try switching between **Voice** and **Control** to check the result.
+
+[![Eye alignment with the first centre dot ready for a trigger press](images/app/watch-alignment.png)](images/app/watch-alignment.png)
 
 For protected actions such as sending a message, confirming a card or switching avatars, use the controller pointer. Looking at a control alone cannot approve a protected action.
 

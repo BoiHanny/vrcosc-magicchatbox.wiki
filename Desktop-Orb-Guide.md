@@ -17,13 +17,21 @@ The Orb is the small round button just above the taskbar in this example. It flo
 
 [![Hovering shows the current line, two recent messages and shortcuts beside the Orb](images/app/orb-hover.png)](images/app/orb-hover.png)
 
+## Put your favourite cards on the bar
+
+Click **Control** below the panel, then **All** at the bottom right. Choose **Open** to try a card or **Add** to keep it on the bar. **Remove** takes the shortcut off the bar and leaves the integration enabled if it was already on.
+
+[![All cards with Open, Add and Remove beside each card and Back at the bottom right](images/app/orb-all.png)](images/app/orb-all.png)
+
+Choose **Back** to return to the previous card. On a card with several pages, click its page title to jump straight to the one you want.
+
 ## Move the bubble
 
 Drag the unlocked bubble to a new spot or another monitor. If it stays put, open **Options → Orb → Move on screen**, choose a position and select **Lock here**. Use **Reset position** if a display change leaves it out of reach.
 
 The desktop position and the position in VRChat can differ. Check the visibility option for when VRChat is in front if the Orb dims or disappears. You can also change the size, opacity and gestures here.
 
-[![Desktop Orb settings with click, double-click, press and hold, position, size and opacity](images/app/orb-options.png)](images/app/orb-options.png)
+[![Desktop Orb options for position, size, opacity, reply chips and docking](images/app/orb-options.png)](images/app/orb-options.png)
 
 ## Talk from the Orb
 

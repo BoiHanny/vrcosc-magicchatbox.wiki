@@ -135,6 +135,8 @@ An online recogniser receives audio. A remote translation, rewrite or speaking s
 
 ## Use Voice on your desktop or wrist
 
+Choose **Voice** on the wide switch below the panel. Choose **Control** to reach your pinned cards again.
+
 [![Orb Voice panel showing a recognised phrase, stop listening, keyboard, recent lines and sounds](images/app/voice-orb.png)](images/app/voice-orb.png)
 
 - **Desktop** — Switch on **Orb** in the top bar. Minimize the window, click the floating Orb and choose **Voice**. [Desktop Orb guide](Desktop-Orb-Guide)
