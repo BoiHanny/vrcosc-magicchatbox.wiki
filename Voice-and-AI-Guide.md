@@ -88,9 +88,9 @@ If the meter moves but captions stay empty, check the recognition language and t
 
 Try a sentence in English with Japanese text as the result. In **Hear me**, choose English. Enable **Translate** and choose **Hy-MT3** after downloading it, **DeepL** after connecting your account, or **Use my AI step** with a configured model. Choose Japanese as the target language if supported. If a live translation fails, your original is not sent: choose **Try again**, **Edit in draft**, **Send original** or **Cancel**. A typed message still goes out as you wrote it. Check the result locally before enabling chatbox output. Leave **Speak** off for text alone.
 
-[![English recognition and Japanese translation with Finish setup on the translation step](images/app/voice-translate.png)](images/app/voice-translate.png)
+[![English recognition and Japanese translation, with Needs download on the translation step](images/app/voice-translate.png)](images/app/voice-translate.png)
 
-Try “Meet me by the DJ booth” and look for a result like “DJブースのそばで会おう”. If **Finish setup** appears as shown here, open the highlighted step and finish connecting the account or choose an installed model before testing.
+Try “Meet me by the DJ booth” and look for a result like “DJブースのそばで会おう”. If **Needs download** appears as shown here, download the model in the highlighted step, or choose another translator, before testing.
 
 ### Improve a message with AI
 

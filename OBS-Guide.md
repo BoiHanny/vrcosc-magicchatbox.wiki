@@ -10,6 +10,8 @@
 
 ![The OBS page](images/app/int-obs-page.webp)
 
+**Known issue:** on the OBS settings page some titles sit above the wrong card. The switches do what their own text says. The settings for a caption text file or caption web page do not show. Capture the caption window in OBS instead.
+
 ## Put your voice on stream
 
 For captions alone, choose the floating caption window under **Live speech** and add it as a **Window Capture** source in OBS. You can try this without connecting the OBS controls. [Choose a theme and test the result](Voice-and-AI-Guide#choose-a-look-for-obs).
@@ -34,7 +36,7 @@ Same PC and default port? Nothing else to change.
 - **Reactions control OBS:** scenes, start/stop recording or streaming, pause, replay buffer, virtual camera, muting inputs, studio-mode transition.
 - **Read-only mode:** turn off reaction control and OBS is never changed.
 - **OBS on another PC** with its address and port.
-- **Live captions** for stream, via the **Live captions and OBS** button (Window Capture, no OBS password needed).
+- **Live captions** for stream, with the caption window (Window Capture, no OBS password needed).
 
 ## Settings
 One page, no tabs.
@@ -47,7 +49,6 @@ One page, no tabs.
 | Setting | What it does | Default |
 |---|---|---|
 | OBS Studio on or off | Master switch, also the tile. Off means nothing from OBS reaches the chatbox. | Off |
-| Live captions and OBS | Opens the captions tools. | |
 | Where OBS is | Address of the PC running OBS. Leave it unless OBS is on another PC. | `127.0.0.1` |
 | Password | Your OBS WebSocket password. **Paste**, then **Save password**. | None |
 | Clear saved password… | Removes the saved password from this PC only. | |
