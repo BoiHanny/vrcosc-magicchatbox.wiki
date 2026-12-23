@@ -11,7 +11,7 @@
 |---|---|---|
 | The Chatbox switch on and a Status line in your Composer layout | 3 minutes | None |
 
-![A status line showing now](images/app/cx-status.webp)
+![The Status tile on the Integrations page, showing the current status](images/app/cx-status.webp)
 
 ## Quick start
 1. Open the **Status** page.
@@ -38,7 +38,7 @@ If you see "Your layout has no Status line yet.", add the Status line in the Com
 <details>
 <summary><b>Status page</b>: sets, statuses, timing</summary>
 
-![A set card on the Status page](images/app/ui-status-set-card.webp)
+![The Status set card in the Live panel, with Auto-cycle on](images/app/ui-status-set-card.webp)
 
 | Control | What it does | Default |
 |---|---|---|

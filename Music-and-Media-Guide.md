@@ -100,7 +100,7 @@ If the Composer item for music is missing or off, a warning with **Open Composer
 
 Fill in all three bar characters to see the bar. If the bar does not fit its row in Composer, it shows as small numbers instead: give the music item its own row.
 
-![Progress bar styles](images/app/int-media-link-bars.webp)
+![Media link, Progress bar tab, with the bar choice and a sample bar](images/app/int-media-link-bars.webp)
 
 </details>
 
