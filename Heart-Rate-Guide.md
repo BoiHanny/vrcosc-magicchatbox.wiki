@@ -50,7 +50,7 @@ The quick view. In the screenshot above the header has **To avatar**, **Desktop*
 
 For a VR dance night, check your pulse in Pulsoid first. Connect in MagicChatbox and pick a simple number or a mini graph for your chatbox. Streaming the set? Add your Pulsoid widget as a browser source in OBS.
 
-[![Heart Rate settings in MagicChatbox](images/app/settings-heart-rate.png)](images/app/settings-heart-rate.png)
+[![Heart rate, Connect tab](images/app/t-heart-rate--connect.webp)](images/app/t-heart-rate--connect.webp)
 
 | Setting | What it does | Default |
 |---|---|---|
@@ -59,7 +59,6 @@ For a VR dance night, check your pulse in Pulsoid first. Connect in MagicChatbox
 | **Cancel sign-in** | Stops a sign-in in progress. | Shown while waiting |
 | **Disconnect Pulsoid** | Signs out on this PC; other Heart rate settings stay. | Shown when connected |
 | Status (**Connected**, **Waiting for sign-in**, **Permission needed**) | Shows where you are. | - |
-| Pulsoid BRO offer (**Get 15% off**, **How it works**) | Optional discount for Pulsoid's paid plan; not needed to use the page. | Shown for free accounts |
 
 If the saved sign-in is no longer valid, or cannot be read on this Windows account, reconnect. If Pulsoid cannot be reached, your sign-in is kept and MagicChatbox keeps retrying.
 

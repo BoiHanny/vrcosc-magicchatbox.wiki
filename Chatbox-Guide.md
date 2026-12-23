@@ -45,56 +45,35 @@ Three places hold chatbox settings. In the app: **Options**, **Chatting**, and *
 
 ![Chat & Voice with the microphone and live captions button below the draft](images/app/voice-chat.png)
 
-The page has five cards. Changes save as you make them.
-
-**How your message goes out**
+The page starts with the same Send to, Voice and Listening settings as the side panels on the Chat & Voice page. Your typed message settings are on the **Message** card. Changes save as you make them.
 
 | Setting | What it does | Default |
 |---|---|---|
-| Put an icon in front of my messages | Adds 💬 before your messages. | Off |
+| Icon in front | Adds 💬 before your messages. | Off |
 | Use my own icons in chat messages | Uses your own icon list instead of 💬. Needs the switch above. | Off |
-| How long a message stays up | Seconds VRChat keeps the line before it clears. | 15 |
-| Keep a sent message on screen | 0 uses the time above. Otherwise 2 to 60 seconds. | 0 |
-
-**Live typing**
-
-| Setting | What it does | Default |
-|---|---|---|
-| Show my words while I am still typing them | People nearby see the line as it appears. | Off |
+| Usual time before VRChat clears it | Seconds VRChat keeps the line before it clears. | 15 |
+| Keep it up for | 0 uses the time above. Otherwise 2 to 60 seconds. | 0 |
+| Live typing | People nearby see the line as it appears. | Off |
 | Count it as sent when I stop typing or click away | Adds the visible line to history and starts its countdown. | On |
 | Count it as finished after | Milliseconds, 2000 to 20000. Too short and the line can clear mid-sentence. | 6000 |
 | Update the chatbox at most every | Milliseconds, 1000 to 3000. VRChat drops messages that arrive too fast. | 1200 |
-
-**Finishing your sentences**
-
-| Setting | What it does | Default |
-|---|---|---|
-| Suggest the rest of what I am typing | Shows a grey suggestion. Press **Tab** to accept. | Off |
+| Finish my sentences | Shows a grey suggestion. Press **Tab** to accept. | Off |
 | Where suggestions come from | **Words you have typed before** (matched on this PC, no OpenAI request) or **OpenAI** (uses your connected account and may be billed). | Words you have typed before |
 | Which OpenAI model | The model used for suggestions. Only when the source is OpenAI. | A model from your list |
 | Start suggesting after | Characters you type first, 2 to 32. | 4 |
 | Longest suggestion | Most words one suggestion can add, 1 to 8. | 2 |
 | Wait after I stop typing | OpenAI only. Milliseconds, 250 to 5000. | 900 |
-
-**Sound**
-
-| Setting | What it does | Default |
-|---|---|---|
-| Play the VRChat notification sound when I send a message | Everyone nearby hears it, not just you. | On |
+| VRChat sound when I send | Everyone nearby hears it, not just you. | On |
 | Play it again when I resend the same message | Off: **Resend** puts the message back without another sound. | On |
-
-**Sending**
-
-| Setting | What it does | Default |
-|---|---|---|
-| Pause briefly before sending | Helps when VRChat drops a message sent right away on Enter. | On |
+| Send delay | Helps when VRChat drops a message sent right away on Enter. | On |
 | How long to pause | 0.1 to 10 seconds. | 1.4 |
-| Keep my message on screen instead of letting it time out | Off also turns off editing a sent message. | On |
+| Keep the chatbox current | Off also turns off editing a sent message. | On |
 | Send it again every | Refreshes the visible message every 1 to 10 seconds. | 3 |
-| Let me change a message after it has been sent | Needs the keep-on-screen switch. | On |
+| Edit a sent message | Needs the keep-on-screen switch. | On |
 | Show each edit as I type it | Off: others see the replacement when you finish editing. | On |
-| While my message shows | **Only my message**, **Keep my other lines above** or **Keep my other lines below**. Other lines are fitted to the limit; your message is never cut. | Only my message |
-| Send a long message as pages | A message that is too long goes out in parts, one after another. Off keeps the single-message limit. | Off |
+| A new message | **Replaces**, **Above** (other lines stay on top, your message goes below them) or **Below** (your message goes on top). Other lines are fitted to the limit; your message is never cut. | Replaces |
+| Split long messages into pages | A message that is too long goes out in parts, one after another. Off keeps the single-message limit. | Off |
+| Speak it again when I resend | Speaks a resent message again. | Off |
 | Reset Chatting options… | Restores the visible options. Your AI model choice, messages and credentials are kept. | n/a |
 
 </details>
@@ -221,15 +200,15 @@ Limits: 144 characters (an emoji counts as 2) and 9 lines. VRChat lets only a fe
 1. Connect OpenAI ([Accounts and keys](Accounts-and-Keys-Guide#openai)).
 2. In the chat bar open **On send**, choose **Translate** and pick the language.
 3. Turn on **Send the original too** so friends see both lines.
-4. For a long reply turn on **Send a long message as pages** under Options, Chatting.
+4. For a long reply turn on **Split long messages into pages** under **Options**, **Chatting**.
 
 </details>
 
 <details>
 <summary><b>Say something without losing your song line</b></summary>
 
-1. Open **Options**, **Chatting**, **Sending**.
-2. Set **While my message shows** to **Keep my other lines above** (or below).
+1. Open **Options**, **Chatting** and find the **Message** card.
+2. Set **A new message** to **Above** (or **Below**).
 3. Send your message. Other lines are fitted around it; your message is never cut.
 
 </details>
@@ -246,7 +225,7 @@ Turn on the **Chatbox** switch.
 <details>
 <summary><b>"It is too long for the chatbox."</b></summary>
 
-Shorten it, or turn on **Send a long message as pages**.
+Shorten it, or turn on **Split long messages into pages**.
 
 </details>
 

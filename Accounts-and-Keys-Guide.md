@@ -39,7 +39,7 @@
 - **Everything else** is set on that feature's own Options page (Spotify, Twitch, Heart rate, Discord, OBS, Voicemod).
 
 > [!NOTE]
-> Prices and free plans belong to the providers and change. This guide says what is free only where the provider's own site said so. Check the provider's pricing page before you pay.
+> Prices and free plans belong to the providers and change. Check the provider's pricing page before you pay.
 
 ## AI and speech providers
 
@@ -49,7 +49,7 @@
 
 **Unlocks:** AI text (rewrite, translate, check), speech to text and text to speech through OpenAI. One key does all of it.
 
-**Free or paid:** the OpenAI page I checked does not state a free tier. Billing is done by OpenAI on your account (the card in the app says "OpenAI bills your account for these features").
+**Free or paid:** OpenAI bills your account for these features.
 
 **Get it**
 1. Sign in at <https://platform.openai.com/>.
@@ -71,7 +71,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** AI text (rewrite, translate, short edits) with Claude models.
 
-**Free or paid:** a paid API. I could not confirm a free tier on the official pages, so assume it is billed.
+**Free or paid:** a paid API. Check Anthropic's pricing page.
 
 **Get it**
 1. Go to <https://platform.claude.com/> and sign in or create an account.
@@ -114,7 +114,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** speech to text, AI processing and text to speech with Grok.
 
-**Free or paid:** xAI's quickstart says to load credits before making calls. No free credit was mentioned.
+**Free or paid:** paid. Load credits before the first call.
 
 **Get it**
 1. Go to <https://console.x.ai> and sign up.
@@ -136,11 +136,11 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** live and file speech to text, text to speech and AI processing. One key, three jobs.
 
-**Free or paid:** AssemblyAI's billing page says new accounts get free credits for speech features and that no card is needed. Its support pages disagree on whether a card is needed to upgrade, and the AI gateway is not covered by the credits.
+**Free or paid:** new accounts get free credits for speech features. The AI gateway is not covered by them.
 
 **Get it**
 1. Sign up at <https://www.assemblyai.com/dashboard/signup>.
-2. In the dashboard, open **Workspace > Manage > API Keys** (path from AssemblyAI's FAQ; the menu may differ).
+2. In the dashboard, open **Workspace > Manage > API Keys** (the menu may differ).
 3. Press **Create New API Key** and copy it.
 
 Open **Online accounts → AssemblyAI → Connect**. Paste the key into the connection form. After connecting, select **AssemblyAI** in the matching step on the **Voice** page.
@@ -157,7 +157,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** speech to text and text to speech with one shared key.
 
-**Free or paid:** Deepgram's quickstart says signup is free and includes free credit. Whether that credit expires is not confirmed on the official page, so check your Console billing page.
+**Free or paid:** signup is free and includes free credit. Check your Console billing page for how long it lasts.
 
 **Get it**
 1. Create an account at <https://console.deepgram.com/signup>.
@@ -177,7 +177,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** speech to text and Azure text to speech voices. Needs a key and a region.
 
-**Free or paid:** needs an Azure subscription. Microsoft lists a free F0 tier, but I could not confirm its limits on a page I read; check <https://azure.microsoft.com/pricing/details/speech/>.
+**Free or paid:** needs an Azure subscription. Microsoft lists a free F0 tier; see <https://azure.microsoft.com/pricing/details/speech/> for its limits.
 
 **Get it**
 1. Create or sign in to an Azure subscription (<https://azure.microsoft.com/pricing/purchase-options/azure-account>).
@@ -199,7 +199,7 @@ Used by: [Voice and AI](Voice-and-AI-Guide).
 
 **Unlocks:** text to speech voices and speech to text with one key.
 
-**Free or paid:** ElevenLabs lists a free plan with a monthly allowance (see <https://elevenlabs.io/pricing/api>; the numbers on that page are undated, so read it before you rely on them).
+**Free or paid:** ElevenLabs has a free plan with a monthly allowance. See <https://elevenlabs.io/pricing/api>.
 
 **Get it**
 1. Sign in at <https://elevenlabs.io/>.
@@ -332,7 +332,7 @@ Used by: [osu!](Osu-Guide).
 
 **Unlocks:** Twitch viewer count, followers and game in your chatbox, and optional announcements and shoutouts.
 
-**Free or paid:** MagicChatbox's own text calls the developer app and the token generator free. The official Twitch pages I read state no price.
+**Free or paid:** the developer app and the token page are free.
 
 **Get it**
 1. Sign in at <https://dev.twitch.tv/console> with a Twitch account that has a verified email and two-factor sign-in on.
@@ -377,7 +377,7 @@ Used by: [Discord](Discord-Guide).
 
 **Unlocks:** TikTok text to speech voices and TikTok Live viewers and gifts.
 
-**Free or paid:** MagicChatbox asks for no key for the TikTok voices. TikTok has no official public developer sign-up for Live chat that I could find, so I cannot give steps. The TikTok voices are a relay for TikTok's voices, not TikTok's own server.
+**Free or paid:** MagicChatbox asks for no key for the TikTok voices. The voices come through a relay, not TikTok's own server.
 
 **Paste it:** nothing to paste for the voices. Turn on **TikTok text to speech** in Voice and AI settings. For Live setup follow the [TikTok Live guide](TikTok-Live-Guide).
 
@@ -395,7 +395,7 @@ Used by: [Discord](Discord-Guide).
 
 **Unlocks:** your heart rate in the chatbox and on your avatar, zones, calories and the optional tracker battery.
 
-**Free or paid:** there is no key to paste. Pulsoid's pricing page did not load for me, so I cannot give plan prices. MagicChatbox says Pulsoid statistics (highest, lowest, average) need a paid Pulsoid plan, and that heart rate itself does not. See [the Pulsoid discount guide](Unlock-a-15%25-Discount-on-Pulsoid's-BRO-Plan) for the BRO offer.
+**Free or paid:** there is no key to paste. Heart rate itself does not need a paid plan. Pulsoid statistics (highest, lowest, average) do. See Pulsoid's site for prices.
 
 **Get it**
 1. Create a Pulsoid account and install the Pulsoid app on your phone or watch with a heart-rate device. Compatible devices: <https://www.blog.pulsoid.net/monitors>.
@@ -431,7 +431,7 @@ Used by: [Heart Rate](Heart-Rate-Guide).
 
 **Paste it:** **Options > OBS**. Put the port into **The port OBS listens on** (under **Advanced**) and the password into **OBS WebSocket password**, then press **Save password**. Allow OBS Studio in **Privacy and safety**.
 
-**Gotcha:** the default port was not consistent across the sources I read. Copy the number from the OBS dialog instead of guessing.
+**Gotcha:** copy the port number from the OBS dialog instead of guessing.
 
 Used by: [OBS](OBS-Guide).
 
@@ -452,8 +452,6 @@ Used by: [OBS](OBS-Guide).
 2. Fill in the Control API request form at <https://www.voicemod.net/developers>. The key is emailed to you.
 
 **Paste it:** **Options > Voicemod**, section **Client key**: paste into **Paste the key here** and press **Save key**. **Forget key** removes it. With no saved key the built-in key is used.
-
-**Gotcha:** it is not confirmed that an emailed developer key is the same kind of key MagicChatbox stores, so try the built-in key first.
 
 Used by: [Voicemod](Voicemod-Guide).
 

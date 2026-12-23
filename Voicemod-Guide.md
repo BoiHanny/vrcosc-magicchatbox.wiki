@@ -6,19 +6,18 @@
 
 | You need | Time | Account |
 |---|---|---|
-| Voicemod installed and running, plus a Voicemod key | 10 minutes | [Voicemod key](Accounts-and-Keys-Guide#voicemod) |
+| Voicemod installed and running | 5 minutes | None (your own key is optional, [Voicemod key](Accounts-and-Keys-Guide#voicemod)) |
 
-![The Voicemod page](images/app/int-voicemod-page.webp)
+![The Voicemod page](images/app/t-voicemod.webp)
 
 ## Quick start
 1. Install Voicemod and keep it running.
 2. In MagicChatbox open **Integrations** and find the **Voicemod** tile. Allow **Voicemod Control** in **Privacy and safety**.
-3. Get a Voicemod key (request one at control-api.voicemod.net).
-4. Open **Options**, **Voicemod**. Under **Client key** press **Paste** and **Save key**. The key is stored encrypted for your Windows user and never shown again.
-5. Turn on **Voicemod control**.
-6. Done: the status reads **Connected**. Press **Refresh** to fetch voices and sounds again.
+3. Open **Options**, **Voicemod**. MagicChatbox uses its built-in key, so there is nothing to paste. To use your own key, paste it under **Client key** and press **Save key**.
+4. Turn on **Voicemod control**.
+5. Done: the status reads **Connected**. Press **Refresh** to fetch voices and sounds again.
 
-If the page says **No key** or "Voicemod control is on, but no key is saved", save yours.
+If the page asks for a key, save your own (request one at control-api.voicemod.net).
 
 ## What you can do with it
 - **Voice changer**: pick a voice, adjust sliders, random voice, hear-myself and background switches.

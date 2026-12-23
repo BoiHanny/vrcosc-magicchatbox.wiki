@@ -11,7 +11,7 @@
 [![Easy Composer with a music and status example in the Live panel](images/app/composer-simple.png)](images/app/composer-simple.png)
 
 ## Quick start
-1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox `.exe`. Keep it in a folder your Windows account can write to.
+1. Open the [Releases page](https://github.com/BoiHanny/vrcosc-magicchatbox/releases) and download the MagicChatbox Setup `.exe`. Or take the standalone `.exe` and keep it in a folder your Windows account can write to.
 2. Double-click it. If Windows shows a warning, [check the publisher](Why-Closed-Source-and-Security) before continuing.
 3. In the **Welcome to MagicChatbox** wizard, go through **Your privacy**, **Your VRChat** and **Your connection**. New profiles start with the Desktop Orb and the SteamVR Orb switched on in first setup. Eye tracking is not decided there: if your headset has it, the wrist panel asks you. If you never finished first setup, you see these choices again.
 4. In VRChat: Action Menu, **Options**, **OSC**, switch on **Enabled**.
@@ -22,7 +22,7 @@
 ## What you can do with it
 - **Status lines**: pick what you are doing and let the app rotate through your list ([Status and Away](Status-and-Away-Guide)).
 - **Integrations**: music, time, weather, PC stats, heart rate, window activity and more, each one switch ([Integrations](Integrations-Guide)).
-- **Chat bar**: type on the **Chatting** page and send a message to the chatbox.
+- **Chat bar**: type on the **Chat & Voice** page and send a message to the chatbox.
 - **Quick message**: press Alt+X from any app, type, press **Enter**.
 - **Microphone button**: mutes and unmutes your VRChat microphone (Alt+V by default).
 - **Live panel**: always shows the exact line that is going out, with a character counter.
