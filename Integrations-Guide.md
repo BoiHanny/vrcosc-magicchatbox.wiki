@@ -26,7 +26,7 @@ The nine experimental tools, including YouTube Live and Stream Deck, require Pre
 |---|---|---|---|
 | Status | Save messages in sets, cycle through them, and set an Away message. | No | [Status and Away](Status-and-Away-Guide) |
 | Avatar link | Reads and writes your avatar's parameters in VRChat over OSC. Sends nothing to the chatbox. | No | [Avatar link](Avatar-Link-Guide) |
-| Voicemod | Choose a voice, play a sound or use microphone controls. | Voicemod app and a key | [Voicemod](Voicemod-Guide) |
+| Voicemod | Choose a voice, play a sound or use microphone controls. | Voicemod app (your own key is optional) | [Voicemod](Voicemod-Guide) |
 | Window activity | Shows the app in front and whether you are on Desktop or in VR. | No | [Window activity](Window-Activity-Guide) |
 | Streamer.bot | Trigger a named action on the same PC or listen for selected stream events. | Streamer.bot | [Setup](Streamer-bot-Guide) |
 | VTube Studio | Use a reaction to trigger a hotkey on the model you have loaded. | VTube Studio | [Setup](VTube-Studio-Guide) |
